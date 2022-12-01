@@ -17,7 +17,7 @@ Collaborators: [@Sopel97](https://github.com/Sopel97) [@vondele](https://github.
 Collaborators have "Write" permission level
 
 ### Stockfish Discord channel
-Invite link: https://discord.gg/nv8gDtt
+Invite link: https://discord.gg/nv8gDtt  
 Owner: @Disservin
 
 ### Abrok (development versions)  
