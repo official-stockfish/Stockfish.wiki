@@ -10,7 +10,7 @@ Team "Maintainers": [@locutus2](https://github.com/locutus2) [@snicolet](https:/
 Owners and Maintainers have "Admin" permission level on the repos
 
 ### NN trainer repository
-https://github.com/glinscott/nnue-pytorch
+https://github.com/glinscott/nnue-pytorch  
 Type: Personal  
 Owner: [@glinscott](https://github.com/glinscott)  
 Collaborators: [@Sopel97](https://github.com/Sopel97) [@vondele](https://github.com/vondele)  
@@ -37,7 +37,7 @@ Owner: [@mcostalba](https://github.com/mcostalba)
 
 ### Website (stockfishchess.org)
 https://stockfishchess.org/  
-on github as https://github.com/daylen/stockfish-web  
+Repository: https://github.com/daylen/stockfish-web  
 Owner: [@daylen](https://github.com/daylen)  
 Maintainer: [@daylen](https://github.com/daylen)
 
