@@ -31,7 +31,7 @@ Owner: [@mcostalba](https://github.com/mcostalba)
 
 ### History of past tests  
 https://groups.google.com/g/fishcooking-results  
-Owners: [@ppigazzini](https://github.com/ppigazzini)[@vondele](https://github.com/vondele) [@zungur](https://github.com/zungur)  
+Owners: [@ppigazzini](https://github.com/ppigazzini) [@vondele](https://github.com/vondele) [@zungur](https://github.com/zungur)  
 https://groups.google.com/g/fishcooking_results  
 Owner: [@mcostalba](https://github.com/mcostalba)
 
@@ -63,16 +63,16 @@ Owner: [@glinscott](https://github.com/glinscott)
 https://github.com/glinscott/fishtest  
 Type: Personal  
 Owner: [@glinscott](https://github.com/glinscott)  
-Collaborators: [@ppigazzini](https://github.com/ppigazzini)[@zungur](https://github.com/zungur)  
+Collaborators: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)  
 Collaborators have "Write" permission level
 
 ### VPS (tests.stockfishchess.org)  
 Owner: [@glinscott](https://github.com/glinscott)  
-Maintainers: [@ppigazzini](https://github.com/ppigazzini)[@zungur](https://github.com/zungur)
+Maintainers: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)
 
 ### Networks (data.stockfishchess.org)  
 Owner: [@noobpwnftw](https://github.com/noobpwnftw)  
-Maintainers: [@ppigazzini](https://github.com/ppigazzini)[@zungur](https://github.com/zungur) [@noobpwnftw](https://github.com/noobpwnftw)[@vondele](https://github.com/vondele)
+Maintainers: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur) [@noobpwnftw](https://github.com/noobpwnftw) [@vondele](https://github.com/vondele)
 
 ### S3 Mongodb & Nets backups  
 Owner: [@glinscott](https://github.com/glinscott)
