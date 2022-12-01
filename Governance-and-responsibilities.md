@@ -34,12 +34,6 @@ Collaborators have "Write" permission level
 **Link**: https://groups.google.com/g/fishcooking  
 **Owner**: [@mcostalba](https://github.com/mcostalba)
 
-### History of past tests
-**Link**: https://groups.google.com/g/fishcooking-results  
-**Owners**: [@ppigazzini](https://github.com/ppigazzini) [@vondele](https://github.com/vondele) [@zungur](https://github.com/zungur)  
-**Link**: https://groups.google.com/g/fishcooking_results  
-**Owner**: [@mcostalba](https://github.com/mcostalba)
-
 ### Website
 **Link**: https://stockfishchess.org/  
 **Repository**: https://github.com/daylen/stockfish-web  
@@ -56,6 +50,7 @@ Collaborators have "Write" permission level
 ---
 
 ## Fishtest
+
 **Link**: https://github.com/glinscott  
 **Owner**: [@glinscott](https://github.com/glinscott)
 
@@ -78,6 +73,12 @@ Collaborators have "Write" permission level
 
 ### S3 Mongodb & Nets backups
 **Owner**: [@glinscott](https://github.com/glinscott)
+
+### History of past tests
+**Link**: https://groups.google.com/g/fishcooking-results  
+**Owners**: [@ppigazzini](https://github.com/ppigazzini) [@vondele](https://github.com/vondele) [@zungur](https://github.com/zungur)  
+**Link**: https://groups.google.com/g/fishcooking_results  
+**Owner**: [@mcostalba](https://github.com/mcostalba)
 
 ---
 
