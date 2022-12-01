@@ -27,11 +27,10 @@ Are changes that dont change the search behaviour, for example:
 
 ### Functional changes
 
-These change the search behaviour and lead to a different search tree.
-
+These change the search behaviour and lead to a different search tree.  
 Every functional patch (commit) has to be verified by [fishtest](https://tests.stockfishchess.org/tests), our testing framework.
 
-You can follow the steps described in our fishtest wiki, to create your first test.
+You can follow the steps described in our fishtest wiki, to create your first test.  
 https://github.com/glinscott/fishtest/wiki/Creating-my-first-test
 
 
