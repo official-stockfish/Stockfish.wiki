@@ -1,5 +1,6 @@
 # I want to download Stockfish, where can I find the links?
-Official:  
+
+### Official  
 * [Stockfish 15](https://stockfishchess.org/download/)  
 
 Latest development builds:  
@@ -9,7 +10,7 @@ Latest development builds:
 3. Scroll to the bottom of the page
 4. Select the corresponding binary.
 
-Unofficial:  
+### Unofficial
 * [Get the latest development build](https://abrok.eu/stockfish/)
 
 # I want to contribute to Stockfish, where do I start?
