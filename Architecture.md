@@ -1,2 +1,2 @@
-### WORK IN PROGRESS
+## WORK IN PROGRESS
 Explanation of how stockfish works.
