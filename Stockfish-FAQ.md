@@ -4,11 +4,11 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 ### Official
 
-#### Latest release:
+#### Latest release
 
 * https://stockfishchess.org/download/
 
-#### Latest development builds:
+#### Latest development builds
 
 1. [Log in to Github](https://github.com/login/)
 2. Navigate our [Actions](https://github.com/official-stockfish/Stockfish/actions?query=branch%3Amaster+event%3Apush+is%3Asuccess)
@@ -18,9 +18,45 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 ### Unofficial
 
-#### Latest development builds:
+#### Latest development builds
 
 * https://abrok.eu/stockfish/
+
+---
+
+# Common terms
+
+## General terms
+
+### Depth
+
+Counter of iterative deepening loop. Regardless of the name, there is no simple connection to depth.
+
+### Selective depth
+
+Also known as "seldepth", is the depth of the deepest principal variantion line in the search.
+
+### Lazy Symmetric Multiprocessing
+
+Also known as "Lazy SMP".
+
+## Principal Variation Search
+
+### Pruning
+
+### Move Ordering
+
+## Evaluation
+
+### Hand Crafted Evaluation
+
+Also known as "classic", "classical" or "HCE".
+
+### Efficiently Updatable Neural Network
+
+Also known as "NNUE".
+
+---
 
 # Contribute to Stockfish
 
