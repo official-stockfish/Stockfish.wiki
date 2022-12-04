@@ -22,6 +22,17 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 * https://abrok.eu/stockfish/
 
+### Choosing a binary
+
+#### BMI2
+
+* **Intel**: 4th Gen and newer
+* **AMD**: Zen 3 and newer
+
+#### AVX2
+
+* **AMD**: Zen, Zen+ and Zen 2
+
 ---
 
 # Common terms
@@ -38,17 +49,21 @@ Also known as "seldepth", is the depth of the deepest principal variantion line 
 
 ### Lazy Symmetric Multiprocessing
 
-Also known as "Lazy SMP".
+Also known as "Lazy SMP", is the idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
 
 ## Principal Variation Search
 
 ### Pruning
 
+The idea of ignoring certain parts of the search tree in order to reduce the amount of time it takes to execute a search.
+
 ### Move Ordering
+
+In order to maximize the efficiency of alpha-beta search, we optimally want to try the best moves first.
 
 ## Evaluation
 
-### Hand Crafted Evaluation
+### Handcrafted Evaluation
 
 Also known as "classic", "classical" or "HCE".
 
