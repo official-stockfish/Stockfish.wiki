@@ -30,7 +30,7 @@ Collaborators have "Write" permission level
 **Owner**: [@Disservin](https://github.com/Disservin)  
 **Admins**: [@Sopel97](https://github.com/Sopel97) [@vondele](https://github.com/vondele)  
 
-### Forum
+### Forum (deprecated, use discord)
 **Link**: https://groups.google.com/g/fishcooking  
 **Owner**: [@mcostalba](https://github.com/mcostalba)
 
