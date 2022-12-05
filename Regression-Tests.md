@@ -1623,4 +1623,4 @@ chess engines. Here is a collection of some useful links in that regard.
 [graph-dve8]:     https://user-images.githubusercontent.com/64992190/205476690-57f52208-0d2a-4b37-ba67-d97060726d2f.png
 [graph-thirty1]:  https://user-images.githubusercontent.com/64992190/205476593-e2716ff9-e6b9-49d5-85ce-eb0cf77ac1f8.png
 [graph-thirty8]:  https://user-images.githubusercontent.com/64992190/205476596-f5413d1e-3d4a-478d-aefa-8aea0472c015.png
-[graph-total]:    https://user-images.githubusercontent.com/64992190/205543465-194f0b21-4ceb-4c3a-a6f5-f3106afd8e2d.png
+[graph-total]:    https://user-images.githubusercontent.com/64992190/205544026-3edbb1f1-1049-49be-be82-ce9e2a15b1f7.png
