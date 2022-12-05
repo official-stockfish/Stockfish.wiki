@@ -22,6 +22,8 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 * https://abrok.eu/stockfish/
 
+_Note: You can also [compile from source]() the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._ **TODO**: Compile from source wiki page
+
 ### Choosing a binary
 
 #### BMI2
@@ -37,7 +39,32 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 ## Download a Chess GUI
 
-TODO
+**TODO**
+
+---
+
+## Play against Stockfish
+
+**TODO**
+
+---
+
+## Analyze with Stockfish
+
+**TODO**
+
+---
+
+## Optimal settings
+
+#### Threads
+**TODO**
+
+#### Hash
+**TODO**
+
+#### MultiPV
+**TODO**
 
 ---
 
@@ -74,6 +101,14 @@ mpirun -np 4 ./stockfish bench
 
 ### General terms
 
+#### Threads
+
+Also known as "CPUs". **TODO**
+
+#### Hash
+
+Also known as "memory". **TODO**
+
 #### Depth
 
 Counter of iterative deepening loop. Regardless of the name, there is no simple connection to depth.
@@ -81,6 +116,10 @@ Counter of iterative deepening loop. Regardless of the name, there is no simple 
 #### Selective depth
 
 Also known as "seldepth", is the depth of the deepest principal variation line in the search.
+
+#### MultiPV
+
+Also known as "number of lines" or "multiple lines". **TODO**
 
 #### Lazy Symmetric Multiprocessing
 
@@ -100,11 +139,11 @@ In order to maximize the efficiency of alpha-beta search, we optimally want to t
 
 #### Handcrafted Evaluation
 
-Also known as "classic", "classical" or "HCE".
+Also known as "classic", "classical" or "HCE". **TODO**
 
 #### Efficiently Updatable Neural Network
 
-Also known as "NNUE".
+Also known as "NNUE". **TODO**
 
 ---
 
