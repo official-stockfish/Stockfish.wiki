@@ -38,12 +38,13 @@ ________________________________________________________________________________
 | 05/10/22 | [master][051022-master] vs [Stockfish 15]<br><sub>`Bench: 4114228`<br>Revert "Mix alpha and statScore for reduction"<br>[\[differences\]][051022-dif] `66`</sub> | Elo: [6.86][051022-elo1] ±0.8<br><sub>[0-2]: [21, 1580, 25632, 2727, 40]<br>nElo: 25.04 ±2.7 &nbsp; PairsRatio: 1.73<br>[\[raw statistics\]][051022-raw1]</sub> | Elo: [5.98][051022-elo8] ±0.8<br><sub>[0-2]: [6, 643, 18015, 1329, 7]<br>nElo: 26.72 ±3.3 &nbsp; PairsRatio: 2.06<br>[\[raw statistics\]][051022-raw8]</sub> |
 | 30/10/22 | [master][301022-master] vs [Stockfish 15]<br><sub>`Bench: 4271738`<br>Adjust reduction less at medium depths<br>[\[differences\]][301022-dif] `81`</sub> | Elo: [8.52][301022-elo1] ±0.8<br><sub>[0-2]: [23, 1469, 25573, 2884, 51]<br>nElo: 30.84 ±2.7 &nbsp; PairsRatio: 1.97<br>[\[raw statistics\]][301022-raw1]</sub><br><br>Elo: [17.17][301022-elo1uho] ±1.8<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [38, 2430, 8572, 3933, 27]<br>nElo: 36.91 ±4.0 &nbsp; PairsRatio: 1.60<br>[\[raw statistics\]][301022-raw1uho]</sub> | Elo: [5.91][301022-elo8] ±0.7<br><sub>[0-2]: [6, 589, 18129, 1271, 5]<br>nElo: 27.24 ±3.3 &nbsp; PairsRatio: 2.14<br>[\[raw statistics\]][301022-raw8]<br><br><br><br><br><br><br></sub> |
 | 02/12/22 | [master][021222-master] vs [Stockfish 15]<br><sub>`Bench: 3467381`<br>Fix bestThread selection<br>[\[differences\]][021222-dif] `97`</sub> | Elo: [7.46][021222-elo1] ±0.7<br><sub>[0-2]: [21, 1389, 25902, 2657, 31]<br>nElo: 28.19 ±2.7 &nbsp; PairsRatio: 1.91<br>[\[raw statistics\]][021222-raw1]</sub><br><br>Elo: [17.04][021222-elo1uho] ±1.3<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [73, 4844, 17208, 7820, 55]<br>nElo: 36.73 ±2.8 &nbsp; PairsRatio: 1.60<br>[\[raw statistics\]][021222-raw1uho]</sub> | Elo: [5.97][021222-elo8] ±0.7<br><sub>[0-2]: [3, 573, 18164, 1254, 6]<br>nElo: 27.83 ±3.3 &nbsp; PairsRatio: 2.19<br>[\[raw statistics\]][021222-raw8]<br><br><br><br><br><br><br></sub> |
+| 04/12/22 | [Stockfish 15.1] [[[https://stockfishchess.org/images/logo/icon_128x128.png\|width=20px]]][SF151RN]<br><sub>`Bench: 3467381`<br>[\[differences\]][041222-dif] `98`</sub> |
 
 </div>
 
 __________________________________________________________________________________________________________
 
-## Fishtest Progression
+## Stockfish Progression
 
 <div align="center">
 
@@ -70,7 +71,7 @@ ________________________________________________________________________________
 
 __________________________________________________________________________________________________________
 
-## Fishtest History
+## Historical Information
 
 <details>
   <summary><code>Stockfish 3 Development (01/03/13 - 30/04/13)</code></summary><br>
@@ -1611,6 +1612,9 @@ chess engines. Here is a collection of some useful links in that regard.
 [021222-raw1]:    https://tests.stockfishchess.org/tests/stats/638a4dd7d2b9c924c4c6297b
 [021222-raw1uho]: https://tests.stockfishchess.org/tests/stats/638a5275d2b9c924c4c62a3c
 [021222-raw8]:    https://tests.stockfishchess.org/tests/stats/638a4ddfd2b9c924c4c6297e
+[Stockfish 15.1]: https://github.com/official-stockfish/Stockfish/commit/758f9c9350abee36a5865ec701560db8ea62004d
+[SF151RN]:        https://stockfishchess.org/blog/2022/stockfish-15-1/ "Release Notes"
+[041222-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...758f9c9350
 [google-drive]:   https://drive.google.com/file/d/1-BSZHb3KwyNpD2lIlSz-c8Bs0BTCpWZb/view
 [graph-current]:  https://user-images.githubusercontent.com/64992190/205476351-9b57fb5e-0814-4b28-bd31-28570544b521.png
 [graph-daily1]:   https://user-images.githubusercontent.com/64992190/205476512-36814a83-dc7e-411b-9bce-b1784f23fc60.png
@@ -1619,4 +1623,4 @@ chess engines. Here is a collection of some useful links in that regard.
 [graph-dve8]:     https://user-images.githubusercontent.com/64992190/205476690-57f52208-0d2a-4b37-ba67-d97060726d2f.png
 [graph-thirty1]:  https://user-images.githubusercontent.com/64992190/205476593-e2716ff9-e6b9-49d5-85ce-eb0cf77ac1f8.png
 [graph-thirty8]:  https://user-images.githubusercontent.com/64992190/205476596-f5413d1e-3d4a-478d-aefa-8aea0472c015.png
-[graph-total]:    https://user-images.githubusercontent.com/64992190/205476404-c7bfcf38-1c56-4904-9e85-19ff42c099b9.png
+[graph-total]:    https://user-images.githubusercontent.com/64992190/205543465-194f0b21-4ceb-4c3a-a6f5-f3106afd8e2d.png
