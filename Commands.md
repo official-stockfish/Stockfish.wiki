@@ -232,27 +232,16 @@ Performs a standard benchmark using various options. The signature of a version 
 
 Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
 
-- `ttSize`:  
-    number, default: `16`.  
-    Hash value.
-- `threads`:  
-    number, default: `1`.  
-    Number of threads.
-- `limit`:  
-    number, default: `13`.  
-    The limit of limitType.
-- `fenFile`:  
-    string, default: `default`.  
-    Values: `default`, `current` or `[file path]`.  
-    The positions used for the bench.
-- `limitType`:  
-    string, default: `depth`.  
-    Values: `depth`, `perft`, `nodes`, `movetime` or `eval`.  
-    The type of limit.
-- `evalType`:  
-    string, default: `mixed`.  
-    Values: `mixed`, `classical` or `nnue`.  
-    The evaluation used.
+_Note: All parameters are optional._
+
+| Parameter   |  Type  |  Default  | Values                                           | Meaning                          |
+|-------------|:------:|:---------:|--------------------------------------------------|----------------------------------|
+| `ttSize`    | number |    `16`   |                                                  | Hash value                       |
+| `threads`   | number |    `1`    |                                                  | Number of threads                |
+| `limit`     | number |    `13`   |                                                  | The limit of `limitType`         |
+| `fenFile`   | string | `default` | `default`, `current` or `[file path]`            | The positions used for the bench |
+| `limitType` | string |  `depth`  | `depth`, `perft`, `nodes`, `movetime` or `eval`. | The type of limit                |
+| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `nnue`                   | The evaluation used              |
 
 ### `d`
 
