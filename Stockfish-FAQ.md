@@ -57,7 +57,7 @@ _Note: You can also [compile from source]() the [latest commit](https://github.c
 
 ## Optimal settings
 
-To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using the a recent release (or development version), properly selected for the CPU architecture.
+To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
 
 The following settings are important as well:
 
