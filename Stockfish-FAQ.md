@@ -57,14 +57,21 @@ _Note: You can also [compile from source]() the [latest commit](https://github.c
 
 ## Optimal settings
 
+To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using the a recent release (or development version), properly selected for the CPU architecture.
+
+The following settings are important as well:
+
 #### Threads
-**TODO**
+
+Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, stockfish supports hundreds of threads.
 
 #### Hash
-**TODO**
+
+Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
 #### MultiPV
-**TODO**
+
+With the MultiPV option, the top N moves and their principal variations (PV, strongest lines) can be computed. This gives additional insight in the options of the position. However, this weakens the quality of the best move computed, as resources are used to compute other moves. 
 
 ---
 
