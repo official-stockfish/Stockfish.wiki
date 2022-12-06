@@ -63,15 +63,21 @@ The following settings are important as well:
 
 #### Threads
 
-Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, stockfish supports hundreds of threads.
+tl;dr: Maximum - 1 or 2.
+
+Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
 #### Hash
+
+tl;dr: Maximum - 1 or 2GiB.
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
 #### MultiPV
 
-With the MultiPV option, the top N moves and their principal variations (PV, strongest lines) can be computed. This gives additional insight in the options of the position. However, this weakens the quality of the best move computed, as resources are used to compute other moves. 
+tl;dr: 1.
+
+A higher value weakens the quality of the best move computed, as resources are used to compute other moves.
 
 ---
 
@@ -80,56 +86,6 @@ With the MultiPV option, the top N moves and their principal variations (PV, str
 Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and there is no established mechanism to communicate such an error back to the GUI.
 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish or any other engine, then by all means report it to that GUI's developers.
-
----
-
-## Common terms
-
-### General terms
-
-#### Threads
-
-Also known as "CPUs". **TODO**
-
-#### Hash
-
-Also known as "memory". **TODO**
-
-#### Depth
-
-Counter of iterative deepening loop. Regardless of the name, there is no simple connection to depth.
-
-#### Selective depth
-
-Also known as "seldepth", is the depth of the deepest principal variation line in the search.
-
-#### MultiPV
-
-Also known as "number of lines" or "multiple lines". **TODO**
-
-#### Lazy Symmetric Multiprocessing
-
-Also known as "Lazy SMP", is the idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
-
-### Principal Variation Search
-
-#### Pruning
-
-The idea of ignoring certain parts of the search tree in order to reduce the amount of time it takes to execute a search.
-
-#### Move Ordering
-
-In order to maximize the efficiency of alpha-beta search, we optimally want to try the best moves first.
-
-### Evaluation
-
-#### Handcrafted Evaluation
-
-Also known as "classic", "classical" or "HCE". **TODO**
-
-#### Efficiently Updatable Neural Network
-
-Also known as "NNUE". **TODO**
 
 ---
 
