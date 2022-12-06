@@ -124,3 +124,24 @@ clang -E - -march=native -###
   * *-march*: determines what instruction sets are used in the binary. An instruction set is the list of commands implemented by the cpu. **The generated code may not run at all on processors other than the one indicated.**
 
   * *-mtune*: determines the cost model that is used when generating code. The cost model describes how long it takes the cpu to do operations. This information is used by the scheduler to decide what operations to use and in what order.
+
+---
+
+## Cluster version
+
+There is a branch developed with a MPI cluster implementation of Stockfish, allowing stockfish to run on clusters of compute nodes connected with a high-speed network. See https://github.com/official-stockfish/Stockfish/pull/1571 for some discussion of the initial implementation and https://github.com/official-stockfish/Stockfish/pull/1931 for some early performance results.
+
+Feedback on this branch is welcome! Here are some git commands for people interested to test this MPI/Cluster idea:
+
+1. If you don't have the cluster branch yet on your local git repository, you can download the latest state of the `official-stockfish/cluster` branch (See also https://github.com/official-stockfish/Stockfish/tree/cluster), then switch to it with the following commands:
+```bash
+git fetch official cluster:cluster
+git checkout -f cluster
+```
+
+2. After switching to the cluster branch as above, see the README.md for detailed instructions on how to compile and run the branch. TL;DR:
+```bash
+make clean
+make -j ARCH=x86-64-modern COMPILER=mpic++ build
+mpirun -np 4 ./stockfish bench
+```
