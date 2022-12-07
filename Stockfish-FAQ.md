@@ -1,6 +1,6 @@
 ## Download Stockfish
 
-_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible chess GUI._
+_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
 
 ### Official
 
@@ -16,13 +16,13 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 4. Scroll to the bottom of the page
 5. Select the corresponding binary
 
+_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
+
 ### Unofficial
 
 #### Latest development builds
 
 * https://abrok.eu/stockfish/
-
-_Note: You can also [compile from source]() the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._ **TODO**: Compile from source wiki page
 
 ### Choosing a binary
 
@@ -39,7 +39,26 @@ _Note: You can also [compile from source]() the [latest commit](https://github.c
 
 ## Download a Chess GUI
 
-**TODO**
+A chess graphical user interface allows you to interact with the engine in a user friendly way.
+
+Popular GUIs are:
+
+* Free:
+  * [Arena](http://www.playwitharena.de/)
+  * [BanksiaGUI](https://banksiagui.com/download/)
+  * [Cutechess](https://github.com/cutechess/cutechess/releases)
+  * [Nibbler](https://github.com/rooklift/nibbler/releases)
+  * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
+  * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
+
+* Paid:
+  * [Chessbase](https://chessbase.com/)
+
+_Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish and settings might be limited._
+
+* Online:
+  * [Lichess analysis](https://lichess.org/analysis)
+  * [Chess.com analysis](https://www.chess.com/analysis)
 
 ---
 
@@ -63,7 +82,7 @@ The following settings are important as well:
 
 #### Threads
 
-tl;dr: Maximum - 1 or 2.
+tl;dr: Maximum - 1 or 2 threads.
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
