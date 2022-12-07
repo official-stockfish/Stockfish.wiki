@@ -709,3 +709,38 @@ mv stockfish.exe stockfish_armv8
 ```
 </details>
 
+---
+
+# Lower compilation time
+
+It is possible to lower the compile time on cpu multi core using make with the flag *-j \<n_jobs\>*, where \<n_jobs\> is the number of jobs (commands) to run simultaneously. The flag *-j* enables one job for each logical CPU core. 
+
+```bash
+make -j <n_jobs> profile-build ARCH=x86-64-modern COMP=mingw
+```
+
+---
+
+# Optimize for your CPU
+
+To get the max speedup for your CPU (1.5% on Ivy Bridge) simply prepend the shell variable `CXXFLAGS='-march=native'` to the `make` command. At example, for a CPU Sandy/Ivy Bridge use this command:
+
+```bash
+CXXFLAGS='-march=native' make -j profile-build ARCH=x86-64-modern COMP=gcc
+```
+
+To view the compiler flags for your CPU: 
+
+```
+# for gcc
+gcc -Q -march=native --help=target | grep -v "\[disabled\]"
+
+# for clang
+clang -E - -march=native -###
+```
+
+*-march=native* implies *-mtune=native*, below a high level explanation of the compiler flags *-march* and *-mtune*, view the [gcc manual](https://gcc.gnu.org/onlinedocs/gcc-5.3.0/gcc/x86-Options.html#x86-Options) for more technically sound details:
+
+  * *-march*: determines what instruction sets are used in the binary. An instruction set is the list of commands implemented by the cpu. **The generated code may not run at all on processors other than the one indicated.**
+
+  * *-mtune*: determines the cost model that is used when generating code. The cost model describes how long it takes the cpu to do operations. This information is used by the scheduler to decide what operations to use and in what order.
