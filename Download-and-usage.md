@@ -26,14 +26,12 @@ _Note: You may also try [[compiling from source]] the [latest commit](https://gi
 
 ### Choosing a binary
 
-#### BMI2
+* **BMI2**
+  * **Intel**: 4th Gen and newer.
+  * **AMD**: Zen 3 and newer.
 
-* **Intel**: 4th Gen and newer.
-* **AMD**: Zen 3 and newer.
-
-#### AVX2
-
-* **AMD**: Zen, Zen+ and Zen 2.
+* **AVX2**
+  * **AMD**: Zen, Zen+ and Zen 2.
 
 ---
 
