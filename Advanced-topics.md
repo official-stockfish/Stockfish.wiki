@@ -1,10 +1,15 @@
-## Measure the speedup of Stockfish
+## Measure the speed of Stockfish
+
+The "speed of Stockfish" is the number of nodes (positions) Stockfish can search per second. 
+Nodes per second (nps) is a useful benchmark number as the same version of Stockfish playing will play stronger with larger nps.
+Different versions of Stockfish will play at different nps, for example, if the NNUE network architecture changes, but in this case the nps difference is not related to the strength difference.
+
 Notes:
 * Stop all other applications when measuring the speedup of Stockfish
 * Run at least 20 default benches (depth 13) for each build of Stockfish to have accurate measures
 * A speedup of 0.3% could be meaningless (i.e. within the measurement noise)
 
-To measure the speedup of several builds of Stockfish, use one of these applications:
+To measure the speed of several builds of Stockfish, use one of these applications:
 * All OS:
   * [pyshbench](https://github.com/hazzl/pyshbench): Latest release [pyshbench](https://github.com/hazzl/pyshbench/archive/master.zip)
   * bash script `bench_parallel.sh` (run `bash bench_parallel.sh` for the help):
