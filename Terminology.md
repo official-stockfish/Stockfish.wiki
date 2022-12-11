@@ -2,17 +2,20 @@
 
 ### Threads
 
-Also known as "CPUs".
+Also known as "cores" or "CPUs".
 The amount of CPU threads that the engine will use, usually the higher the better.
+Note that a modern CPU will have multiple cores, that typically can run two threads each.
 
 ### Hash
 
 Also known as "memory".
-The amount of RAM that the engine will use, usually the higher the better.
+The amount of Hash is the amount of RAM that the engine will use to store positions in the game tree.
+This information can be reused during the analysis, for example after a transposition, 
+which means usually the higher the Hash the better. See also Transposition Table.
 
 ### Depth
 
-Counter of [iterative deepening](#iterative-deepening) loop at the root of the game tree, thus also known as rootDepth. Regardless of the name, there is no simple connection to the actual depth searched in the game tree. 
+Counter of [iterative deepening](#iterative-deepening) loop at the root of the game tree, thus also known as rootDepth. Regardless of the name, there is no simple connection to the actual depth searched in the game tree. The deepest lines searched are usually quite a bit deeper than the rootDepth. See also [a discussion on rootDepth vs depth](https://github.com/official-stockfish/Stockfish/discussions/3888).
 
 ### Selective Depth
 
@@ -27,12 +30,13 @@ The top N moves and their [principal variations](#principal-variation) can be co
 ### Transposition Table
 
 Also known as "TT".
-A database that stores results of previously performed searches.
+A database / hash table that stores results of previously performed searches. See also Hash.
 
 ### Lazy Symmetric Multiprocessing
 
 Also known as "Lazy SMP".
-The idea of executing the search function on N many threads and share the hash table. This allows for faster filling of the hash table, resulting in a faster and wider search.
+The idea of executing the search function on N many threads and share the Transposition table. This allows for faster filling of the transposition table, resulting in a faster and wider search.
+This approach to parallelism is [known to scale well](https://github.com/official-stockfish/Stockfish/wiki/Useful-data#threading-efficiency-and-elo-gain), especially with longer searches.
 
 ### Iterative deepening
 
@@ -40,7 +44,7 @@ The idea of performing consecutive searches at higher depths each time.
 
 ### Null Move
 
-Also known as "passing move". Null Move Pruning is a technique used internally in search to prune branches in the game tree, if even after a passing move the player to move has a significant advantage.
+Also known as "passing move". TODO
 
 ## Principal Variation Search
 
