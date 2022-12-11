@@ -12,7 +12,7 @@ The amount of RAM that the engine will use, usually the higher the better.
 
 ### Depth
 
-Counter of [iterative deepening](#iterative-deepening) loop. Regardless of the name, there is no simple connection to depth.
+Counter of [iterative deepening](#iterative-deepening) loop at the root of the game tree, thus also known as rootDepth. Regardless of the name, there is no simple connection to the actual depth searched in the game tree. 
 
 ### Selective Depth
 
@@ -40,8 +40,7 @@ The idea of performing consecutive searches at higher depths each time.
 
 ### Null Move
 
-Also known as "passing move".
-**TODO**
+Also known as "passing move". Null Move Pruning is a technique used internally in search to prune branches in the game tree, if even after a passing move the player to move has a significant advantage.
 
 ## Principal Variation Search
 
