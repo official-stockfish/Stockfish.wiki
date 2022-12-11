@@ -78,7 +78,7 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
    <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
 
-## Nibbler
+### Nibbler
 
 1. Engine > Choose engine...
 
