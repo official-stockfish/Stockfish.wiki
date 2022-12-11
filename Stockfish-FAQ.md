@@ -83,7 +83,11 @@ The full plots of win, loss and draw probability are given below:
 
 Show GUIs will be able to show the win/draw/loss probabilities directly, when the `UCI_ShowWDL` engine option is set to True.
 
-The probability of winning or drawing a game, of course depends on the opponent and the time control. With bullet games, the draw rate will lower, and against a weak opponent even a negative score could result in a win. These graphs have been generated for Stockfish playing against Stockfish (so an equally strong opponent), at 60+0.6s per game. The curves are expected to evolve over time, i.e. as the engines get stronger, an evaluation of 0.0 will approach the 100% draw limit. These curves are for SF15.1 (Dec 2022).
+From these probabilities, one can also obtained the expected match score:
+
+<img src="https://user-images.githubusercontent.com/4202567/206895934-f861a6a8-2e60-4592-a8f1-89d9aad8dac4.png" width="800">
+
+The probability of winning or drawing a game, of course depends on the opponent and the time control. With bullet games, the draw rate will lower, and against a weak opponent even a negative score could result in a win. These graphs have been generated from a model derived from fishtest data for Stockfish playing against Stockfish (so an equally strong opponent), at 60+0.6s per game. The curves are expected to evolve over time, i.e. as the engines get stronger, an evaluation of 0.0 will approach the 100% draw limit. These curves are for SF15.1 (Dec 2022).
 
 ---
 
