@@ -1,79 +1,3 @@
-## Download Stockfish
-
-_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
-
-### Official
-
-#### Latest release
-
-* https://stockfishchess.org/download/
-
-#### Latest development builds
-
-1. [Log in to Github](https://github.com/login/)
-2. Navigate our [Actions](https://github.com/official-stockfish/Stockfish/actions?query=branch%3Amaster+event%3Apush+is%3Asuccess)
-3. Click on the first workflow run
-4. Scroll to the bottom of the page
-5. Select the corresponding binary
-
-_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
-
-### Unofficial
-
-#### Latest development builds
-
-* https://abrok.eu/stockfish/
-
-### Choosing a binary
-
-#### BMI2
-
-* **Intel**: 4th Gen and newer.
-* **AMD**: Zen 3 and newer.
-
-#### AVX2
-
-* **AMD**: Zen, Zen+ and Zen 2.
-
----
-
-## Download a Chess GUI
-
-A chess graphical user interface allows you to interact with the engine in a user friendly way.
-
-Popular GUIs are:
-
-* Free:
-  * [Arena](http://www.playwitharena.de/)
-  * [BanksiaGUI](https://banksiagui.com/download/)
-  * [Cutechess](https://github.com/cutechess/cutechess/releases)
-  * [Nibbler](https://github.com/rooklift/nibbler/releases)
-  * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
-  * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
-
-* Paid:
-  * [Chessbase](https://chessbase.com/)
-
-_Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish and settings might be limited._
-
-* Online:
-  * [Lichess analysis](https://lichess.org/analysis)
-  * [Chess.com analysis](https://www.chess.com/analysis)
-
----
-
-## Play against Stockfish
-
-**TODO**
-
----
-
-## Analyze with Stockfish
-
-**TODO**
-
----
-
 ## Interpretation of the Stockfish evaluation.
 
 The evaluation of a position that results from search has traditionally been measured in `pawns` or `centipawns` (1 pawn = 100 centipawns). A value of 1, implied a 1 pawn advantage. However, with engines being so strong, and the NNUE evaluation being much less tied to material value, a new scheme was needed. The new normalized evaluation is now linked to the probability of winning, with a 1.0 pawn advantage being a 0.5 (that is 50%) win probability. An evaluation of 0.0 means equal chances for a win or a loss, but also nearly 100% chance of a draw.
@@ -92,7 +16,7 @@ The probability of winning or drawing a game, of course, depends on the opponent
 
 ## Optimal settings
 
-To get the best possible evaluation or the strongest move for a given position, the key thing is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
+To get the best possible evaluation or the strongest move for a given position, the key is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
 
 The following settings are important as well:
 
