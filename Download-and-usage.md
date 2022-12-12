@@ -52,6 +52,7 @@ Popular GUIs are:
     * [Change settings](#nibbler-1)
   * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
   * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
+  * [xboard](https://www.gnu.org/software/xboard/)
 
 * Paid:
   * [Chessbase](https://chessbase.com/)
