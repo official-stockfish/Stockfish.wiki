@@ -1,13 +1,30 @@
-## Welcome to Stockfish!
-
-[Stockfish](https://stockfishchess.org/) is a free, powerful and open-source UCI chess engine derived from Glaurung 2.1. <br>
+[Stockfish](https://stockfishchess.org/) is a free, powerful and open-source UCI chess engine derived from Glaurung 2.1.  
 Stockfish is not a complete chess program and requires a UCI-compatible graphical user interface (GUI) (e.g. XBoard with PolyGlot, Scid, Cute Chess, eboard, Arena, Sigma Chess, Shredder, Chess Partner or Fritz) in order to be used comfortably.  
 Read the documentation for your GUI of choice for information about how to use Stockfish with it.
 
-Stockfish features two evaluation functions for chess:  
-1. The efficiently updatable neural network (NNUE) based evaluation is the default and by far the strongest.  
-2. The classical evaluation based on handcrafted terms remains available.  
+* [Download and install](Download-and-usage#download-stockfish) using the official builds
 
-The strongest network is integrated in the binary and will be automatically downloaded during the build process.  
-NNUE evaluation benefits from the vector intrinsics available on most CPUs (sse2, avx2, neon, or similar).
+* [Build Stockfish](Compiling-from-source) from source
+  * [Linux](Compiling-from-source#linux)
+  * [Windows](Compiling-from-source#windows)
+  * [macOS](Compiling-from-source#macos)
 
+# Support
+
+If you're looking for any kind of assistance with Stockfish.
+
+* [Discord](https://discord.gg/GWDRS3kU6R)
+* [Github discussions](https://github.com/official-stockfish/Stockfish/discussions/categories/q-a)
+
+# Guides
+
+* General
+  * [FAQ](Stockfish-FAQ)
+  * [Download Stockfish](Download-and-usage#download-stockfish)
+  * [Download GUI](Download-and-usage#download-a-chess-gui)
+  * [Install in GUI](Download-and-usage#install-in-a-chess-gui)
+
+* [Developers](Developers)
+  * [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
+  * [Contributing](Developers##participating-in-the-project)
+  * [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
