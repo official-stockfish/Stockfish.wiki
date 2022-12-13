@@ -28,3 +28,13 @@ If you're looking for any kind of assistance with Stockfish.
   * [Using Stockfish in your project](Developers#using-stockfish-in-your-own-project)
   * [Contributing](Developers#participating-in-the-project)
   * [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
+
+# Related repositories
+
+* Trainer: [glinscott/nnue-pytorch](https://github.com/glinscott/nnue-pytorch)
+* Fishtest: [glinscott/fishtest](https://github.com/glinscott/fishtest)
+* Fishtest worker setup: [ppigazzini/worker-setup](https://github.com/ppigazzini/worker-setup)
+* Website: [daylen/stockfish-web](https://github.com/daylen/stockfish-web)
+* Mac app: [daylen/stockfish-mac](https://github.com/daylen/stockfish-mac)
+* Matetrack: [vondele/matetrack](https://github.com/vondele/matetrack)
+* WDL model: [vondele/WLD_model](https://github.com/vondele/WLD_model)
