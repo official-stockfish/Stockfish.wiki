@@ -1,18 +1,3 @@
-## Contempt measurements
-
-Data that shows dependance of elo difference between SFdev of october 2018 and older versions of Stockfish depending on contempt value (The SFdev used is approx. 40Elo above SF9).
-Upper and lower bounds represent value with maximum error.
-
-| Opponent |                           STC                           |                           LTC                           |
-|:--------:|:-------------------------------------------------------:|:-------------------------------------------------------:|
-|     7    | <img src="https://i.imgur.com/hnckGJO.png" width="400"> | <img src="https://i.imgur.com/0zRWEEF.png" width="400"> |
-|     8    | <img src="https://i.imgur.com/O7krCsC.png" width="400"> | <img src="https://i.imgur.com/IjAUWDc.png" width="400"> |
-|     9    | <img src="https://i.imgur.com/B1w9N05.png" width="400"> | <img src="https://i.imgur.com/pdYUcP0.png" width="400"> |
-
-Full data with values https://docs.google.com/spreadsheets/d/1R_eopD8_ujlBbt_Q0ygZMvuMsP1sc4UyO3Md4qL1z5M/edit#gid=1878521689
-
----
-
 ## Depth vs. TC
 
 Newer and older results showing the average depth for games at fishtest conditions
@@ -21,36 +6,34 @@ Newer and older results showing the average depth for games at fishtest conditio
 |:----------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|
 | <img src="https://user-images.githubusercontent.com/4202567/168158280-898935eb-8213-4ef5-9474-3cc590af23bf.png" width="400"> | <img src="https://user-images.githubusercontent.com/4202567/47263897-1d6f7380-d50b-11e8-871a-ff21d83e3f6c.png" width="400"> |
 
----
 
-## Elo change with respect to TC
-
-Here is the result of some scaling tests with the 2moves book. 40000 games each (STC=10+0.1, LTC=60+0.6)
-
-|         |  SF7 -> SF8  |  SF8 -> SF9 | SF9 -> SF10 |
-|:-------:|:------------:|:-----------:|:-----------:|
-| Elo STC |  95.91 +-2.3 | 58.28 +-2.3 | 71.03 +-2.4 |
-| Elo LTC | 100.40 +-2.1 | 68.55 +-2.1 | 65.55 +-2.2 |
-
-So we see that the common wisdom that increased TC causes elo compression is not always true.
-
-See https://github.com/official-stockfish/Stockfish/issues/1859#issuecomment-449624976
 
 ---
 
-## TC dependence of certain terms in search
+## Elo cost of small Hash
 
-Discussed here https://github.com/official-stockfish/Stockfish/pull/2401#issuecomment-552768526
+We measure the influence of Hash on the playing strength, using games of SF15.1 at LTC (60+0.6s) on the UHO book.
+Hash is varied between 1 and 64 MB in powers of two, leading to as average hashfull between 100 and 900 per thousand.
+The data suggests that keeping hashfull below 30% is best to maintain strength.
 
-<img src="https://user-images.githubusercontent.com/4202567/68650355-17d53900-0525-11ea-9d5d-b2482e7e73cf.png" width="800">
+<img src="https://user-images.githubusercontent.com/4202567/207243227-aa27c447-c023-4602-9c58-b681ad4b16f0.png" width="800">
 
----
+<details>
+  <summary><code>Raw data for the above graph</code></summary><br>
 
-## Elo contributions from various evaluation terms
+| Hash |  Hashfull |   Elo | Elo-err |
+|-----:|----------:|------:|--------:|
+|  01  |     902   | -47.80|     8.80|
+|  02  |     825   | -29.50|    13.10|
+|  04  |     689   | -21.50|    13.30|
+|  08  |     513   | -10.70|    11.00|
+|  16  |     336   |   0.70|    12.80|
+|  32  |     199   |  -3.80|    13.00|
+|  64  |     109   |   0.00|     0.00|
 
-See spreadsheet at: https://github.com/official-stockfish/Stockfish/files/3828738/Stockfish.Feature.s.Estimated.Elo.worth.1.xlsx
 
-_Note: The estimated elo worth for various features might be outdated, or might get outdated soon._
+</details>
+
 
 ---
 
@@ -298,3 +281,49 @@ Measured playing games of 5+0.05s, with SF 7 - 15, using the three different boo
 | SF15 | 554.5 |     26.4 |     4.1 |      5.9 |
 
 </details>
+
+## Contempt measurements
+
+Older SF (around SF10) had contempt that worked rather well. This data shows the dependence of Elo difference between SFdev of October 2018 and older versions of Stockfish depending on contempt value (The SFdev used is approx. 40Elo above SF9).
+Upper and lower bounds represent value with maximum error.
+
+| Opponent |                           STC                           |                           LTC                           |
+|:--------:|:-------------------------------------------------------:|:-------------------------------------------------------:|
+|     7    | <img src="https://i.imgur.com/hnckGJO.png" width="400"> | <img src="https://i.imgur.com/0zRWEEF.png" width="400"> |
+|     8    | <img src="https://i.imgur.com/O7krCsC.png" width="400"> | <img src="https://i.imgur.com/IjAUWDc.png" width="400"> |
+|     9    | <img src="https://i.imgur.com/B1w9N05.png" width="400"> | <img src="https://i.imgur.com/pdYUcP0.png" width="400"> |
+
+Full data with values https://docs.google.com/spreadsheets/d/1R_eopD8_ujlBbt_Q0ygZMvuMsP1sc4UyO3Md4qL1z5M/edit#gid=1878521689
+
+---
+
+---
+
+## Elo change with respect to TC
+
+Here is the result of some scaling tests with the 2moves book. 40000 games each (STC=10+0.1, LTC=60+0.6)
+
+|         |  SF7 -> SF8  |  SF8 -> SF9 | SF9 -> SF10 |
+|:-------:|:------------:|:-----------:|:-----------:|
+| Elo STC |  95.91 +-2.3 | 58.28 +-2.3 | 71.03 +-2.4 |
+| Elo LTC | 100.40 +-2.1 | 68.55 +-2.1 | 65.55 +-2.2 |
+
+So we see that the common wisdom that increased TC causes elo compression is not always true.
+
+See https://github.com/official-stockfish/Stockfish/issues/1859#issuecomment-449624976
+
+---
+
+## TC dependence of certain terms in search
+
+Discussed here https://github.com/official-stockfish/Stockfish/pull/2401#issuecomment-552768526
+
+<img src="https://user-images.githubusercontent.com/4202567/68650355-17d53900-0525-11ea-9d5d-b2482e7e73cf.png" width="800">
+
+---
+
+## Elo contributions from various evaluation terms
+
+See spreadsheet at: https://github.com/official-stockfish/Stockfish/files/3828738/Stockfish.Feature.s.Estimated.Elo.worth.1.xlsx
+
+_Note: The estimated elo worth for various features might be outdated, or might get outdated soon._
