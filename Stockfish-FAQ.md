@@ -49,26 +49,3 @@ A higher value weakens the quality of the best move computed, as resources are u
 Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and there is no established mechanism to communicate such an error back to the GUI.
 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish or any other engine, then by all means report it to that GUI's developers.
-
----
-
-## Contribute to Stockfish
-
-New commits to stockfish can mostly be categorised in 2 categories:
-* Non functional changes
-* Functional changes
-
-### Non functional changes
-
-Changes that don't change the search behaviour, for example:
-1. Code cleanups
-2. Comments
-3. New commands
-
-### Functional changes
-
-These change the search behaviour and lead to a different search tree.  
-Every functional patch (commit) has to be verified by [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
-
-You can follow the steps described in our Fishtest wiki, to create your first test.  
-https://github.com/glinscott/fishtest/wiki/Creating-my-first-test
