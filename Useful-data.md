@@ -12,11 +12,12 @@ Newer and older results showing the average depth for games at fishtest conditio
 
 ## Elo cost of small Hash
 
-We measure the influence of Hash on the playing strength, using games of SF15.1 at LTC (60+0.6s) on the UHO book.
-Hash is varied between 1 and 64 MB in powers of two, leading to as average hashfull between 100 and 900 per thousand.
+We measure the influence of Hash on the playing strength, using games of SF15.1 at LTC (60+0.6s) and VLTC (240+2.4s) on the UHO book.
+Hash is varied between 1 and 64 MB and 256MB in powers of two, leading to as average hashfull between 100 and 950 per thousand.
 The data suggests that keeping hashfull below 30% is best to maintain strength.
 
-<img src="https://user-images.githubusercontent.com/4202567/207243227-aa27c447-c023-4602-9c58-b681ad4b16f0.png" width="800">
+<img src="https://user-images.githubusercontent.com/4202567/207459494-5fe1c0c0-b06d-420b-8415-0ea8bfb1bac0.png" width="800">
+
 
 <details>
   <summary><code>Raw data for the above graph</code></summary><br>
@@ -30,6 +31,18 @@ The data suggests that keeping hashfull below 30% is best to maintain strength.
 |  16  |     336   |   0.70|    12.80|
 |  32  |     199   |  -3.80|    13.00|
 |  64  |     109   |   0.00|     0.00|
+
+| Hash |  Hashfull |   Elo | Elo-err |
+|-----:|----------:|------:|--------:|
+|   H001   |    947 |  -95.20  |   6.60|
+|   H002   |    943 |  -67.40  |   5.70|
+|   H004   |    931 |  -52.40  |   6.20|
+|   H008   |    865 |  -32.30  |   4.20|
+|   H016   |    766 |  -21.40  |   7.30|
+|   H032   |    591 |  -12.10  |   6.10|
+|   H064   |    397 |   -0.80  |   6.60|
+|   H128   |    239 |   -1.00  |   7.50|
+|   H256   |    131 |    0.00  |   0.00|
 
 
 </details>
