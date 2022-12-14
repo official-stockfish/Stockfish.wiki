@@ -26,7 +26,7 @@ tl;dr: Maximum - 1 or 2 threads.
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
-[More detailed results](Useful-data#threading-efficiency-and-elo-gain) of the efficiency of threading are available.
+[More detailed results](Useful-data#threading-efficiency-and-elo-gain) on the efficiency of threading are available.
 
 #### Hash
 
@@ -34,7 +34,7 @@ tl;dr: Maximum - 1 or 2GiB RAM.
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
-[More detailed results](Useful-data#elo-cost-of-small-hash) of the cost of too little hash are available.
+[More detailed results](Useful-data#elo-cost-of-small-hash) on the cost of too little hash are available.
 
 #### MultiPV
 
@@ -42,7 +42,7 @@ tl;dr: 1.
 
 A higher value weakens the quality of the best move computed, as resources are used to compute other moves.
 
-[More detailed results](Useful-data/_edit#elo-cost-of-using-multipv) of the cost of MultiPV are available.
+[More detailed results](Useful-data#elo-cost-of-using-multipv) on the cost of MultiPV are available.
 
 ---
 
