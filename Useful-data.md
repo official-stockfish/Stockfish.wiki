@@ -47,6 +47,20 @@ The data suggests that keeping hashfull below 30% is best to maintain strength.
 
 </details>
 
+---
+
+## Elo cost of using MultiPV
+
+MultiPV provides the N best moves, and their associated principal variation. This is a great tool to understand the options available in a given position. However, this information does not come for free, and the computational cost computing it reducing the quality of the bestmove found relative to a search that only needs to find a single line. To quantify this, a tournament has been played with SF 15.1, for MultiPV 1-5, using LTC (60s+0.6s), as well as the UHO book. The following is the result
+
+| MultiPV |   Elo  | Elo-err |
+|--------:|-------:|--------:|
+| 1       | 0.0    | 0.0 | 
+| 2       | -97.2  | 2.1 | 
+| 3       | -156.7 | 2.8 | 
+| 4       | -199.3 | 2.9 | 
+| 5       | -234.5 | 2.8 | 
+
 
 ---
 
