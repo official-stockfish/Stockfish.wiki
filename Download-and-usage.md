@@ -64,6 +64,8 @@ Popular GUIs are:
 
 * Paid:
   * [Chessbase](https://chessbase.com/)
+  * [Hiarcs](https://www.hiarcs.com/chess-explorer.html)
+  * [Shredder](https://www.shredderchess.com/)
 
 _Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish, settings might be limited and speed will be slower._
 
