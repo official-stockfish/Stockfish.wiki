@@ -309,6 +309,18 @@ Measured playing games of 5+0.05s, with SF 7 - 15, using the three different boo
 
 </details>
 
+---
+
+## Branching factor of Stockfish
+
+The branching factor (bf) of Stockfish is defined here such that `nodes = bf ** rootDepth` or equivalently `bf = exp(log(nodes)/rootDepth`.
+
+<img src="https://user-images.githubusercontent.com/4202567/209304926-ce6d0f9a-62be-4e3e-aa78-a93e4900027c.png" width="800">
+
+The trend is the deeper one searches the lower the branching factor, and newer versions of SF have a lower branching factor. A small difference in branching factor leads to very large differences in number of nodes searched. For example, SF9 needs about 130x more nodes than SF15.1 to reach depth 49.
+
+---
+
 ## Contempt measurements
 
 Older SF (around SF10) had contempt that worked rather well. This data shows the dependence of Elo difference between SFdev of October 2018 and older versions of Stockfish depending on contempt value (The SFdev used is approx. 40Elo above SF9).
