@@ -75,7 +75,7 @@ make -j build ARCH=x86-32
 For experienced users looking for performance:
 
 ```bash
-make help ARCH=x86-64-bmi2
+make -j profile-build ARCH=x86-64-bmi2
 ```
 ```bash
 make -j profile-build ARCH=x86-64-bmi2 COMP=gcc COMPCXX=g++-9.0
