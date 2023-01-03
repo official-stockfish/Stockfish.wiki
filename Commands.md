@@ -64,7 +64,7 @@ setoption name Clear Hash
 
 List of options:
 
-  * `Threads` `type spin default 1 min 1 max 512`  
+  * `Threads` `type spin default 1 min 1 max 1024`  
     The number of CPU threads used for searching a position. For best performance, set this equal to the number of CPU cores available.
 
   * `Hash` `type spin default 16 min 1 max 33554432`  
