@@ -71,3 +71,9 @@ On the other hand, the GUI must carefully check fens. If you find a GUI through 
 ## Does Stockfish support chess variants ?
 
 The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably [The Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
+
+---
+
+## Can Stockfish use my GPU ?
+
+No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its NNUE evaluation ([see this in-depth description](https://github.com/glinscott/nnue-pytorch/blob/master/docs/nnue.md)) is very effective on CPUs. With extremely short inference times (sub-micro-second), this network can not be efficiently evaluated on GPUs, in particular with the alpha-beta search that Stockfish employs. However, for training networks, Stockfish employs GPUs with effective code that is part of the [NNUE pytorch trainer](https://github.com/glinscott/nnue-pytorch). Other chess engines require GPUs for effective evaluation, as they are based on large convolutional or transformer networks, and use a search algorithm that allows for batching evaluations. See also [the Leela Chess Zero (lc0) project.](https://github.com/LeelaChessZero/lc0).
