@@ -46,6 +46,10 @@ The idea of performing consecutive searches at higher depths each time.
 
 Also known as "passing move". TODO
 
+### Time Control
+
+Also known as "TC". How the time limits are set for playing a game. For chess engine testing, Stockfish uses 10+0.1s (10 seconds for the game, 0.1 seconds for every move), and 60+0.6s. These TCs are known as STC (short TC) and LTC (long TC).
+
 ## Principal Variation Search
 
 ### Principal Variation
