@@ -2,9 +2,24 @@
 
 _Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
 
-### Official
+### Usage
 
-#### Latest release
+1. First you need to download stockfish in someway, there are multiple options available. Refer to [official-downloads](#official-downloads) and [Unofficial](#Unofficial).
+2. Next you need a [GUI](#download-a-chess-gui), Graphical Userinterface, to convientely use stockfish.
+    There are multiple free and commerical ones available for you, 
+    stockfish itself is *completely free* with all its options.  
+    Commercial GUI's might have more features than others like opening explorer
+    or automatic game analysis.
+3. Now you need to tell the GUI to use stockfish, [Install in a Chess GUI](#install-in-a-chess-gui) explains how you can do that with Nibbler or Arena.  
+    If you use a different GUI please read the GUI's manual.
+4. Ultimately you have to change the [settings](#change-settings) of stockfish to get the best possible analysis. 
+
+
+
+---
+#### Official downloads
+
+##### Latest release (Stockfish 15.1)
 
 https://stockfishchess.org/download/
 
@@ -15,7 +30,7 @@ https://stockfishchess.org/download/
   * `brew install stockfish`
 * [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
 
-#### Latest development builds
+##### Latest development builds
 
 1. [Log in to Github](https://github.com/login/)
 2. Navigate our [Actions](https://github.com/official-stockfish/Stockfish/actions?query=branch%3Amaster+event%3Apush+is%3Asuccess)
@@ -23,26 +38,28 @@ https://stockfishchess.org/download/
 4. Scroll to the bottom of the page
 5. Select the corresponding binary
 
+On our discord server you may also get a link to the latest version by doing
+`/dev-builds`
+
 _Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
 
-### Unofficial
+#### Unofficial
 
-#### Latest development builds
+##### Latest development builds
 
 * https://abrok.eu/stockfish/
 
-### Choosing a binary
+* Choose a binary
+    * **BMI2**
+        * **Intel**: 4th Gen and newer.
+        * **AMD**: Zen 3 and newer.
 
-* **BMI2**
-  * **Intel**: 4th Gen and newer.
-  * **AMD**: Zen 3 and newer.
-
-* **AVX2**
-  * **AMD**: Zen, Zen+ and Zen 2.
+    * **AVX2**
+        * **AMD**: Zen, Zen+ and Zen 2.
 
 ---
 
-## Download a Chess GUI
+### Download a Chess GUI
 
 A chess graphical user interface allows you to interact with the engine in a user friendly way.
 
@@ -77,9 +94,9 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
 ---
 
-## Install in a Chess GUI
+### Install in a Chess GUI
 
-### Arena
+#### Arena
 
 1. Engines > Install New Engine...
 
@@ -89,7 +106,7 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
    <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
 
-### Nibbler
+#### Nibbler
 
 1. Engine > Choose engine...
 
@@ -101,30 +118,30 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
 ---
 
-## Change settings
+### Change settings
 
 _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the optimal settings._
 
-### Arena
+#### Arena
 
 * Right click in the engine name > Configure
 
    <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300"><br>
    <img src="https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png" width="300">
 
-### Nibbler
+#### Nibbler
 
 * In the Engine section
 
    <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
 
-### Lichess
+#### Lichess
 
 * In the menu
 
    <img src="https://user-images.githubusercontent.com/63931154/206903008-a672ea93-09a0-4ca7-94e0-2d1228c7c25d.png" width="300">
 
-### Chess.com
+#### Chess.com
 
 * In the settings
 
