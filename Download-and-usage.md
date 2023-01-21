@@ -4,7 +4,7 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 ### Usage
 
-1. First download Stockfish. there are multiple possibilities. Refer to [official-downloads](#official-downloads) and [Unofficial](#Unofficial). Stockfish itself is *completely free* with all its options
+1. First download Stockfish. There are multiple possibilities. Refer to [official-downloads](#official-downloads) and [Unofficial](#Unofficial). Stockfish itself is *completely free* with all its options
 2. Next a [GUI](#download-a-chess-gui) (Graphical User Interface) is needed to conveniently use Stockfish.
     There are multiple free and commercial GUIs available.
     Different GUI's have more or less advanced features, for example an opening explorer or automatic game analysis.
