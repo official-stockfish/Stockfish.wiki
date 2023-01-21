@@ -4,15 +4,12 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 
 ### Usage
 
-1. First you need to download stockfish in someway, there are multiple options available. Refer to [official-downloads](#official-downloads) and [Unofficial](#Unofficial).
-2. Next you need a [GUI](#download-a-chess-gui), Graphical Userinterface, to convientely use stockfish.
-    There are multiple free and commerical ones available for you, 
-    stockfish itself is *completely free* with all its options.  
-    Commercial GUI's might have more features than others like opening explorer
-    or automatic game analysis.
-3. Now you need to tell the GUI to use stockfish, [Install in a Chess GUI](#install-in-a-chess-gui) explains how you can do that with Nibbler or Arena.  
-    If you use a different GUI please read the GUI's manual.
-4. Ultimately you have to change the [settings](#change-settings) of stockfish to get the best possible analysis. 
+1. First download Stockfish. there are multiple possibilities. Refer to [official-downloads](#official-downloads) and [Unofficial](#Unofficial). Stockfish itself is *completely free* with all its options
+2. Next a [GUI](#download-a-chess-gui) (Graphical User Interface) is needed to conveniently use Stockfish.
+    There are multiple free and commercial GUIs available.
+    Different GUI's have more or less advanced features, for example an opening explorer or automatic game analysis.
+3. Now Stockfish must be made available to the GUI. [Install in a Chess GUI](#install-in-a-chess-gui) explains how this can be done in the case of Nibbler or Arena.  If a different GUI is used, please read the GUI's manual.
+4. Ultimately, change the default [settings](#change-settings) of Stockfish to get the best possible analysis for the particular computer. 
 
 
 
