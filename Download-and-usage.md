@@ -27,6 +27,15 @@ https://stockfishchess.org/download/
   * `brew install stockfish`
 * [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
 
+#### Choose a binary
+
+##### BMI2
+* **Intel**: 4th Gen and newer.
+* **AMD**: Zen 3 and newer.
+
+##### AVX2
+* **AMD**: Zen, Zen+ and Zen 2.
+
 ##### Latest development builds
 
 1. [Log in to Github](https://github.com/login/)
@@ -45,14 +54,6 @@ _Note: You may also try [[compiling from source]] the [latest commit](https://gi
 ##### Latest development builds
 
 * https://abrok.eu/stockfish/
-
-* Choose a binary
-    * **BMI2**
-        * **Intel**: 4th Gen and newer.
-        * **AMD**: Zen 3 and newer.
-
-    * **AVX2**
-        * **AMD**: Zen, Zen+ and Zen 2.
 
 ---
 
