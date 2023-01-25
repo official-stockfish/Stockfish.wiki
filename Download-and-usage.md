@@ -44,46 +44,47 @@ _Note: You may also try [[compiling from source]] the [latest commit](https://gi
 ## Choose a binary
 
 * **BMI2**
-  * **Intel**: 4th Gen and newer.
-  * **AMD**: Zen 3 and newer.
+  * **Intel**: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
+  * **AMD**: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
 
 * **AVX2**
-  * **AMD**: Zen, Zen+ and Zen 2.
+  * **AMD**: Zen, Zen+ and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
 
 ---
 
 # Download a Chess GUI
 
-A chess graphical user interface allows you to interact with the engine in a user friendly way.
+A chess graphical user interface allows you to interact with the engine in a user-friendly way. Popular GUIs are:
 
-Popular GUIs are:
+## Free
 
-* Free:
-  * [Arena](http://www.playwitharena.de/)
-    * [How to install Stockfish](#arena)
-    * [Change settings](#arena-1)
-  * [BanksiaGUI](https://banksiagui.com/download/)
-  * [Cutechess](https://github.com/cutechess/cutechess/releases)
-  * [Nibbler](https://github.com/rooklift/nibbler/releases)
-    * [How to install Stockfish](#nibbler)
-    * [Change settings](#nibbler-1)
-  * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
-  * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
-  * [ChessX](https://chessx.sourceforge.io)
-  * [XBoard](https://www.gnu.org/software/xboard/#download)
+* [Arena](http://www.playwitharena.de/)
+  * [How to install Stockfish](#arena)
+  * [Change settings](#arena-1)
+* [Nibbler](https://github.com/rooklift/nibbler/releases)
+  * [How to install Stockfish](#nibbler)
+  * [Change settings](#nibbler-1)
+* [BanksiaGUI](https://banksiagui.com/download/)
+* [Cutechess](https://github.com/cutechess/cutechess/releases)
+* [ChessX](https://chessx.sourceforge.io)
+* [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
+* [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
+* [XBoard](https://www.gnu.org/software/xboard/#download)
 
-* Paid:
-  * [Chessbase](https://chessbase.com/)
-  * [Hiarcs](https://www.hiarcs.com/chess-explorer.html)
-  * [Shredder](https://www.shredderchess.com/)
+## Paid
+
+* [Chessbase](https://chessbase.com/)
+* [Hiarcs](https://www.hiarcs.com/chess-explorer.html)
+* [Shredder](https://www.shredderchess.com/)
+
+## Online
 
 _Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish, settings might be limited and speed will be slower._
 
-* Online:
-  * [Lichess](https://lichess.org/analysis)
-    * [Change settings](#lichess)
-  * [Chess.com](https://www.chess.com/analysis)
-    * [Change settings](#chesscom)
+* [Lichess](https://lichess.org/analysis)
+  * [Change settings](#lichess)
+* [Chess.com](https://www.chess.com/analysis)
+  * [Change settings](#chesscom)
 
 ---
 
