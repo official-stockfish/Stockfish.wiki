@@ -61,15 +61,15 @@ A chess graphical user interface allows you to interact with the engine in a use
 * [Arena](http://www.playwitharena.de/)
   * [How to install Stockfish](#arena)
   * [Change settings](#arena-1)
-* [Nibbler](https://github.com/rooklift/nibbler/releases)
+* [Nibbler](https://github.com/rooklift/nibbler/releases) ([source code](https://github.com/rooklift/nibbler))
   * [How to install Stockfish](#nibbler)
   * [Change settings](#nibbler-1)
 * [BanksiaGUI](https://banksiagui.com/download/)
-* [Cutechess](https://github.com/cutechess/cutechess/releases)
-* [ChessX](https://chessx.sourceforge.io)
-* [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)
-* [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)
-* [XBoard](https://www.gnu.org/software/xboard/#download)
+* [Cutechess](https://github.com/cutechess/cutechess/releases) ([source code](https://github.com/cutechess/cutechess))
+* [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/))
+* [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2))
+* [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/))
+* [XBoard](https://www.gnu.org/software/xboard/#download) ([source code](https://ftp.gnu.org/gnu/xboard/))
 
 ## Paid
 
