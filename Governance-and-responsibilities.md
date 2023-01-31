@@ -67,7 +67,7 @@ Collaborators have "Write" permission level
 **Maintainers**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)
 
 ### Networks
-**Link**: https://data.stockfishchess.org/  
+**Server**: data.stockfishchess.org see also https://tests.stockfishchess.org/nns  
 **Owner**: [@noobpwnftw](https://github.com/noobpwnftw)  
 **Maintainers**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur) [@noobpwnftw](https://github.com/noobpwnftw) [@vondele](https://github.com/vondele)
 
