@@ -1,4 +1,4 @@
-## Interpretation of the Stockfish evaluation.
+# Interpretation of the Stockfish evaluation.
 
 The evaluation of a position that results from search has traditionally been measured in `pawns` or `centipawns` (1 pawn = 100 centipawns). A value of 1, implied a 1 pawn advantage. However, with engines being so strong, and the NNUE evaluation being much less tied to material value, a new scheme was needed. The new normalized evaluation is now linked to the probability of winning, with a 1.0 pawn advantage being a 0.5 (that is 50%) win probability. An evaluation of 0.0 means equal chances for a win or a loss, but also nearly 100% chance of a draw.
 
@@ -14,13 +14,13 @@ The probability of winning or drawing a game, of course, depends on the opponent
 
 ---
 
-## Optimal settings
+# Optimal settings
 
 To get the best possible evaluation or the strongest move for a given position, the key is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
 
 The following settings are important as well:
 
-#### Threads
+## Threads
 
 tl;dr: Maximum - (1 or 2 threads).
 
@@ -28,7 +28,7 @@ Set the number of threads to the maximum available, possibly leaving 1 or 2 thre
 
 [More detailed results](Useful-data#threading-efficiency-and-elo-gain) on the efficiency of threading are available.
 
-#### Hash
+## Hash
 
 tl;dr: Maximum - (1 or 2 GiB RAM) .
 
@@ -36,7 +36,7 @@ Set the hash to nearly the maximum amount of memory (RAM) available, leaving som
 
 [More detailed results](Useful-data#elo-cost-of-small-hash) on the cost of too little hash are available.
 
-#### MultiPV
+## MultiPV
 
 tl;dr: 1.
 
@@ -46,7 +46,7 @@ A higher value weakens the quality of the best move computed, as resources are u
 
 ---
 
-## The Elo rating of Stockfish
+# The Elo rating of Stockfish
 
 "What is the Elo of Stockfish?": A seemingly simple question, with no easy answer. First, the obvious: it is higher than any human Elo, and when SF 15.1 ranked with more than 4000 Elo on some rating lists, [YouTube knew](https://www.youtube.com/watch?v=wFALbm4gFoc).
 
@@ -60,7 +60,7 @@ Finally, rating Stockfish on a human scale (e.g. FIDE Elo) has become an almost 
 
 ---
 
-## Stockfish crashed
+# Stockfish crashed
 
 Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and within the UCI protocol there is no established mechanism to communicate such an error back to the GUI. Therefore Stockfish is written with the expectation that the input fen is correct.
 
@@ -68,12 +68,12 @@ On the other hand, the GUI must carefully check fens. If you find a GUI through 
 
 ---
 
-## Does Stockfish support chess variants ?
+# Does Stockfish support chess variants ?
 
 The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably [The Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
 
 ---
 
-## Can Stockfish use my GPU ?
+# Can Stockfish use my GPU ?
 
 No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its NNUE evaluation ([see this in-depth description](https://github.com/glinscott/nnue-pytorch/blob/master/docs/nnue.md)) is very effective on CPUs. With extremely short inference times (sub-micro-second), this network can not be efficiently evaluated on GPUs, in particular with the alpha-beta search that Stockfish employs. However, for training networks, Stockfish employs GPUs with effective code that is part of the [NNUE pytorch trainer](https://github.com/glinscott/nnue-pytorch). Other chess engines require GPUs for effective evaluation, as they are based on large convolutional or transformer networks, and use a search algorithm that allows for batching evaluations. See also the [Leela Chess Zero (Lc0) project](https://github.com/LeelaChessZero/lc0).
