@@ -22,7 +22,7 @@ Current Testing Criteria
 
 ---
 
-## Current Development
+# Current Development
 
 <div align="center">
 
@@ -46,7 +46,7 @@ Current Testing Criteria
 
 ---
 
-## Stockfish Progression
+# Stockfish Progression
 
 <div align="center">
 
@@ -56,24 +56,26 @@ Current Testing Criteria
 
 ---
 
-### Version Progression
+# Version Comparison
+
+## Elo Progression
 
 | [![][graph-daily1]][graph-daily1] | [![][graph-daily8]][graph-daily8] |
 |:---------------------------------:|:---------------------------------:|
 
-### 30 Day Average
+## 30 Day Average
 
 | [![][graph-thirty1]][graph-thirty1] | [![][graph-thirty8]][graph-thirty8] |
 |:-----------------------------------:|:-----------------------------------:|
 
-### Draw Percentage vs Elo
+## Draw Percentage vs Elo
 
 | [![][graph-dve1]][graph-dve1] | [![][graph-dve8]][graph-dve8] |
 |:-----------------------------:|:-----------------------------:|
 
 ---
 
-## Historical Information
+# Historical Information
 
 <details>
   <summary><code>Stockfish 3 Development (01/03/13 - 30/04/13)</code></summary><br>
@@ -443,7 +445,7 @@ Current Testing Criteria
 
 ---
 
-## External Links
+# External Links
 
 There are several pages on the web run by chess engine fans. Some collect progress of Stockfish
 over previous stable versions and development builds. Some compare Stockfish progress to other
