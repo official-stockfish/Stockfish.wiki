@@ -1,3 +1,4 @@
+
 # Depth vs. TC
 
 Newer and older results showing the average depth for games at fishtest conditions
@@ -212,7 +213,7 @@ _Note: Numbers will depend on the precise hardware. The model was verified quite
 
 In a collection of a few million games, the longest was [902 plies](https://github.com/protonspring/Stockfish/files/4532568/long.pgn.txt).
 
-<img src="https://user-images.githubusercontent.com/4202567/80273698-ed42fb00-86d4-11ea-8a69-ac1803cff7a3.png" width="800">
+<img src="https://user-images.githubusercontent.com/4202567/217919261-d3575d01-4aba-449f-9cf1-b5148afc7da2.png" width="800">
 
 ---
 
