@@ -82,7 +82,6 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
-| 01/03/13 | [Fishtest] Introduced |
 | 04/03/13 | [master][040313-master] vs [Stockfish 2.3.1]<br><sub>`Bench: 4968764`<br>Increase see prune depth<br>[\[differences\]][040313-dif] `226`</sub> | Elo: [15.00][040313-elo1] ±2.8<br><sub>[0-1]: [2906, 13325, 3769]<br>nElo: 26.02 ±4.8<br>[\[raw statistics\]][040313-raw1]</sub> |
 | 11/03/13 | [master][110313A-master] vs [Stockfish 2.3.1]<br><sub>`Bench: 4968764`<br>Be more aggressive on trying to finish iterations<br>[\[differences\]][110313A-dif] `227`</sub> | Elo: [15.49][110313A-elo1] ±2.8<br><sub>[0-1]: [3016, 13077, 3907]<br>nElo: 26.38 ±4.8<br>[\[raw statistics\]][110313A-raw1]</sub> |
 | 11/03/13 | [master][110313B-master] vs [Stockfish 2.3.1]<br><sub>`Bench: 4968764`<br>Check for easy move just once<br>[\[differences\]][110313B-dif] `228`</sub> | Elo: [13.42][110313B-elo1] ±2.8<br><sub>[0-1]: [2974, 13280, 3746]<br>nElo: 23.19 ±4.8<br>[\[raw statistics\]][110313B-raw1]</sub> |
