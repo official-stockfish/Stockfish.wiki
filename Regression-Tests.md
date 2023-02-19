@@ -43,6 +43,7 @@ Current Testing Criteria
 | 01/01/23 | [master][010123-master] vs [Stockfish 15]<br><sub>`Bench: 4015511`<br>Update default net to nn-60fa44e376d9.nnue<br>[\[differences\]][010123-dif] `126`</sub> | Elo: [10.00][010123-elo1] ±0.8<br><sub>[0-2]: [15, 1301, 25667, 2976, 41]<br>nElo: 36.92 ±2.7 &nbsp; PairsRatio: 2.29<br>[\[raw statistics\]][010123-raw1]</sub><br><br>Elo: [23.55][010123-elo1uho] ±1.3<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [59, 4354, 17132, 8377, 78]<br>nElo: 51.05 ±2.8 &nbsp; PairsRatio: 1.92<br>[\[raw statistics\]][010123-raw1uho]</sub> | Elo: [7.10][010123-elo8] ±0.7<br><sub>[0-2]: [6, 529, 18118, 1336, 11]<br>nElo: 32.56 ±3.2 &nbsp; PairsRatio: 2.52<br>[\[raw statistics\]][010123-raw8]<br><br><br><br><br><br><br></sub> |
 | 23/01/23 | [master][230123-master] vs [Stockfish 15]<br><sub>`Bench: 3941848`<br>Update default net to nn-bc24c101ada0.nnue<br>[\[differences\]][230123-dif] `143`</sub> | Elo: [11.37][230123-elo1] ±0.7<br><sub>[0-2]: [9, 1127, 25786, 3048, 30]<br>nElo: 42.95 ±2.7 &nbsp; PairsRatio: 2.71<br>[\[raw statistics\]][230123-raw1]</sub><br><br>Elo: [29.49][230123-elo1uho] ±1.3<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [43, 3893, 17099, 8870, 95]<br>nElo: 64.58 ±2.9 &nbsp; PairsRatio: 2.28<br>[\[raw statistics\]][230123-raw1uho]</sub> | Elo: [9.09][230123-elo8] ±0.8<br><sub>[0-2]: [2, 484, 17984, 1526, 4]<br>nElo: 40.84 ±3.2 &nbsp; PairsRatio: 3.15<br>[\[raw statistics\]][230123-raw8]<br><br><br><br><br><br><br></sub> |
 | 09/02/23 | [master][090223-master] vs [Stockfish 15]<br><sub>`Bench: 3841998`<br>Update default net to nn-1337b1adec5b.nnue<br>[\[differences\]][090223-dif] `162`</sub> | Elo: [12.76][090223-elo1] ±0.8<br><sub>[0-2]: [9, 1089, 25635, 3224, 43]<br>nElo: 47.33 ±2.6 &nbsp; PairsRatio: 2.98<br>[\[raw statistics\]][090223-raw1]</sub><br><br>Elo: [32.71][090223-elo1uho] ±1.3<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [44, 3760, 16821, 9269, 106]<br>nElo: 71.26 ±2.9 &nbsp; PairsRatio: 2.46<br>[\[raw statistics\]][090223-raw1uho]</sub> | Elo: [8.49][090223-elo8] ±0.8<br><sub>[0-2]: [2, 502, 18018, 1473, 5]<br>nElo: 38.38 ±3.2 &nbsp; PairsRatio: 2.93<br>[\[raw statistics\]][090223-raw8]<br><br><br><br><br><br><br></sub> |
+| 18/02/23 | [master][180223-master] vs [Stockfish 15]<br><sub>`Bench: 4283297`<br>Remove one reduction call<br>[\[differences\]][180223-dif] `168`</sub> | Elo: [12.58][180223-elo1] ±0.8<br><sub>[0-2]: [11, 1127, 25591, 3221, 50]<br>nElo: 46.26 ±2.6 &nbsp; PairsRatio: 2.87<br>[\[raw statistics\]][180223-raw1]</sub><br><br>Elo: [31.91][180223-elo1uho] ±1.3<br><sub>**_Book: UHO\_XXL\_+0.90\_+1.19_**<br>[0-2]: [47, 3828, 16804, 9225, 96]<br>nElo: 69.38 ±2.9 &nbsp; PairsRatio: 2.41<br>[\[raw statistics\]][180223-raw1uho]</sub> |
 </div>
 
 ---
@@ -1647,12 +1648,18 @@ chess engines. Here is a collection of some useful links in that regard.
 [090223-raw1]:    https://tests.stockfishchess.org/tests/stats/63e498e6b5f425d71f771dbc
 [090223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63e49921b5f425d71f771dc7
 [090223-raw8]:    https://tests.stockfishchess.org/tests/stats/63e498f0b5f425d71f771dbe
-[google-drive]:   https://drive.google.com/file/d/1-jw5zr9az7o2fY789hRO7k3pfBvQ7vDs/view
-[graph-current]:  https://user-images.githubusercontent.com/64992190/218282946-c368801c-c68a-47f7-8328-b0ef1e3a8a1d.png
-[graph-daily1]:   https://user-images.githubusercontent.com/64992190/218282947-c1183759-1149-4cfe-81d9-7a190f819555.png
-[graph-daily8]:   https://user-images.githubusercontent.com/64992190/218282948-0f1e0491-6e74-4cd0-a74c-830c29d4dfe2.png
-[graph-dve1]:     https://user-images.githubusercontent.com/64992190/218282949-41a91fad-a88b-4455-b9c1-24ea4e98784b.png
+[180223-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...037ef3e18d
+[180223-elo1]:    https://tests.stockfishchess.org/tests/view/63f0d381e74a12625bcc61e5
+[180223-elo1uho]: https://tests.stockfishchess.org/tests/view/63f0d392e74a12625bcc61eb
+[180223-master]:  https://github.com/official-stockfish/Stockfish/commit/037ef3e18dc7f5455cc671995ae38d5b4d1fce4a
+[180223-raw1]:    https://tests.stockfishchess.org/tests/stats/63f0d381e74a12625bcc61e5
+[180223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63f0d392e74a12625bcc61eb
+[google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
+[graph-current]:  https://user-images.githubusercontent.com/64992190/219957458-030d8449-d3de-496d-bbcd-0f9be6afd071.png
+[graph-daily1]:   https://user-images.githubusercontent.com/64992190/219957448-76659508-1130-41e0-bc52-8d4cf7bfd219.png
+[graph-daily8]:   https://user-images.githubusercontent.com/64992190/219957449-c34d9f44-c7a1-40cf-8256-bf5e7b6ffef8.png
+[graph-dve1]:     https://user-images.githubusercontent.com/64992190/219957450-c52c3970-2e22-4115-86e5-ecae3fd48ada.png
 [graph-dve8]:     https://user-images.githubusercontent.com/64992190/218282950-ccc7247c-12d9-4018-a4ea-bce0ed4a38f6.png
-[graph-thirty1]:  https://user-images.githubusercontent.com/64992190/218282951-dbd9b0cc-f15e-40f1-9151-8c89f55775e4.png
+[graph-thirty1]:  https://user-images.githubusercontent.com/64992190/219957452-78cb2a3a-b46e-4cec-b3a3-c2e56e7066d4.png
 [graph-thirty8]:  https://user-images.githubusercontent.com/64992190/218282952-534cb975-9b41-4165-84f5-669f08a8804c.png
-[graph-total]:    https://user-images.githubusercontent.com/64992190/218282945-5db38f90-3767-40b4-a633-7d8861fd6ac2.png
+[graph-total]:    https://user-images.githubusercontent.com/64992190/219957445-f800f94a-9e5e-47e5-821f-8891f8aa4941.png
