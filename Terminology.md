@@ -2,7 +2,7 @@
 
 ## Threads
 
-Also known as "cores" or "CPUs".
+Also known as "cores", "CPUs" or "vCPUs".
 The amount of CPU threads that the engine will use, usually the higher the better.
 Note that a modern CPU will have multiple cores, that typically can run two threads each.
 
