@@ -8,17 +8,17 @@ Quit the program as soon as possible.
 
 ## `uci`
 
-Tell engine to use the uci (universal chess interface).  
-This will be sent once, by a GUI, as a first command after program boot to tell the engine to switch to uci mode.  
-After receiving the uci command the engine will identify itself with the `id` command and send the `option` commands to tell the GUI which engine settings the engine supports.  
-After that the engine will send `uciok` to acknowledge the uci mode.  
-If no uciok is sent within a certain time period, the engine task will be killed by the GUI.
+Tell the engine to use the UCI (universal chess interface).  
+This will be sent once, by a GUI, as a first command after the program boots to tell the engine to switch to UCI mode.  
+After receiving the `uci` command the engine will identify itself with the `id` command and send the `option` commands to tell the GUI which engine settings the engine supports.  
+After that, the engine will send `uciok` to acknowledge the UCI mode.  
+If no `uciok` is sent within a certain time period, the engine task will be killed by the GUI.
 
 <details>
   <summary>Example</summary>
 
   ```text
-  uci
+  > uci
   id name Stockfish 15
   id author the Stockfish developers (see AUTHORS file)
 
@@ -56,10 +56,10 @@ One string will be sent for each parameter and this will only be sent when the e
 
 Examples:
 ```
-setoption name Threads value 6
-setoption name SyzygyPath value C:\Chess\tb\tb345;C:\Chess\tb\wdl6;C:\Chess\tb\wdl7
-setoption name UCI_ShowWDL value true
-setoption name Clear Hash
+> setoption name Threads value 6
+> setoption name SyzygyPath value C:\Chess\tb\tb345;C:\Chess\tb\wdl6;C:\Chess\tb\wdl7
+> setoption name UCI_ShowWDL value true
+> setoption name Clear Hash
 ```
 
 List of options:
@@ -78,10 +78,10 @@ List of options:
 
   * `MultiPV` `type spin default 1 min 1 max 500`  
     Output the N best lines (principal variations, PVs) when searching.
-    Leave at 1 for best performance.
+    Leave at 1 for the best performance.
 
   * `Use NNUE` `type check default true`  
-    Toggle between the NNUE and classical evaluation functions. If set to "true", the network parameters must be available to load from file (see also EvalFile), if they are not embedded in the binary.
+    Toggle between the NNUE and classical evaluation functions. If set to `true`, the network parameters must be available to load from the file (see also `EvalFile`), if they are not embedded in the binary.
 
   * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
@@ -97,18 +97,18 @@ List of options:
     These WDL numbers model expected game outcomes for a given evaluation and game ply for engine self-play at fishtest LTC conditions (60+0.6s per game).
 
   * `UCI_LimitStrength` `type check default false`  
-    Enable weaker play aiming for an Elo rating as set by UCI_Elo. This option overrides Skill Level.
+    Enable weaker play aiming for an Elo rating as set by `UCI_Elo`. This option overrides `Skill Level`.
 
   * `UCI_Elo` `type spin default 1350 min 1350 max 2850`  
     If enabled by UCI_LimitStrength, aim for an engine strength of the given Elo.
     This Elo rating has been calibrated at a time control of 60s+0.6s and anchored to CCRL 40/4.
 
   * `Skill Level` `type spin default 20 min 0 max 20`  
-    Lower the Skill Level in order to make Stockfish play weaker (see also UCI_LimitStrength).
-    Internally, MultiPV is enabled, and with a certain probability depending on the Skill Level a weaker move will be played.
+    Lower the `Skill Level` in order to make Stockfish play weaker (see also `UCI_LimitStrength`).
+    Internally, MultiPV is enabled, and with a certain probability depending on the `Skill Level`, a weaker move will be played.
 
   * `SyzygyPath` `type string default <empty>`  
-    Path to the folders/directories storing the Syzygy tablebase files. Multiple directories are to be separated by ";" on Windows and by ":" on Unix-based operating systems. Do not use spaces around the ";" or ":".
+    Path to the folders/directories storing the Syzygy tablebase files. Multiple directories are to be separated by `;` on Windows and by `:` on Unix-based operating systems. Do not use spaces around the `;` or `:`.
 
     Example: `C:\tablebases\wdl345;C:\tablebases\wdl6;D:\tablebases\dtz345;D:\tablebases\dtz6`
 
@@ -139,20 +139,20 @@ List of options:
 
 Usage: `position [fen <fenstring> | startpos ]  moves <move1> .... <movei>`
 
-Set up the position described in fenstring.  
+Set up the position described in `fenstring`.  
 If the game was played from the start position the string `startpos` must be sent.  
 _Note: If this position is from a different game than the last position sent to the engine, the GUI should have sent a `ucinewgame` in between._
 
 Examples:
 ```
-position startpos
-position fen rnbqkbnr/pppppppp/8/8/6P1/8/PPPPPP1P/RNBQKBNR b KQkq - 0 1
-position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 moves g2g4 d7d5 f1g2 c8g4 c2c4
+> position startpos
+> position fen rnbqkbnr/pppppppp/8/8/6P1/8/PPPPPP1P/RNBQKBNR b KQkq - 0 1
+> position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 moves g2g4 d7d5 f1g2 c8g4 c2c4
 ```
 
 ## `ucinewgame`
 
-This is sent to the engine when the next search (started with `position` and `go`) will be from a different game. This can be a new game the engine should play or a new game it should analyse but also the next position from a testsuite with positions only.  
+This is sent to the engine when the next search (started with `position` and `go`) will be from a different game. This can be a new game the engine should play or a new game it should analyze but also the next position from a test suite with positions only.  
 If the GUI hasn't sent a `ucinewgame` before the first `position` command, the engine won't expect any further `ucinewgame` commands as the GUI is probably not supporting the `ucinewgame` command.  
 So the engine will not rely on this command even though all new GUIs should support it.  
 As the engine's reaction to `ucinewgame` can take some time the GUI should always send `isready` after `ucinewgame` to wait for the engine to finish its operation. The engine will respond with `readyok`.
@@ -178,11 +178,11 @@ Parameters:
     Example: After `position startpos` and `go infinite searchmoves e2e4 d2d4` the engine will only search the two moves e2e4 and d2d4 in the initial position.
 
   * `ponder`  
-    Start searching in pondering mode. Do not exit the search in ponder mode, even if it's mate!  
+    Start searching in pondering mode. It won't exit the search in ponder mode, even if it's mate!  
     This means that the last move sent in in the position string is the ponder move.  
-    The engine can do what it wants to do, but after a `ponderhit` command it should execute the suggested move to ponder on.  
+    The engine can do what it wants to do, but after a `ponderhit` command it will execute the suggested move to ponder on.  
     This means that the ponder move sent by the GUI can be interpreted as a recommendation about which move to ponder.  
-    However, if the engine decides to ponder on a different move, it should not display any mainlines as they are likely to be misinterpreted by the GUI because the GUI expects the engine to ponder on the suggested move.
+    However, if the engine decides to ponder on a different move, it won't display any mainlines as they are likely to be misinterpreted by the GUI because the GUI expects the engine to ponder on the suggested move.
 
   * `wtime <x>`  
     White has x ms left on the clock.
@@ -213,7 +213,7 @@ Parameters:
     Search exactly x ms.
 
   * `infinite`  
-    Search until the `stop` command. Do not exit the search without being told so in this mode!
+    Search until the `stop` command. Stockfish won't exit the search without being told so in this mode!
 
   * `perft <x>`  
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
@@ -257,7 +257,7 @@ Display the current position, with ASCII art and FEN.
   <summary>Example</summary>
 
   ```text
-  d
+  > d
 
   +---+---+---+---+---+---+---+---+
   | r | n | b | q | k | b | n | r | 8
@@ -292,7 +292,7 @@ Display the static evaluation of the current position.
   <summary>Example with NNUE enabled</summary>
 
   ```text
-  eval
+  > eval
   info string NNUE evaluation using nn-ad9b42354671.nnue enabled
 
   Contributing terms for the classical eval:
@@ -370,8 +370,8 @@ Display the static evaluation of the current position.
   <summary>Example with NNUE disabled</summary>
 
   ```
-  setoption name Use NNUE value false
-  eval
+  > setoption name Use NNUE value false
+  > eval
   info string classical evaluation enabled
 
   Contributing terms for the classical eval:
@@ -408,8 +408,8 @@ Give information about the compiler and environment used for building a binary.
 ## `export_net [filename]`
 
 Exports the currently loaded network to a file.
-If the currently loaded network is the embedded network and the filename is not specified then the network is saved to the file matching the name of the embedded network, as defined in evaluate.h.
-If the currently loaded network is not the embedded network (some net set through the UCI setoption) then the filename parameter is required and the network is saved into that file.
+If the currently loaded network is the embedded network and the filename is not specified then the network is saved to the file matching the name of the embedded network, as defined in `evaluate.h`.
+If the currently loaded network is not the embedded network (some net set through the UCI `setoption`) then the filename parameter is required and the network is saved into that file.
 
 ## `flip`
 
