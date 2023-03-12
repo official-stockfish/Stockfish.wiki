@@ -1,6 +1,6 @@
-[Stockfish](https://stockfishchess.org/) is a free, powerful and open-source UCI chess engine derived from Glaurung 2.1.  
-Stockfish is not a complete chess program and requires a UCI-compatible graphical user interface (GUI) (e.g. XBoard with PolyGlot, Scid, Cute Chess, eboard, Arena, Sigma Chess, Shredder, Chess Partner or Fritz) in order to be used comfortably.  
-Read the documentation for your GUI of choice for information about how to use Stockfish with it.
+[Stockfish](https://stockfishchess.org/) is a **free, open source, and strong UCI chess engine** derived from Glaurung 2.1 that analyzes chess positions and computes the optimal moves.
+
+Stockfish **does not include a graphical user interface** (GUI) that is required to display a chessboard and to make it easy to input moves. These GUIs are developed independently from Stockfish and are available online. **Read the documentation for your GUI** of choice for information about how to use Stockfish with it.
 
 * [Download and install](Download-and-usage#download-stockfish) using the official builds
 
