@@ -171,6 +171,28 @@ Start calculating on the current position set up with the `position` command.
 There are a number of parameters that can follow this command and all will be sent in the same string.  
 If one parameter is not sent its value will be interpreted as it would not influence the search.  
 
+<details>
+  <summary>Example</summary>
+
+  ```text
+  > position startpos
+  > go depth 5
+  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
+  info depth 1 seldepth 1 multipv 1 score cp 18 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv e2e4
+  info depth 2 seldepth 2 multipv 1 score cp 46 nodes 66 nps 33000 hashfull 0 tbhits 0 time 2 pv d2d4
+  info depth 3 seldepth 2 multipv 1 score cp 51 nodes 120 nps 40000 hashfull 0 tbhits 0 time 3 pv e2e4
+  info depth 4 seldepth 2 multipv 1 score cp 58 nodes 144 nps 48000 hashfull 0 tbhits 0 time 3 pv d2d4
+  info depth 5 seldepth 2 multipv 1 score cp 58 nodes 174 nps 43500 hashfull 0 tbhits 0 time 4 pv d2d4 a7a6
+  bestmove d2d4 ponder a7a6
+  > ucinewgame
+  > position startpos moves g2g4 e7e5 f2f3
+  > go mate 1
+  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
+  info depth 1 seldepth 1 multipv 1 score mate 1 nodes 31 nps 10333 hashfull 0 tbhits 0 time 3 pv d8h4
+  bestmove d8h4
+  ```
+</details>
+
 Parameters:
 
   * `searchmoves <move1> .... <movei>`  
@@ -234,19 +256,9 @@ The engine will continue searching but switch from pondering to normal search.
 
 ## `bench`
 
-This runs a standard search benchmark on a pre-selected assortment of positions. It prints the total combined nodes searched, as well as time taken. This command serves two primary purposes:
-
-* it can be used as a basic nodes-per-second speed benchmark
-
-* the total number of nodes searched can be used as a "signature" or "fingerprint" of the exact search algorithm version in the binary
-
-The main utility of the nodecount signature is to ensure that, when testing possible new patches on Fishtest, the author and workers are working on the exact same code. It also can be used to verify which version or release you have locally. Each functional commit in the Stockfish commit history includes a standardized nodecount signature. (For example, the nodecount signature of [Stockfish 15](https://github.com/official-stockfish/Stockfish/commit/e6e324eb28fd49c1fc44b3b65784f85a773ec61c) is 8129754.)
-
-There are several parameters which can be used to tweak exactly what sort of benchmark is run:
+Performs a standard benchmark using various options. The signature of a version (standard node count) is obtained using all defaults.
 
 Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
-
-The standardized nodecount signature of a version is obtained using all default parameters.
 
 _Note: All parameters are optional._
 
