@@ -275,6 +275,18 @@ If one parameter is not sent its value will be interpreted as it would not influ
 </details>
 
 <details>
+  <summary>Example: go mate</summary>
+
+  ```text
+  > position startpos moves g2g4 e7e5 f2f3
+  > go mate 1
+  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
+  info depth 1 seldepth 1 multipv 1 score mate 1 nodes 31 nps 10333 hashfull 0 tbhits 0 time 3 pv d8h4
+  bestmove d8h4
+  ```
+</details>
+
+<details>
   <summary>Example: MultiPV</summary>
 
   ```text
