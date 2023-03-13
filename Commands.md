@@ -468,7 +468,7 @@ The engine will continue searching but switch from pondering to normal search.
   info depth 17 seldepth 24 multipv 1 score cp -32 nodes 351706 nps 307973 hashfull 161 tbhits 0 time 1142 pv b8c6 f1c4 g8f6 d2d3 f8e7 e1g1 d7d6 a2a4 e8g8 a4a5 c8e6 c4e6 f7e6 a5a6 b7b5 c2c3 d8c8 b1d2 a8b8 b2b4
   bestmove b8c6 ponder f1c4
   ```
-  Stockfish plays `2. ... Nc6` and expects `2. Bc4`
+  Stockfish plays `2. ... Nc6` and expects `3. Bc4`
   ```
   > position startpos moves e2e4 e7e5 g1f3 b8c6 f1c4
   > go ponder movetime 1000
