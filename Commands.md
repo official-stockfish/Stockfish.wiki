@@ -504,9 +504,19 @@ The engine will continue searching but switch from pondering to normal search.
 
 ## `bench`
 
-Performs a standard benchmark using various options. The signature of a version (standard node count) is obtained using all defaults.
+This runs a standard search benchmark on a pre-selected assortment of positions. It prints the total combined nodes searched, as well as time taken. This command serves two primary purposes:
+
+* it can be used as a basic nodes-per-second speed benchmark
+
+* the total number of nodes searched can be used as a "signature" or "fingerprint" of the exact search algorithm version in the binary
+
+The main utility of the nodecount signature is to ensure that, when testing possible new patches on Fishtest, the author and workers are working on the exact same code. It also can be used to verify which version or release you have locally. Each functional commit in the Stockfish commit history includes a standardized nodecount signature. (For example, the nodecount signature of [Stockfish 15](https://github.com/official-stockfish/Stockfish/commit/e6e324eb28fd49c1fc44b3b65784f85a773ec61c) is 8129754.)
+
+There are several parameters which can be used to tweak exactly what sort of benchmark is run:
 
 Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
+
+The standardized nodecount signature of a version is obtained using all default parameters.
 
 _Note: All parameters are optional._
 
