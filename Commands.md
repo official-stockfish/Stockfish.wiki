@@ -529,6 +529,25 @@ _Note: All parameters are optional._
 | `limitType` | string |  `depth`  | `depth`, `perft`, `nodes`, `movetime` or `eval`. | The type of limit                |
 | `evalType`  | string |  `mixed`  | `mixed`, `classical` or `nnue`                   | The evaluation used              |
 
+<details>
+  <summary>Example</summary>
+
+  ```
+  > position startpos
+  > bench 16 1 1 current depth nnue
+
+  Position: 1/1 (rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1)
+  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
+  info depth 1 seldepth 1 multipv 1 score cp 18 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv e2e4
+  bestmove e2e4
+
+  ===========================
+  Total time (ms) : 2
+  Nodes searched  : 21
+  Nodes/second    : 10500
+  ```
+</details>
+
 ## `d`
 
 Display the current position, with ASCII art and FEN.
