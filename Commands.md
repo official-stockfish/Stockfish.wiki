@@ -19,11 +19,11 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
   ```
   > uci
-  id name Stockfish 15
+  id name Stockfish 15.1
   id author the Stockfish developers (see AUTHORS file)
 
   option name Debug Log File type string default
-  option name Threads type spin default 1 min 1 max 512
+  option name Threads type spin default 1 min 1 max 1024
   option name Hash type spin default 16 min 1 max 33554432
   option name Clear Hash type button
   option name Ponder type check default false
@@ -42,7 +42,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name Syzygy50MoveRule type check default true
   option name SyzygyProbeLimit type spin default 7 min 0 max 7
   option name Use NNUE type check default true
-  option name EvalFile type string default nn-6877cd24400e.nnue
+  option name EvalFile type string default nn-ad9b42354671.nnue
   uciok
   ```
 </details>
@@ -156,6 +156,23 @@ This is sent to the engine when the next search (started with `position` and `go
 If the GUI hasn't sent a `ucinewgame` before the first `position` command, the engine won't expect any further `ucinewgame` commands as the GUI is probably not supporting the `ucinewgame` command.  
 So the engine will not rely on this command even though all new GUIs should support it.  
 As the engine's reaction to `ucinewgame` can take some time the GUI should always send `isready` after `ucinewgame` to wait for the engine to finish its operation. The engine will respond with `readyok`.
+
+<details>
+  <summary>Example</summary>
+
+  ```
+  > ucinewgame
+  > isready
+  readyok
+  > position startpos
+  > go infinite
+  ...
+  > ucinewgame
+  > isready
+  readyok
+  > position fen r2q1rk1/p2bbppp/Q7/2p1P2P/8/2p1B3/PPP2P1P/2KR3R w - - 0 17
+  ```
+</details>
 
 ## `isready`
 
