@@ -165,8 +165,10 @@ As the engine's reaction to `ucinewgame` can take some time the GUI should alway
   > isready
   readyok
   > position startpos
-  > go infinite
-  ...
+  > go depth 1
+  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
+  info depth 1 seldepth 1 multipv 1 score cp 18 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv e2e4
+  bestmove e2e4
   > ucinewgame
   > isready
   readyok
