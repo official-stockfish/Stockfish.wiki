@@ -295,7 +295,7 @@ It is required to explicitly set the stack reserve to avoid crashes. See point 5
 
 If you want to use MSVC to get a "optimized" build, you can change these settings in the IDE:
 
-1. Add "NDEBUG;USE_POPCNT;USE_PEXT" to preprocessor definitions. Optionally, depending on your processor's support, add one of the following definitions: USE_AVX512 / USE_AVX2 / USE_SSSE3 / USE_SSE2 / USE_MMX. Also, if your processor supports VNNI instructions, add the USE_AVXVNNI definition.
+1. Add "NDEBUG;USE_POPCNT;USE_PEXT" to preprocessor definitions. Optionally, depending on your processor's support, add one of the following definitions: USE_AVX512 / USE_AVX2 / USE_SSSE3 / USE_SSE2 / USE_MMX. Also, if your processor supports VNNI instructions, add the USE_AVXVNNI definition. For a 64-bit target, if your CPU supports AVX or later extensions set one of the following: /arch:AVX or /arch:AVX2 or /arch:AVX512.
 2. Optimization flags: /O2, /Oi, /Ot, /Oy, /GL
 3. Static link with runtime: /MT.
 4. Disable stack cookies: /GS-.
