@@ -45,6 +45,7 @@ Current Testing Criteria
 | 2023&#8209;02&#8209;09 | [master][090223-master] vs [Stockfish 15]<br><sub>`Bench: 3841998`<br>Update default net to nn-1337b1adec5b.nnue<br>[\[differences\]][090223-dif] `162`</sub> | Elo: [12.76][090223-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;1089,&nbsp;25635,&nbsp;3224,&nbsp;43<br>nElo: 47.33 ±2.6<br>PairsRatio: 2.98<br>[\[raw statistics\]][090223-raw1]</sub> | Elo: [8.49][090223-elo8] ±0.8<br><sub>Ptnml:&nbsp;2,&nbsp;502,&nbsp;18018,&nbsp;1473,&nbsp;5<br>nElo: 38.38 ±3.2<br>PairsRatio: 2.93<br>[\[raw statistics\]][090223-raw8]</sub> | Elo: [32.71][090223-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;44,&nbsp;3760,&nbsp;16821,&nbsp;9269,&nbsp;106<br>nElo: 71.26 ±2.9<br>PairsRatio: 2.46<br>[\[raw statistics\]][090223-raw1uho]</sub> |
 | 2023&#8209;02&#8209;18 | [master][180223-master] vs [Stockfish 15]<br><sub>`Bench: 4283297`<br>Remove one reduction call<br>[\[differences\]][180223-dif] `168`</sub> | Elo: [12.58][180223-elo1] ±0.8<br><sub>Ptnml:&nbsp;11,&nbsp;1127,&nbsp;25591,&nbsp;3221,&nbsp;50<br>nElo: 46.26 ±2.6<br>PairsRatio: 2.87<br>[\[raw statistics\]][180223-raw1]</sub> |  | Elo: [31.91][180223-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;47,&nbsp;3828,&nbsp;16804,&nbsp;9225,&nbsp;96<br>nElo: 69.38 ±2.9<br>PairsRatio: 2.41<br>[\[raw statistics\]][180223-raw1uho]</sub> |
 | 2023&#8209;02&#8209;24 | [master][240223-master] vs [Stockfish 15]<br><sub>`Bench: 4705194`<br>Search tuning at very long time control<br>[\[differences\]][240223-dif] `174`</sub> | Elo: [11.69][240223-elo1] ±0.7<br><sub>Ptnml:&nbsp;10,&nbsp;1151,&nbsp;25692,&nbsp;3105,&nbsp;42<br>nElo: 43.51 ±2.6<br>PairsRatio: 2.71<br>[\[raw statistics\]][240223-raw1]</sub> | Elo: [9.37][240223-elo8] ±0.8<br><sub>Ptnml:&nbsp;1,&nbsp;455,&nbsp;18013,&nbsp;1526,&nbsp;5<br>nElo: 42.48 ±3.1<br>PairsRatio: 3.36<br>[\[raw statistics\]][240223-raw8]</sub> | Elo: [32.42][240223-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;44,&nbsp;3804,&nbsp;16761,&nbsp;9307,&nbsp;84<br>nElo: 70.59 ±2.9<br>PairsRatio: 2.44<br>[\[raw statistics\]][240223-raw1uho]</sub> |
+| 2023&#8209;03&#8209;19 | [master][190323-master] vs [Stockfish 15]<br><sub>`Bench: 4980082`<br>Remove 'si' StateInfo variable/parameter.<br>[\[differences\]][190323-dif] `196`</sub> | Elo: [13.36][190323-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;1098,&nbsp;25532,&nbsp;3300,&nbsp;61<br>nElo: 48.75 ±2.6<br>PairsRatio: 3.04<br>[\[raw statistics\]][190323-raw1]</sub> | Elo: [10.10][190323-elo8] ±0.8<br><sub>Ptnml:&nbsp;0,&nbsp;460,&nbsp;17934,&nbsp;1589,&nbsp;17<br>nElo: 44.63 ±3.1<br>PairsRatio: 3.49<br>[\[raw statistics\]][190323-raw8]</sub> | Elo: [35.27][190323-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3610,&nbsp;16657,&nbsp;9594,&nbsp;91<br>nElo: 76.91 ±2.9<br>PairsRatio: 2.65<br>[\[raw statistics\]][190323-raw1uho]</sub> |
 
 </div>
 
@@ -1664,6 +1665,14 @@ chess engines. Here is a collection of some useful links in that regard.
 [180223-master]:  https://github.com/official-stockfish/Stockfish/commit/037ef3e18dc7f5455cc671995ae38d5b4d1fce4a
 [180223-raw1]:    https://tests.stockfishchess.org/tests/stats/63f0d381e74a12625bcc61e5
 [180223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63f0d392e74a12625bcc61eb
+[190323-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...02e4697055
+[190323-elo1]:    https://tests.stockfishchess.org/tests/view/6416e54965775d3b539ebf93
+[190323-elo1uho]: https://tests.stockfishchess.org/tests/view/6416e57365775d3b539ebf9e
+[190323-elo8]:    https://tests.stockfishchess.org/tests/view/6416e55265775d3b539ebf96
+[190323-master]:  https://github.com/official-stockfish/Stockfish/commit/02e4697055519ed206fa76e4ef9abb9f156cd1a0
+[190323-raw1]:    https://tests.stockfishchess.org/tests/stats/6416e54965775d3b539ebf93
+[190323-raw1uho]: https://tests.stockfishchess.org/tests/stats/6416e57365775d3b539ebf9e
+[190323-raw8]:    https://tests.stockfishchess.org/tests/stats/6416e55265775d3b539ebf96
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://user-images.githubusercontent.com/64992190/219957458-030d8449-d3de-496d-bbcd-0f9be6afd071.png
 [graph-daily1]:   https://user-images.githubusercontent.com/64992190/219957448-76659508-1130-41e0-bc52-8d4cf7bfd219.png
