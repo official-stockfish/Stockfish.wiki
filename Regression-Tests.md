@@ -1651,6 +1651,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [090223-raw1]:    https://tests.stockfishchess.org/tests/stats/63e498e6b5f425d71f771dbc
 [090223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63e49921b5f425d71f771dc7
 [090223-raw8]:    https://tests.stockfishchess.org/tests/stats/63e498f0b5f425d71f771dbe
+[180223-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...037ef3e18d
+[180223-elo1]:    https://tests.stockfishchess.org/tests/view/63f0d381e74a12625bcc61e5
+[180223-elo1uho]: https://tests.stockfishchess.org/tests/view/63f0d392e74a12625bcc61eb
+[180223-master]:  https://github.com/official-stockfish/Stockfish/commit/037ef3e18dc7f5455cc671995ae38d5b4d1fce4a
+[180223-raw1]:    https://tests.stockfishchess.org/tests/stats/63f0d381e74a12625bcc61e5
+[180223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63f0d392e74a12625bcc61eb
 [240223-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...472e726bff
 [240223-elo1]:    https://tests.stockfishchess.org/tests/view/63f90ecee74a12625bcdd191
 [240223-elo1uho]: https://tests.stockfishchess.org/tests/view/63f90edce74a12625bcdd197
@@ -1659,12 +1665,6 @@ chess engines. Here is a collection of some useful links in that regard.
 [240223-raw1]:    https://tests.stockfishchess.org/tests/stats/63f90ecee74a12625bcdd191
 [240223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63f90edce74a12625bcdd197
 [240223-raw8]:    https://tests.stockfishchess.org/tests/stats/63f90ee7e74a12625bcdd19c
-[180223-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...037ef3e18d
-[180223-elo1]:    https://tests.stockfishchess.org/tests/view/63f0d381e74a12625bcc61e5
-[180223-elo1uho]: https://tests.stockfishchess.org/tests/view/63f0d392e74a12625bcc61eb
-[180223-master]:  https://github.com/official-stockfish/Stockfish/commit/037ef3e18dc7f5455cc671995ae38d5b4d1fce4a
-[180223-raw1]:    https://tests.stockfishchess.org/tests/stats/63f0d381e74a12625bcc61e5
-[180223-raw1uho]: https://tests.stockfishchess.org/tests/stats/63f0d392e74a12625bcc61eb
 [190323-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...02e4697055
 [190323-elo1]:    https://tests.stockfishchess.org/tests/view/6416e54965775d3b539ebf93
 [190323-elo1uho]: https://tests.stockfishchess.org/tests/view/6416e57365775d3b539ebf9e
@@ -1674,7 +1674,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [190323-raw1uho]: https://tests.stockfishchess.org/tests/stats/6416e57365775d3b539ebf9e
 [190323-raw8]:    https://tests.stockfishchess.org/tests/stats/6416e55265775d3b539ebf96
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
-[graph-current]:  https://user-images.githubusercontent.com/64992190/219957458-030d8449-d3de-496d-bbcd-0f9be6afd071.png
+[graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-daily1]:   https://user-images.githubusercontent.com/64992190/219957448-76659508-1130-41e0-bc52-8d4cf7bfd219.png
 [graph-daily8]:   https://user-images.githubusercontent.com/64992190/219957449-c34d9f44-c7a1-40cf-8256-bf5e7b6ffef8.png
 [graph-dve1]:     https://user-images.githubusercontent.com/64992190/219957450-c52c3970-2e22-4115-86e5-ecae3fd48ada.png
