@@ -51,16 +51,34 @@ The data suggests that keeping hashfull below 30% is best to maintain strength.
 
 # Elo cost of using MultiPV
 
-MultiPV provides the N best moves, and their associated principal variation. This is a great tool to understand the options available in a given position. However, this information does not come for free, and the computational cost computing it reducing the quality of the bestmove found relative to a search that only needs to find a single line. To quantify this, a tournament has been played with SF 15.1, for MultiPV 1-5, using LTC (60s+0.6s), as well as the UHO book. The following is the result
+MultiPV provides the N best moves, and their associated principal variation. This is a great tool to understand the options available in a given position. However, this information does not come for free, and the computational cost computing it reducing the quality of the bestmove found relative to a search that only needs to find a single line.
 
-| MultiPV |   Elo  | Elo-err |
-|--------:|-------:|--------:|
-| 1       | 0.0    | 0.0 | 
-| 2       | -97.2  | 2.1 | 
-| 3       | -156.7 | 2.8 | 
-| 4       | -199.3 | 2.9 | 
-| 5       | -234.5 | 2.8 | 
+| MultiPV |    Elo | Elo-err |
+|--------:|-------:|:-------:|
+|       1 | 0.0    |   0.0   |
+|       2 | -97.2  |   2.1   |
+|       3 | -156.7 |   2.8   |
+|       4 | -199.3 |   2.9   |
+|       5 | -234.5 |   2.8   |
 
+Engine: Stockfish 15.1  
+Time control: 60s+0.6s  
+Book: UHO
+
+---
+
+# Elo gain using MultiPV at fixed depth
+
+| MultiPV |  Elo | Elo-err |  Points | Played |
+|--------:|-----:|:-------:|--------:|-------:|
+|       1 | 0.0  |         | 13496.5 |  30614 |
+|       2 | 45.7 |   3.1   | 15388.0 |  30697 |
+|       3 | 53.9 |   3.5   | 15732.5 |  30722 |
+|       4 | 59.5 |   3.2   | 15862.5 |  30479 |
+|       5 | 63.7 |   3.6   | 16078.5 |  30604 |
+
+Time control: 580s+5.8s  
+Depth: 18
 
 ---
 
