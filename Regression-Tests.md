@@ -51,21 +51,16 @@ Current Testing Criteria
 
 ---
 
-# Stockfish Progression
-
-<div align="center">
-
-[![][graph-total]][graph-total]
-
-</div>
-
----
-
 # Version Comparison
 
 ## Elo Progression
 
 | [![][graph-daily1]][graph-daily1] | [![][graph-daily8]][graph-daily8] |
+|:---------------------------------:|:---------------------------------:|
+
+## Game Pair Ratio Progression
+
+| [![][graph-gpr1]][graph-gpr1] | [![][graph-gpr8]][graph-gpr8] |
 |:---------------------------------:|:---------------------------------:|
 
 ## 30 Day Average
@@ -77,6 +72,16 @@ Current Testing Criteria
 
 | [![][graph-dve1]][graph-dve1] | [![][graph-dve8]][graph-dve8] |
 |:-----------------------------:|:-----------------------------:|
+
+---
+
+# Stockfish Progression
+
+<div align="center">
+
+[![][graph-total]][graph-total]
+
+</div>
 
 ---
 
@@ -1675,10 +1680,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [190323-raw8]:    https://tests.stockfishchess.org/tests/stats/6416e55265775d3b539ebf96
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
-[graph-daily1]:   https://user-images.githubusercontent.com/64992190/219957448-76659508-1130-41e0-bc52-8d4cf7bfd219.png
-[graph-daily8]:   https://user-images.githubusercontent.com/64992190/219957449-c34d9f44-c7a1-40cf-8256-bf5e7b6ffef8.png
-[graph-dve1]:     https://user-images.githubusercontent.com/64992190/219957450-c52c3970-2e22-4115-86e5-ecae3fd48ada.png
-[graph-dve8]:     https://user-images.githubusercontent.com/64992190/218282950-ccc7247c-12d9-4018-a4ea-bce0ed4a38f6.png
-[graph-thirty1]:  https://user-images.githubusercontent.com/64992190/219957452-78cb2a3a-b46e-4cec-b3a3-c2e56e7066d4.png
-[graph-thirty8]:  https://user-images.githubusercontent.com/64992190/218282952-534cb975-9b41-4165-84f5-669f08a8804c.png
-[graph-total]:    https://user-images.githubusercontent.com/64992190/219957445-f800f94a-9e5e-47e5-821f-8891f8aa4941.png
+[graph-daily1]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
+[graph-daily8]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=991230633&format=image
+[graph-gpr1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=65689441&format=image
+[graph-gpr8]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1638166821&format=image
+[graph-dve1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=699890902&format=image
+[graph-dve8]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=2097713806&format=image
+[graph-thirty1]:  https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=291372362&format=image
+[graph-thirty8]:  https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1969585471&format=image
+[graph-total]:    https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=2059970959&format=image
