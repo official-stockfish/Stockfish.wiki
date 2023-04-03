@@ -46,6 +46,7 @@ Current Testing Criteria
 | 2023&#8209;02&#8209;18 | [master][180223-master] vs [Stockfish 15]<br><sub>`Bench: 4283297`<br>Remove one reduction call<br>[\[differences\]][180223-dif] `168`</sub> | Elo: [12.58][180223-elo1] ±0.8<br><sub>Ptnml:&nbsp;11,&nbsp;1127,&nbsp;25591,&nbsp;3221,&nbsp;50<br>nElo: 46.26 ±2.6<br>PairsRatio: 2.87<br>[\[raw statistics\]][180223-raw1]</sub> |  | Elo: [31.91][180223-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;47,&nbsp;3828,&nbsp;16804,&nbsp;9225,&nbsp;96<br>nElo: 69.38 ±2.9<br>PairsRatio: 2.41<br>[\[raw statistics\]][180223-raw1uho]</sub> |
 | 2023&#8209;02&#8209;24 | [master][240223-master] vs [Stockfish 15]<br><sub>`Bench: 4705194`<br>Search tuning at very long time control<br>[\[differences\]][240223-dif] `174`</sub> | Elo: [11.69][240223-elo1] ±0.7<br><sub>Ptnml:&nbsp;10,&nbsp;1151,&nbsp;25692,&nbsp;3105,&nbsp;42<br>nElo: 43.51 ±2.6<br>PairsRatio: 2.71<br>[\[raw statistics\]][240223-raw1]</sub> | Elo: [9.37][240223-elo8] ±0.8<br><sub>Ptnml:&nbsp;1,&nbsp;455,&nbsp;18013,&nbsp;1526,&nbsp;5<br>nElo: 42.48 ±3.1<br>PairsRatio: 3.36<br>[\[raw statistics\]][240223-raw8]</sub> | Elo: [32.42][240223-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;44,&nbsp;3804,&nbsp;16761,&nbsp;9307,&nbsp;84<br>nElo: 70.59 ±2.9<br>PairsRatio: 2.44<br>[\[raw statistics\]][240223-raw1uho]</sub> |
 | 2023&#8209;03&#8209;19 | [master][190323-master] vs [Stockfish 15]<br><sub>`Bench: 4980082`<br>Remove 'si' StateInfo variable/parameter.<br>[\[differences\]][190323-dif] `196`</sub> | Elo: [13.36][190323-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;1098,&nbsp;25532,&nbsp;3300,&nbsp;61<br>nElo: 48.75 ±2.6<br>PairsRatio: 3.04<br>[\[raw statistics\]][190323-raw1]</sub> | Elo: [10.10][190323-elo8] ±0.8<br><sub>Ptnml:&nbsp;0,&nbsp;460,&nbsp;17934,&nbsp;1589,&nbsp;17<br>nElo: 44.63 ±3.1<br>PairsRatio: 3.49<br>[\[raw statistics\]][190323-raw8]</sub> | Elo: [35.27][190323-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3610,&nbsp;16657,&nbsp;9594,&nbsp;91<br>nElo: 76.91 ±2.9<br>PairsRatio: 2.65<br>[\[raw statistics\]][190323-raw1uho]</sub> |
+| 2023&#8209;04&#8209;01 | [master][010423-master] vs [Stockfish 15]<br><sub>`Bench: 4380438`<br>Decrease Depth more for positions not in TT.<br>[\[differences\]][010423-dif] `211`</sub> | Elo: [14.42][010423-elo1] ±0.8<br><sub>Ptnml:&nbsp;7,&nbsp;1031,&nbsp;25480,&nbsp;3431,&nbsp;51<br>nElo: 52.68 ±2.6<br>PairsRatio: 3.35<br>[\[raw statistics\]][010423-raw1]</sub> | Elo: [9.90][010423-elo8] ±0.8<br><sub>Ptnml:&nbsp;2,&nbsp;450,&nbsp;17964,&nbsp;1575,&nbsp;9<br>nElo: 44.20 ±3.1<br>PairsRatio: 3.50<br>[\[raw statistics\]][010423-raw8]</sub> | Elo: [37.37][010423-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3485,&nbsp;16555,&nbsp;9815,&nbsp;97<br>nElo: 81.54 ±2.9<br>PairsRatio: 2.81<br>[\[raw statistics\]][010423-raw1uho]</sub> |
 
 </div>
 
@@ -1678,6 +1679,14 @@ chess engines. Here is a collection of some useful links in that regard.
 [190323-raw1]:    https://tests.stockfishchess.org/tests/stats/6416e54965775d3b539ebf93
 [190323-raw1uho]: https://tests.stockfishchess.org/tests/stats/6416e57365775d3b539ebf9e
 [190323-raw8]:    https://tests.stockfishchess.org/tests/stats/6416e55265775d3b539ebf96
+[010423-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...6a6e32dfc8
+[010423-elo1]:    https://tests.stockfishchess.org/tests/view/6428409fdb43ab2ba6fa2e8d
+[010423-elo1uho]: https://tests.stockfishchess.org/tests/view/642840b9db43ab2ba6fa2e97
+[010423-elo8]:    https://tests.stockfishchess.org/tests/view/642840a8db43ab2ba6fa2e93
+[010423-master]:  https://github.com/official-stockfish/Stockfish/commit/6a6e32dfc80488dfdcd6c23e6001063b47729e890
+[010423-raw1]:    https://tests.stockfishchess.org/tests/stats/6428409fdb43ab2ba6fa2e8d
+[010423-raw1uho]: https://tests.stockfishchess.org/tests/stats/642840b9db43ab2ba6fa2e97
+[010423-raw8]:    https://tests.stockfishchess.org/tests/stats/642840a8db43ab2ba6fa2e93
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-daily1]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
