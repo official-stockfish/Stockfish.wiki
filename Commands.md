@@ -303,6 +303,7 @@ If one parameter is not sent its value will be interpreted as it would not influ
   <summary>Example: go nodes</summary>
   
   ```
+  > position startpos
   > go nodes 100000
   info string NNUE evaluation using nn-ad9b42354671.nnue enabled
   info depth 1 seldepth 1 multipv 1 score cp 18 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv e2e4
