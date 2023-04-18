@@ -65,6 +65,8 @@ A chess graphical user interface allows you to interact with the engine in a use
   * [How to install Stockfish](#nibbler)
   * [Change settings](#nibbler-1)
 * [Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest) ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)
+  * [How to install Stockfish](#lichess-local-engine)
+  * [Change settings](#lichess)
 * [BanksiaGUI](https://banksiagui.com/download/)
 * [Cutechess](https://github.com/cutechess/cutechess/releases/latest) ([source code](https://github.com/cutechess/cutechess))
 * [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/))
