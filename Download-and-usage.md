@@ -61,11 +61,12 @@ A chess graphical user interface allows you to interact with the engine in a use
 * [Arena](http://www.playwitharena.de/)
   * [How to install Stockfish](#arena)
   * [Change settings](#arena-1)
-* [Nibbler](https://github.com/rooklift/nibbler/releases) ([source code](https://github.com/rooklift/nibbler))
+* [Nibbler](https://github.com/rooklift/nibbler/releases/latest) ([source code](https://github.com/rooklift/nibbler))
   * [How to install Stockfish](#nibbler)
   * [Change settings](#nibbler-1)
+* [Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest) ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)
 * [BanksiaGUI](https://banksiagui.com/download/)
-* [Cutechess](https://github.com/cutechess/cutechess/releases) ([source code](https://github.com/cutechess/cutechess))
+* [Cutechess](https://github.com/cutechess/cutechess/releases/latest) ([source code](https://github.com/cutechess/cutechess))
 * [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/))
 * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2))
 * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/))
@@ -109,6 +110,26 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 2. Select and open the Stockfish executable
 
    <img src="https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png" width="300">
+
+## Lichess Local Engine
+
+1. Log in with Lichess
+
+   <img src="https://user-images.githubusercontent.com/63931154/232722746-b85d345f-e455-4d62-ad33-98d29756d51c.png" width="300">
+
+   <img src="https://user-images.githubusercontent.com/63931154/232723150-5e51029a-b345-4789-b12d-beef91c7e835.png" width="300">
+
+2. Click the Install Stockfish button
+
+   <img src="https://user-images.githubusercontent.com/63931154/232723405-8c15861d-578d-432b-a009-362d63bd69d0.png" width="300">
+
+3. Go to the Lichess analysis page
+
+   https://lichess.org/analysis
+
+4. Select the engine in the engine manager
+
+   <img src="https://user-images.githubusercontent.com/63931154/232724185-b3427cd5-8a7e-4dca-aa76-7e3afdd81c0f.png" width="300">
 
 ---
 
