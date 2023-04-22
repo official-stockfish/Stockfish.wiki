@@ -457,7 +457,7 @@ See [this pull request](https://github.com/official-stockfish/Stockfish/pull/304
 
 # For Android
 
-You can easily build Stockfish for your ARM CPU based mobile Android device,
+You can build Stockfish for your ARM CPU based mobile Android device,
 using the Stockfish supplied Makefile.
 
 Supported architectures are:
