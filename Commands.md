@@ -547,6 +547,8 @@ Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
 
 The standardized nodecount signature of a version is obtained using all default parameters.
 
+String parameters are case-sensitive. In case of invalid values of string parameters, the error is not given, and the behavior is undefined: in case of an invalid parameter, the program does not fall back to a default value. 
+
 _Note: All parameters are optional._
 
 | Parameter   |  Type  |  Default  | Values                                           | Meaning                          |
@@ -556,14 +558,14 @@ _Note: All parameters are optional._
 | `limit`     | number |    `13`   |                                                  | The limit of `limitType`         |
 | `fenFile`   | string | `default` | `default`, `current` or `[file path]`            | The positions used for the bench |
 | `limitType` | string |  `depth`  | `depth`, `perft`, `nodes`, `movetime` or `eval`. | The type of limit                |
-| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `nnue`                   | The evaluation used              |
+| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `NNUE`                   | The evaluation used              |
 
 <details>
   <summary>Example</summary>
 
   ```
   > position startpos
-  > bench 16 1 1 current depth nnue
+  > bench 16 1 1 current depth NNUE
 
   Position: 1/1 (rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1)
   info string NNUE evaluation using nn-ad9b42354671.nnue enabled
