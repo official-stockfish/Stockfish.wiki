@@ -547,7 +547,7 @@ Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
 
 The standardized nodecount signature of a version is obtained using all default parameters.
 
-String parameters are case-sensitive. In case of invalid values of string parameters, the error is not given, and the behavior is undefined: in case of an invalid parameter, the program does not fall back to a default value. 
+String parameters are case-sensitive. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
 
 _Note: All parameters are optional._
 
