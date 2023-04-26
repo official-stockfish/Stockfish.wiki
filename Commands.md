@@ -35,7 +35,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name UCI_Chess960 type check default false
   option name UCI_AnalyseMode type check default false
   option name UCI_LimitStrength type check default false
-  option name UCI_Elo type spin default 1320 min 1320 max 3190
+  option name UCI_Elo type spin default 1350 min 1350 max 2850
   option name UCI_ShowWDL type check default false
   option name SyzygyPath type string default <empty>
   option name SyzygyProbeDepth type spin default 1 min 1 max 100
