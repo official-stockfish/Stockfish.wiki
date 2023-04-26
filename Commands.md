@@ -99,7 +99,7 @@ List of options:
   * `UCI_LimitStrength` `type check default false`  
     Enable weaker play aiming for an Elo rating as set by `UCI_Elo`. This option overrides `Skill Level`.
 
-  * `UCI_Elo` `type spin default 1350 min 1350 max 2850`  
+  * `UCI_Elo` `type spin default 1320 min 1320 max 3190`  
     If enabled by UCI_LimitStrength, aim for an engine strength of the given Elo.
     This Elo rating has been calibrated at a time control of 60s+0.6s and anchored to CCRL 40/4.
 
