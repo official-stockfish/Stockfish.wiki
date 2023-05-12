@@ -32,8 +32,6 @@ If you're looking for any kind of assistance with Stockfish.
 
 # Related repositories
 
-see also [Our overview of Governance and Responsibilities](Governance-and-responsibilities)
-
 * Trainer: [glinscott/nnue-pytorch](https://github.com/glinscott/nnue-pytorch)
 * Fishtest: [glinscott/fishtest](https://github.com/glinscott/fishtest)
 * Fishtest worker setup: [ppigazzini/worker-setup](https://github.com/ppigazzini/worker-setup)
@@ -41,3 +39,5 @@ see also [Our overview of Governance and Responsibilities](Governance-and-respon
 * Mac app: [daylen/stockfish-mac](https://github.com/daylen/stockfish-mac)
 * Matetrack: [vondele/matetrack](https://github.com/vondele/matetrack)
 * WDL model: [vondele/WLD_model](https://github.com/vondele/WLD_model)
+
+See also our overview of [Governance and Responsibilities](Governance-and-responsibilities).
