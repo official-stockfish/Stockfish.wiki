@@ -552,14 +552,14 @@ String parameters are case-sensitive. In case of invalid values of string parame
 
 _Note: All parameters are optional._
 
-| Parameter   |  Type  |  Default  | Values                                           | Meaning                          |
-|-------------|:------:|:---------:|--------------------------------------------------|----------------------------------|
-| `ttSize`    | number |    `16`   |                                                  | Hash value                       |
-| `threads`   | number |    `1`    |                                                  | Number of threads                |
-| `limit`     | number |    `13`   |                                                  | The limit of `limitType`         |
-| `fenFile`   | string | `default` | `default`, `current` or `[file path]`            | The positions used for the bench |
-| `limitType` | string |  `depth`  | `depth`, `perft`, `nodes`, `movetime` or `eval`. | The type of limit                |
-| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `NNUE`                   | The evaluation used              |
+| Parameter   |  Type  |  Default  | Values                                                                    | Meaning                          |
+|-------------|:------:|:---------:|---------------------------------------------------------------------------|----------------------------------|
+| `ttSize`    | number |    `16`   |                                                                           | Hash value                       |
+| `threads`   | number |    `1`    |                                                                           | Number of threads                |
+| `limit`     | number |    `13`   |                                                                           | The limit of `limitType`         |
+| `fenFile`   | string | `default` | `default`, `current` or `[file path]`                                     | The positions used for the bench |
+| `limitType` | string |  `depth`  | `depth`, `nodes`, `mate`, `movetime`, `perft`, `wtime`, `btime` or `eval` | The type of limit                |
+| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `NNUE`                                            | The evaluation used              |
 
 <details>
   <summary>Example</summary>
