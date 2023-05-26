@@ -550,17 +550,6 @@ The standardized nodecount signature of a version is obtained using all default 
 
 String parameters are case-sensitive. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
 
-_Note: All parameters are optional._
-
-| Parameter   |  Type  |  Default  | Values                                                                    | Meaning                          |
-|-------------|:------:|:---------:|---------------------------------------------------------------------------|----------------------------------|
-| `ttSize`    | number |    `16`   |                                                                           | Hash value                       |
-| `threads`   | number |    `1`    |                                                                           | Number of threads                |
-| `limit`     | number |    `13`   |                                                                           | The limit of `limitType`         |
-| `fenFile`   | string | `default` | `default`, `current` or `[file path]`                                     | The positions used for the bench |
-| `limitType` | string |  `depth`  | `depth`, `nodes`, `mate`, `movetime`, `perft`, `wtime`, `btime` or `eval` | The type of limit                |
-| `evalType`  | string |  `mixed`  | `mixed`, `classical` or `NNUE`                                            | The evaluation used              |
-
 <details>
   <summary>Example</summary>
 
@@ -579,6 +568,34 @@ _Note: All parameters are optional._
   Nodes/second    : 10500
   ```
 </details>
+
+The bench command may also be used in the command line when executing Stockfish.
+
+<details>
+  <summary>Examples</summary>
+
+  ```
+  ./stockfish bench
+  ```
+  Running the bench with specific parameters and redirecting the output of the benchmark to a file called "outputFile".
+  ```
+  ./stockfish bench 16 1 1 inputFile > outputFile
+  ```
+  Running the benchmark with specific parameters in the starting position indefinitely and redirecting the output.
+  Note than in this case, the `limit` is ignored.
+  ```
+  ./stockfish bench 4096 16 _ current infinite NNUE > outputFile
+  ```
+</details>
+
+| Parameter   |  Default  | Values                                                    | Meaning                          |
+|-------------|:---------:|-----------------------------------------------------------|----------------------------------|
+| `ttSize`    |    `16`   |                                                           | Hash value                       |
+| `threads`   |    `1`    |                                                           | Number of threads                |
+| `limit`     |    `13`   |                                                           | The limit of `limitType`         |
+| `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
+| `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
+| `evalType`  |  `mixed`  | `mixed`, `classical` or `NNUE`                            | The evaluation used              |
 
 ## `d`
 
