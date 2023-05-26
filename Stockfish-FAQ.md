@@ -77,3 +77,31 @@ The official Stockfish engine only supports standard chess and Chess960 or Fisch
 # Can Stockfish use my GPU ?
 
 No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its NNUE evaluation ([see this in-depth description](https://github.com/glinscott/nnue-pytorch/blob/master/docs/nnue.md)) is very effective on CPUs. With extremely short inference times (sub-micro-second), this network can not be efficiently evaluated on GPUs, in particular with the alpha-beta search that Stockfish employs. However, for training networks, Stockfish employs GPUs with effective code that is part of the [NNUE pytorch trainer](https://github.com/glinscott/nnue-pytorch). Other chess engines require GPUs for effective evaluation, as they are based on large convolutional or transformer networks, and use a search algorithm that allows for batching evaluations. See also the [Leela Chess Zero (Lc0) project](https://github.com/LeelaChessZero/lc0).
+
+# How can I use Stockfish in my own Software Application?
+
+### **First of all you should carefully read the GPL-3.0 license** and **follow it carefully.**
+
+***
+Done? Great, let's get started.
+
+Stockfish is a UCI Chess Engine, but what does that mean? It means that stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you don't need to write any C++!
+
+Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to stdin and listen to stdout, that's where Stockfish's output will end up.
+
+## Examples
+* Python: https://python-chess.readthedocs.io/en/latest/engine.html
+* NodeJS: You can follow [this](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) guide on how to communicate with a program. 
+* C++: I've written a small wrapper to enable process communication which you can find [here](https://github.com/Disservin/fast-process-communication).
+* Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
+
+## Limitations
+
+> I want Stockfish to comment on the move it made, what do I need to do ?
+
+That is not possible. You will have to write your own logic to create such a feature.
+
+> I want to get the current positions evaluation.
+
+While Stockfish has an "eval" command, that evaluation is without any search and only statically evaluates the positions -> meaning it does no search.
+A more precise evaluation is available after you use the "go" command together with a specified limit.
