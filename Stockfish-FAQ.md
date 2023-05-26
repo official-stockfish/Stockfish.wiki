@@ -80,7 +80,7 @@ No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its
 
 # How can I use Stockfish in my own Software Application?
 
-### **First of all you should carefully read the GPL-3.0 license** and **follow it carefully.**
+### **First of all you should carefully read the [GPL-3.0](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) license** and **follow it carefully.**
 
 ***
 Done? Great, let's get started.
