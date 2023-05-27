@@ -92,7 +92,7 @@ Your next step is probably gonna be researching how you can open an executable i
 ## Examples
 * Python: https://python-chess.readthedocs.io/en/latest/engine.html
 * NodeJS: You can follow [this](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) guide on how to communicate with a program. 
-* C++: I've written a small wrapper to enable process communication which you can find [here](https://github.com/Disservin/fast-process-communication).
+* C++: You can try out the following wrapper for process communication [here](https://github.com/Disservin/fast-process-communication).
 * Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
 
 ## Limitations
