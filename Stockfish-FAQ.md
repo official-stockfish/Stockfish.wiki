@@ -105,5 +105,4 @@ That is not possible. You will have to write your own logic to create such a fea
 
 > I want to get an evaluation of the current position.
 
-While Stockfish has an [`eval`](Commands#eval) command, that evaluation is without any search and only statically evaluates the positions (it does not search).
-A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
+While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
