@@ -87,7 +87,7 @@ List of options:
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
 
   * `UCI_AnalyseMode` `type check default false`  
-    An option handled by your GUI.
+    An option handled by your GUI. This currently doesn't do anything.
 
   * `UCI_Chess960` `type check default false`  
     An option handled by your GUI. If true, Stockfish will play Chess960.
@@ -548,8 +548,6 @@ Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
 
 The standardized nodecount signature of a version is obtained using all default parameters.
 
-String parameters are case-sensitive. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
-
 <details>
   <summary>Example</summary>
 
@@ -596,6 +594,12 @@ The bench command may also be used in the command line when executing Stockfish.
 | `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
 | `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
 | `evalType`  |  `mixed`  | `mixed`, `classical` or `NNUE`                            | The evaluation used              |
+
+Notes:
+
+* **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
+* The `[file path]` may contain **one or more positions**, each on a separate line.
+* When the `mixed` (default) `evalType` is used, odd positiosn will be evaluated with `Use NNUE value false` and even positions with `Use NNUE value true`. This is important because if the `fenFile` is `current` and the `evalType` is `mixed`, only the classical evaluation will be used in the bench.
 
 ## `d`
 
