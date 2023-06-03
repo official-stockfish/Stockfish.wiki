@@ -599,7 +599,7 @@ Notes:
 
 * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
 * The `[file path]` may contain **one or more positions**, each on a separate line.
-* When the `mixed` (default) `evalType` is used, odd positiosn will be evaluated with `Use NNUE value false` and even positions with `Use NNUE value true`. This is important because if the `fenFile` is `current` and the `evalType` is `mixed`, only the classical evaluation will be used in the bench.
+* When the `mixed` (default) `evalType` is used, odd positions will be evaluated with `Use NNUE value false` and even positions with `Use NNUE value true`. This is important because if the `fenFile` is `current` and the `evalType` is `mixed`, only the classical evaluation will be used in the bench.
 
 ## `d`
 
