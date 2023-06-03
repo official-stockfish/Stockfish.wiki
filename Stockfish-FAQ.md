@@ -1,4 +1,4 @@
-# Interpretation of the Stockfish evaluation.
+# Interpretation of the Stockfish evaluation
 
 The evaluation of a position that results from search has traditionally been measured in `pawns` or `centipawns` (1 pawn = 100 centipawns). A value of 1, implied a 1 pawn advantage. However, with engines being so strong, and the NNUE evaluation being much less tied to material value, a new scheme was needed. The new normalized evaluation is now linked to the probability of winning, with a 1.0 pawn advantage being a 0.5 (that is 50%) win probability. An evaluation of 0.0 means equal chances for a win or a loss, but also nearly 100% chance of a draw.
 
@@ -12,8 +12,6 @@ The full plots of win, loss and draw probability are given below. From these pro
 
 The probability of winning or drawing a game, of course, depends on the opponent and the time control. With bullet games, the draw rate will lower, and against a weak opponent, even a negative score could result in a win. These graphs have been generated from a model derived from Fishtest data for Stockfish playing against Stockfish (so an equally strong opponent), at 60+0.6s per game. The curves are expected to evolve, i.e. as the engines get stronger, an evaluation of 0.0 will approach the 100% draw limit. These curves are for SF15.1 (Dec 2022).
 
----
-
 # Optimal settings
 
 To get the best possible evaluation or the strongest move for a given position, the key is to let Stockfish analyze long enough, using a recent release (or development version), properly selected for the CPU architecture.
@@ -22,7 +20,7 @@ The following settings are important as well:
 
 ## Threads
 
-tl;dr: Maximum - (1 or 2 threads).
+**Set it to the maximum - (1 or 2 threads).**
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
@@ -30,7 +28,7 @@ Set the number of threads to the maximum available, possibly leaving 1 or 2 thre
 
 ## Hash
 
-tl;dr: Maximum - (1 or 2 GiB RAM) .
+**Set it to the maximum - (1 or 2 GiB RAM).**
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM one could use 6000 as a reasonable value for the Hash.
 
@@ -38,13 +36,11 @@ Set the hash to nearly the maximum amount of memory (RAM) available, leaving som
 
 ## MultiPV
 
-tl;dr: 1.
+**Set it to 1.**
 
-A higher value weakens the quality of the best move computed, as resources are used to compute other moves.
+A value higher than 1 weakens the quality of the best move computed, as resources are used to compute other moves.
 
 [More detailed results](Useful-data#elo-cost-of-using-multipv) on the cost of MultiPV are available.
-
----
 
 # The Elo rating of Stockfish
 
@@ -58,32 +54,23 @@ Having introduced all these caveats, accurately measuring Elo differences is cen
 
 Finally, rating Stockfish on a human scale (e.g. FIDE Elo) has become an almost impossible task, as strength differences between engines and humans are now so large, that this difference can hardly be measured. After all, this would require a human to play Stockfish for long enough to have at least a handful of draws and wins.
 
----
-
 # Stockfish crashed
 
 Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and within the UCI protocol there is no established mechanism to communicate such an error back to the GUI. Therefore Stockfish is written with the expectation that the input fen is correct.
 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish or any other engine, then by all means report it to that GUI's developers.
 
----
-
-# Does Stockfish support chess variants ?
+# Does Stockfish support chess variants?
 
 The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably [The Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
 
----
-
-# Can Stockfish use my GPU ?
+# Can Stockfish use my GPU?
 
 No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its NNUE evaluation ([see this in-depth description](https://github.com/glinscott/nnue-pytorch/blob/master/docs/nnue.md)) is very effective on CPUs. With extremely short inference times (sub-micro-second), this network can not be efficiently evaluated on GPUs, in particular with the alpha-beta search that Stockfish employs. However, for training networks, Stockfish employs GPUs with effective code that is part of the [NNUE pytorch trainer](https://github.com/glinscott/nnue-pytorch). Other chess engines require GPUs for effective evaluation, as they are based on large convolutional or transformer networks, and use a search algorithm that allows for batching evaluations. See also the [Leela Chess Zero (Lc0) project](https://github.com/LeelaChessZero/lc0).
 
 # How can I use Stockfish in my own Software Application?
 
-### **First of all you should carefully read the [GPL-3.0](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) license** and **follow it carefully.**
-
-***
-Done? Great, let's get started.
+First of all, you should **read our [Terms of Use](Developers#terms-of-use)** and follow them carefully.
 
 Stockfish is a UCI Chess Engine, but what does that mean? It means that stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you don't need to write any C++!
 
@@ -97,11 +84,11 @@ Your next step is probably gonna be researching how you can open an executable i
 
 ## Limitations
 
-> I want Stockfish to comment on the move it made, what do I need to do ?
+> I want Stockfish to comment on the move it made, what do I need to do?
 
 That is not possible. You will have to write your own logic to create such a feature.
 
-> I want to get the current positions evaluation.
+> I want to get an evaluation of the current position.
 
-While Stockfish has an "eval" command, that evaluation is without any search and only statically evaluates the positions -> meaning it does no search.
-A more precise evaluation is available after you use the "go" command together with a specified limit.
+While Stockfish has an [`eval`](Commands#eval) command, that evaluation is without any search and only statically evaluates the positions (it does not search).
+A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
