@@ -49,6 +49,7 @@ Current Testing Criteria
 | 2023&#8209;04&#8209;01 | [master][010423-master] vs [Stockfish 15]<br><sub>`Bench: 4380438`<br>Decrease Depth more for positions not in TT.<br>[\[differences\]][010423-dif] `211`</sub> | Elo: [14.42][010423-elo1] ±0.8<br><sub>Ptnml:&nbsp;7,&nbsp;1031,&nbsp;25480,&nbsp;3431,&nbsp;51<br>nElo: 52.68 ±2.6<br>PairsRatio: 3.35<br>[\[raw statistics\]][010423-raw1]</sub> | Elo: [9.90][010423-elo8] ±0.8<br><sub>Ptnml:&nbsp;2,&nbsp;450,&nbsp;17964,&nbsp;1575,&nbsp;9<br>nElo: 44.20 ±3.1<br>PairsRatio: 3.50<br>[\[raw statistics\]][010423-raw8]</sub> | Elo: [37.37][010423-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3485,&nbsp;16555,&nbsp;9815,&nbsp;97<br>nElo: 81.54 ±2.9<br>PairsRatio: 2.81<br>[\[raw statistics\]][010423-raw1uho]</sub> |
 | 2023&#8209;04&#8209;22 | [master][220423-master] vs [Stockfish 15]<br><sub>`Bench: 3548023`<br>Less reduction for tt move.<br>[\[differences\]][220423-dif] `235`</sub> | Elo: [14.60][220423-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;967,&nbsp;25569,&nbsp;3405,&nbsp;50<br>nElo: 53.91 ±2.6<br>PairsRatio: 3.54<br>[\[raw statistics\]][220423-raw1]</sub> | Elo: [11.32][220423-elo8] ±0.8<br><sub>Ptnml:&nbsp;0,&nbsp;386,&nbsp;17939,&nbsp;1661,&nbsp;14<br>nElo: 50.39 ±3.0<br>PairsRatio: 4.34<br>[\[raw statistics\]][220423-raw8]</sub> | Elo: [38.07][220423-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;27,&nbsp;3392,&nbsp;16687,&nbsp;9793,&nbsp;101<br>nElo: 83.87 ±2.9<br>PairsRatio: 2.89<br>[\[raw statistics\]][220423-raw1uho]</sub> |
 | 2023&#8209;05&#8209;07 | [master][070523-master] vs [Stockfish 15]<br><sub>`Bench: 3808503`<br>Refine deeper post-lmr searches<br>[\[differences\]][070523-dif] `244`</sub> | Elo: [14.36][070523-elo1] ±0.8<br><sub>Ptnml:&nbsp;11,&nbsp;1004,&nbsp;25521,&nbsp;3423,&nbsp;41<br>nElo: 52.83 ±2.6<br>PairsRatio: 3.41<br>[\[raw statistics\]][070523-raw1]</sub> | Elo: [10.63][070523-elo8] ±0.7<br><sub>Ptnml:&nbsp;0,&nbsp;379,&nbsp;18029,&nbsp;1581,&nbsp;11<br>nElo: 48.41 ±3.0<br>PairsRatio: 4.20<br>[\[raw statistics\]][070523-raw8]</sub> | Elo: [39.62][070523-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;34,&nbsp;3309,&nbsp;16568,&nbsp;9988,&nbsp;101<br>nElo: 87.17 ±2.9<br>PairsRatio: 3.02<br>[\[raw statistics\]][070523-raw1uho]</sub> |
+| 2023&#8209;06&#8209;04 | [master][040623-master] vs [Stockfish 15]<br><sub>`Bench: 2551691`<br>Move internal iterative reduction before probcut<br>[\[differences\]][040623-dif] `265`</sub> | Elo: [15.01][040623-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;1037,&nbsp;25355,&nbsp;3552,&nbsp;47<br>nElo: 54.25 ±2.6<br>PairsRatio: 3.44<br>[\[raw statistics\]][040623-raw1]</sub> | Elo: [11.87][040623-elo8] ±0.8<br><sub>Ptnml:&nbsp;3,&nbsp;362,&nbsp;17908,&nbsp;1720,&nbsp;7<br>nElo: 52.68 ±3.0<br>PairsRatio: 4.73<br>[\[raw statistics\]][040623-raw8]</sub> | Elo: [38.10][040623-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3387,&nbsp;16634,&nbsp;9826,&nbsp;105<br>nElo: 83.49 ±2.9<br>PairsRatio: 2.89<br>[\[raw statistics\]][040623-raw1uho]</sub> |
 
 </div>
 
@@ -1705,6 +1706,14 @@ chess engines. Here is a collection of some useful links in that regard.
 [070523-raw1]:    https://tests.stockfishchess.org/tests/stats/64580c878ab4042ca7893e81
 [070523-raw1uho]: https://tests.stockfishchess.org/tests/stats/64580ca68ab4042ca7893e86
 [070523-raw8]:    https://tests.stockfishchess.org/tests/stats/64580c8e8ab4042ca7893e83
+[040623-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...8dea070538
+[040623-elo1]:    https://tests.stockfishchess.org/tests/view/647d01b97cf638f0f53fa028
+[040623-elo1uho]: https://tests.stockfishchess.org/tests/view/647d01c97cf638f0f53fa02b
+[040623-elo8]:    https://tests.stockfishchess.org/tests/view/647d01db7cf638f0f53fa02e
+[040623-master]:  https://github.com/official-stockfish/Stockfish/commit/8dea070538dcad790de3c5b9720bdbb836a32440
+[040623-raw1]:    https://tests.stockfishchess.org/tests/stats/647d01b97cf638f0f53fa028
+[040623-raw1uho]: https://tests.stockfishchess.org/tests/stats/647d01c97cf638f0f53fa02b
+[040623-raw8]:    https://tests.stockfishchess.org/tests/stats/647d01db7cf638f0f53fa02e
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-daily1]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
