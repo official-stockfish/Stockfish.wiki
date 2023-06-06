@@ -12,6 +12,9 @@ Table of Contents
 - [How can I use Stockfish in my own Software Application?](#how-can-i-use-stockfish-in-my-own-software-application)
   - [Examples](#examples)
   - [Limitations](#limitations)
+- [Executing Stockfish opens a CMD window](#executing-stockfish-opens-a-cmd-window)
+  - [User-friendly experience](#user-friendly-experience)
+  - [Available commands](#available-commands)
 
 # Interpretation of the Stockfish evaluation
 
@@ -106,3 +109,17 @@ That is not possible. You will have to write your own logic to create such a fea
 > I want to get an evaluation of the current position.
 
 While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
+
+# Executing Stockfish opens a CMD window
+
+<img src="https://github.com/official-stockfish/Stockfish/assets/63931154/505b3c0c-916e-49e9-ba86-0bdcca9ba856" width="300">
+
+Stockfish is a command line program, when you execute it, you might notice that it simply opens a Command Prompt (CMD) window. **This behavior is intentional** and serves as the interface for interacting with the engine.
+
+## User-friendly experience
+
+If you prefer a **more user-friendly experience** with a **chessboard and additional features**, you can consider using a graphical user interface (GUI) alongside Stockfish. To set up a GUI, you can visit the [Download and Usage](Download-and-usage#download-a-chess-gui) page.
+
+## Available commands
+
+The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](Commands) page but this is **only recommended for advanced users and developers**.
