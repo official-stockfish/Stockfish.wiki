@@ -150,14 +150,14 @@ There is a branch developed with a MPI cluster implementation of Stockfish, allo
 Feedback on this branch is welcome! Here are some git commands for people interested to test this MPI/Cluster idea:
 
 1. If you don't have the cluster branch yet on your local git repository, you can download the latest state of the `official-stockfish/cluster` branch (See also https://github.com/official-stockfish/Stockfish/tree/cluster), then switch to it with the following commands:
-```bash
-git fetch official cluster:cluster
-git checkout -f cluster
-```
+    ```bash
+    git fetch official cluster:cluster
+    git checkout -f cluster
+    ```
 
 2. After switching to the cluster branch as above, see the README.md for detailed instructions on how to compile and run the branch. TL;DR:
-```bash
-make clean
-make -j ARCH=x86-64-modern COMPILER=mpic++ build
-mpirun -np 4 ./stockfish bench
-```
+    ```bash
+    make clean
+    make -j ARCH=x86-64-modern COMPILER=mpic++ build
+    mpirun -np 4 ./stockfish bench
+    ```
