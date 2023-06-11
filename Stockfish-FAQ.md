@@ -15,6 +15,11 @@ Table of Contents
 - [Executing Stockfish opens a CMD window](#executing-stockfish-opens-a-cmd-window)
   - [User-friendly experience](#user-friendly-experience)
   - [Available commands](#available-commands)
+- [What is depth?](#what-is-depth)
+  - [Minimax](#minimax)
+  - [Pruning](#pruning)
+  - [Extensions](#extensions)
+  - [Conclusion](#conclusion)
 
 # Interpretation of the Stockfish evaluation
 
@@ -123,3 +128,29 @@ If you prefer a **more user-friendly experience** with a **chessboard and additi
 ## Available commands
 
 The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](Commands) page but this is **only recommended for advanced users and developers**.
+
+# What is depth?
+
+First, we need to understand how minimax search works. We will go with the vanilla one because explaining what Alpha-beta is doesn't do much.
+
+## Minimax
+
+**Each player tries to maximize the score in their favor**. White wants the evaluation to be as positive as it can, and Black as negative as it can - we do this all the time when we play chess. Search works in a similar way - you explore your moves, explore the opponent's replies, assign a value called evaluation to each resulting board position (which is not precise but tries to be), and find a sequence where White plays some move that has the maximum evaluation for the best opponent's reply.
+
+Then you search one ply (half-move) deeper - exploring your reply to the last opponent's replies. This process is called iterative deepening - you explore a position up to depth 1, then to depth 2, then to depth 3, and so on - you deepen your search with each iteration and this is why it's called this way.
+
+So, for now, "depth" is a perfect thing - it means you fully calculated the search tree up to this "depth" and you know everything that can happen within it. For a mate in 5, you will need depth 9 to see it (because depth is written in half-moves). But chess has a lot of moves, 20 from the starting position and usually many more from any middlegame position. Even if you can evaluate millions of positions per second as engines like Stockfish do, you will still hit a wall in what depths you can realistically reach, and it wouldn't be that high - depth 8, maybe 10.
+
+## Pruning
+
+How to battle this? With a thing called pruning. Pruning splits into quite a lot different heuristics, but they mostly serve one purpose - **remove branches in search that don't look too desirable**, to reexplore them later when iterative deepening depth goes higher. So this is where "depth" starts to mean less - because you don't search the entire game tree and modern engines prune large percentages of branches.
+
+## Extensions
+
+But then there is also a thing called "**extensions**" which is more or less the opposite of pruning. With extensions, you start by **searching "important" branches deeper** (for example, checks) than what is needed to complete the iterative deepening iteration.
+
+## Conclusion
+
+With all of this, instead of a search tree that is strictly cut off at this "depth", you have **most of the branches ending really early and a lot of branches searched deeper** than the given "depth". Stockfish is the most aggressive engine in both pruning and extensions, so its search tree looks nothing like what you usually see on [Wikipedia](https://en.wikipedia.org/wiki/Minimax).
+
+Coming back to how much Stockfish prunes, there is some data [here](Useful-data#branching-factor-of-stockfish). The branching factor indicates how many moves you calculate on average per depth increase, calculated as $nodes^{\frac{1}{depth}}$. Stockfish 15.1 with higher depths goes all the way down to 1.5, so at depth 50 considers approximately 1.5 moves per ply from the full 20-30-40 moves we usually have. And this is why it [misses some short mates up to high depths](https://www.reddit.com/r/chess/comments/1028i0e/stockfishs_search_tree_trying_to_find_a_mate_in_2/) while vanilla minimax would've found them at lower ones. It just throws away 90%+ of the moves.
