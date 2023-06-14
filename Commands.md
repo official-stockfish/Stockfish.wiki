@@ -757,6 +757,15 @@ Display the static evaluation of the current position.
 
 Give information about the compiler and environment used for building a binary.
 
+Example:
+```
+> compiler
+
+Compiled by g++ (GNUC) 13.1.0 on MinGW64
+Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT
+__VERSION__ macro expands to: 13.1.0
+```
+
 ## `export_net [filename]`
 
 Exports the currently loaded network to a file.
