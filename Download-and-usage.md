@@ -12,7 +12,7 @@ _Note: Stockfish is a **command line program**. You may want to use it in your o
 ---
 ## Official downloads
 
-### Latest release (Stockfish 15.1)
+### Latest release
 
 https://stockfishchess.org/download/
 
@@ -25,30 +25,21 @@ https://stockfishchess.org/download/
 
 ### Latest development builds
 
-1. [Log in to Github](https://github.com/login/)
-2. Navigate our [Actions](https://github.com/official-stockfish/Stockfish/actions?query=branch%3Amaster+event%3Apush+is%3Asuccess)
-3. Click on the first workflow run
-4. Scroll to the bottom of the page
-5. Select the corresponding binary
-
-_Note: On our Discord server you may also get a link to the latest version by using the slash command `/dev-builds`._
-
-_Note: You may also try [[compiling from source]] the [latest commit](https://github.com/official-stockfish/Stockfish/commit/master)._
-
-## Unofficial
-
-### Latest development builds
-
-* https://abrok.eu/stockfish/
+1. Navigate to our [releases](https://github.com/official-stockfish/Stockfish/releases)
+2. Expand the Assets of the latest Pre-release
+3. Download your preferred binary
 
 ## Choose a binary
 
-* **BMI2**
-  * **Intel**: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
-  * **AMD**: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
-
-* **AVX2**
-  * **AMD**: Zen, Zen+ and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
+In order of preference:
+1. BMI2
+   * Intel: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
+   * AMD: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
+2. AVX2
+   * AMD: Zen, Zen+ and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
+3. Modern
+4. 64-bit
+5. 32-bit
 
 ---
 
@@ -97,33 +88,33 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
 1. Engines > Install New Engine...
 
-   <img src="https://user-images.githubusercontent.com/63931154/206901675-33341f5f-03c7-4ca1-aaa5-185a2a7f5b83.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206901675-33341f5f-03c7-4ca1-aaa5-185a2a7f5b83.png" width="300">
 
 2. Select and open the Stockfish executable
 
-   <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
 
 ## Nibbler
 
 1. Engine > Choose engine...
 
-   <img src="https://user-images.githubusercontent.com/63931154/206902163-8a92d15c-0793-4b1a-9f9c-c5d8a9dd294e.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206902163-8a92d15c-0793-4b1a-9f9c-c5d8a9dd294e.png" width="300">
 
 2. Select and open the Stockfish executable
 
-   <img src="https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png" width="300">
 
 ## Lichess Local Engine
 
 1. Log in with Lichess
 
-   <img src="https://user-images.githubusercontent.com/63931154/232722746-b85d345f-e455-4d62-ad33-98d29756d51c.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/232722746-b85d345f-e455-4d62-ad33-98d29756d51c.png" width="300">
 
-   <img src="https://user-images.githubusercontent.com/63931154/232723150-5e51029a-b345-4789-b12d-beef91c7e835.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/232723150-5e51029a-b345-4789-b12d-beef91c7e835.png" width="300">
 
 2. Click the Install Stockfish button
 
-   <img src="https://user-images.githubusercontent.com/63931154/232723405-8c15861d-578d-432b-a009-362d63bd69d0.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/232723405-8c15861d-578d-432b-a009-362d63bd69d0.png" width="300">
 
 3. Go to the Lichess analysis page
 
@@ -131,7 +122,7 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
 4. Select the engine in the engine manager
 
-   <img src="https://user-images.githubusercontent.com/63931154/232724185-b3427cd5-8a7e-4dca-aa76-7e3afdd81c0f.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/232724185-b3427cd5-8a7e-4dca-aa76-7e3afdd81c0f.png" width="300">
 
 ---
 
@@ -143,24 +134,24 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 
 * Right click in the engine name > Configure
 
-   <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300"><br>
-   <img src="https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300"><br>
+    <img src="https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png" width="300">
 
 ## Nibbler
 
 * In the Engine section
 
-   <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
 
 ## Lichess
 
 * In the menu
 
-   <img src="https://user-images.githubusercontent.com/63931154/206903008-a672ea93-09a0-4ca7-94e0-2d1228c7c25d.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206903008-a672ea93-09a0-4ca7-94e0-2d1228c7c25d.png" width="300">
 
 ## Chess.com
 
 * In the settings
 
-   <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
-   <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
+    <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
+    <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
