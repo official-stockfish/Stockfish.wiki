@@ -51,6 +51,7 @@ Current Testing Criteria
 | 2023&#8209;05&#8209;07 | [master][070523-master] vs [Stockfish 15]<br><sub>`Bench: 3808503`<br>Refine deeper post-lmr searches<br>[\[differences\]][070523-dif] `244`</sub> | Elo: [14.36][070523-elo1] ±0.8<br><sub>Ptnml:&nbsp;11,&nbsp;1004,&nbsp;25521,&nbsp;3423,&nbsp;41<br>nElo: 52.83 ±2.6<br>PairsRatio: 3.41<br>[\[raw statistics\]][070523-raw1]</sub> | Elo: [10.63][070523-elo8] ±0.7<br><sub>Ptnml:&nbsp;0,&nbsp;379,&nbsp;18029,&nbsp;1581,&nbsp;11<br>nElo: 48.41 ±3.0<br>PairsRatio: 4.20<br>[\[raw statistics\]][070523-raw8]</sub> | Elo: [39.62][070523-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;34,&nbsp;3309,&nbsp;16568,&nbsp;9988,&nbsp;101<br>nElo: 87.17 ±2.9<br>PairsRatio: 3.02<br>[\[raw statistics\]][070523-raw1uho]</sub> |
 | 2023&#8209;06&#8209;04 | [master][040623-master] vs [Stockfish 15]<br><sub>`Bench: 2551691`<br>Move internal iterative reduction before probcut<br>[\[differences\]][040623-dif] `265`</sub> | Elo: [15.01][040623-elo1] ±0.8<br><sub>Ptnml:&nbsp;9,&nbsp;1037,&nbsp;25355,&nbsp;3552,&nbsp;47<br>nElo: 54.25 ±2.6<br>PairsRatio: 3.44<br>[\[raw statistics\]][040623-raw1]</sub> | Elo: [11.87][040623-elo8] ±0.8<br><sub>Ptnml:&nbsp;3,&nbsp;362,&nbsp;17908,&nbsp;1720,&nbsp;7<br>nElo: 52.68 ±3.0<br>PairsRatio: 4.73<br>[\[raw statistics\]][040623-raw8]</sub> | Elo: [38.10][040623-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;3387,&nbsp;16634,&nbsp;9826,&nbsp;105<br>nElo: 83.49 ±2.9<br>PairsRatio: 2.89<br>[\[raw statistics\]][040623-raw1uho]</sub> |
 | 2023&#8209;06&#8209;12 | [master][120623-master] vs [Stockfish 15]<br><sub>`Bench: 2370027`<br>Use block sparse input for the first layer.<br>[\[differences\]][120623-dif] `274`</sub> | Elo: [17.57][120623-elo1] ±0.8<br><sub>Ptnml:&nbsp;10,&nbsp;881,&nbsp;25223,&nbsp;3840,&nbsp;46<br>nElo: 63.12 ±2.5<br>PairsRatio: 4.36<br>[\[raw statistics\]][120623-raw1]</sub> | Elo: [13.95][120623-elo8] ±0.8<br><sub>Ptnml:&nbsp;1,&nbsp;290,&nbsp;17828,&nbsp;1865,&nbsp;16<br>nElo: 60.93 ±2.8<br>PairsRatio: 6.46<br>[\[raw statistics\]][120623-raw8]</sub> | Elo: [44.18][120623-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;45,&nbsp;3031,&nbsp;16345,&nbsp;10449,&nbsp;130<br>nElo: 97.20 ±3.0<br>PairsRatio: 3.44<br>[\[raw statistics\]][120623-raw1uho]</sub> |
+| 2023&#8209;06&#8209;22 | [master][220623-master] vs [Stockfish 15]<br><sub>`Bench: 2593605`<br>Update default net to nn-5af11540bbfe.nnue<br>[\[differences\]][220623-dif] `289`</sub> | Elo: [18.30][220623-elo1] ±0.8<br><sub>Ptnml:&nbsp;3,&nbsp;812,&nbsp;25265,&nbsp;3864,&nbsp;56<br>nElo: 66.19 ±2.5<br>PairsRatio: 4.81<br>[\[raw statistics\]][220623-raw1]</sub> | Elo: [14.33][220623-elo8] ±0.8<br><sub>Ptnml:&nbsp;3,&nbsp;297,&nbsp;17767,&nbsp;1914,&nbsp;19<br>nElo: 61.59 ±2.9<br>PairsRatio: 6.44<br>[\[raw statistics\]][220623-raw8]</sub> | Elo: [47.03][220623-elo1uho] ±1.3<br><sub>Ptnml:&nbsp;26,&nbsp;2938,&nbsp;16102,&nbsp;10805,&nbsp;129<br>nElo: 103.71 ±3.0<br>PairsRatio: 3.69<br>[\[raw statistics\]][220623-raw1uho]</sub> |
 
 </div>
 
@@ -1723,6 +1724,16 @@ chess engines. Here is a collection of some useful links in that regard.
 [120623-raw1]:    https://tests.stockfishchess.org/tests/stats/64876b43713491385c8030ec
 [120623-raw1uho]: https://tests.stockfishchess.org/tests/stats/64876b6b713491385c8030f6
 [120623-raw8]:    https://tests.stockfishchess.org/tests/stats/64876b51713491385c8030f0
+[220623-dif]:     https://github.com/official-stockfish/Stockfish/compare/e6e324eb28...a49b3ba7ed
+[220623-elo1]:    https://tests.stockfishchess.org/tests/view/6494094adc7002ce609c99a4
+[220623-elo1uho]: https://tests.stockfishchess.org/tests/view/6494097ddc7002ce609c99b7
+[220623-elo8]:    https://tests.stockfishchess.org/tests/view/64940956dc7002ce609c99a7
+[220623-master]:  https://github.com/official-stockfish/Stockfish/commit/a49b3ba7ed5d9be9151c8ceb5eed40efe3387c75
+[220623-raw1]:    https://tests.stockfishchess.org/tests/stats/6494094adc7002ce609c99a4
+[220623-raw1uho]: https://tests.stockfishchess.org/tests/stats/6494097ddc7002ce609c99b7
+[220623-raw8]:    https://tests.stockfishchess.org/tests/stats/64940956dc7002ce609c99a7
+[SF16DP]:         https://github.com/official-stockfish/Stockfish/assets/63931154/5297318e-89fb-407f-a8a8-9e4278d90eda "Development Progress"
+[SF16RN]:         https://stockfishchess.org/blog/2023/stockfish-16/ "Release Notes"
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-daily1]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
