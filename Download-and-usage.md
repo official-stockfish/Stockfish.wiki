@@ -23,10 +23,10 @@ https://stockfishchess.org/download/
   * `brew install stockfish`
 * [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
 
-### Latest development builds
+### Latest development build
 
-1. Navigate to our [releases](https://github.com/official-stockfish/Stockfish/releases)
-2. Expand the Assets of the latest Pre-release
+1. Navigate to our [releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue)
+2. Expand the Assets
 3. Download your preferred binary
 
 ## Choose a binary
