@@ -10,14 +10,14 @@ Stockfish **does not include a graphical user interface** (GUI) that is required
   * [Windows](Compiling-from-source#windows)
   * [macOS](Compiling-from-source#macos)
 
-# Support
+## Support
 
 If you're looking for any kind of assistance with Stockfish.
 
 * [Discord](https://discord.gg/GWDRS3kU6R)
 * [Github discussions](https://github.com/official-stockfish/Stockfish/discussions/categories/q-a)
 
-# Guides
+## Guides
 
 * General
   * [FAQ](Stockfish-FAQ)
@@ -30,7 +30,7 @@ If you're looking for any kind of assistance with Stockfish.
   * [Contributing](Developers#participating-in-the-project)
   * [Copying](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt)
 
-# Related repositories
+## Related repositories
 
 * Trainer: [glinscott/nnue-pytorch](https://github.com/glinscott/nnue-pytorch)
 * Fishtest: [glinscott/fishtest](https://github.com/glinscott/fishtest)
