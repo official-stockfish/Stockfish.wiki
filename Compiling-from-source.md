@@ -1,8 +1,8 @@
-# General
+## General
 
 `make target ARCH=arch [COMP=compiler] [COMPCXX=cxx]`
 
-## Targets
+### Targets
 
 ```
 help                    > Display architecture details
@@ -14,7 +14,7 @@ install                 > Install executable
 clean                   > Clean up
 ```
 
-## Archs
+### Archs
 
 ```
 x86-64-vnni512          > x86 64-bit with vnni 512bit support
@@ -44,7 +44,7 @@ general-32              > unspecified 32-bit
 riscv64                 > RISC-V 64-bit
 ```
 
-## Compilers
+### Compilers
 
 ```
 gcc                     > Gnu compiler (default)
@@ -54,7 +54,7 @@ icc                     > Intel compiler
 ndk                     > Google NDK to cross-compile for Android
 ```
 
-## Simple examples
+### Simple examples
 
 If you don't know what to do, you likely want to run:
 
@@ -71,7 +71,7 @@ Slow compile for 32-bit systems
 make -j build ARCH=x86-32
 ```
 
-## Advanced examples
+### Advanced examples
 
 For experienced users looking for performance:
 
@@ -89,7 +89,7 @@ _See also: [How to lower compilation time](#lower-compilation-time) and [How to 
 
 ---
 
-# Linux
+## Linux
 
 On Unix-like systems, it should be easy to compile Stockfish directly from the source code with the included Makefile in the folder `src`.
 
@@ -103,9 +103,9 @@ make -j build ARCH=x86-64-modern
 
 ---
 
-# Windows
+## Windows
 
-## About MSYS2 & MinGW-w64
+### About MSYS2 & MinGW-w64
 
 MSYS2 is a software distribution and building platform for Windows. It provides a Unix-like environment, a command line interface, and a software repository, making it easy to install software on Windows or build software on Windows with either the GCC compiler or the Clang/LLVM compiler and using the Microsoft Visual C++ Runtime (mvscrt, shipped with all Windows versions) or the newer Microsoft Universal C Runtime (ucrt, shipped by default starting with Windows 10).
 
@@ -122,7 +122,7 @@ Each subsystem has an associated "terminal/shell", which is essentially a set of
 
 Refer to the [MSYS2 homepage](https://www.msys2.org/) for more detailed information on the MSYS2 subsystems and terminals/shells.
 
-## Installing MSYS2
+### Installing MSYS2
 
 ### Install MSYS2 with Chocolatey
 [Chocolatey](https://chocolatey.org/) is a command line package manager for Windows, always run Chocolatey commands in a powershell/cmd with administrator rights (right click on `Start` menu, select `Windows Powershell (Admin)` or `Command Prompt (Admin)`):
@@ -157,7 +157,7 @@ With MSYS2 installed to `C:\tools\msys64` your home directory will be `C:\tools\
 
 _Note: You can also use `ls` to list the files and folders in a directory, similar to how you would use `dir` in Windows._
 
-## GCC
+### GCC
 This works with all the Windows versions.
 
 1. Using your favorite text editor, copy and paste the following bash script, calling it `makefish.sh`:
@@ -250,7 +250,7 @@ cd
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
-## Clang/LLVM
+### Clang/LLVM
 With Windows version older than Windows 10 you could need to install the Microsoft Windows Universal C Runtime.
 
 1. Using your favorite text editor, copy and paste the following bash script, calling it `makefish.sh`:
@@ -287,7 +287,7 @@ cd
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
-## Microsoft Visual Studio
+### Microsoft Visual Studio
 
 _Note: Building Stockfish with Visual Studio is **not officialy supported**._
 
@@ -317,13 +317,13 @@ If you want to use MSVC to get a "optimized" build, you can change these setting
 
 11. Enjoy, local tests show comparable speed to GCC builds.
 
-## Troubleshooting
+### Troubleshooting
 
 If this tutorial will not work on your pc, you may try to change the `Windows Security` settings in via `Windows Security` >> `App & Browser Control` >> `Exploit Protection Settings`:
  1. Try to turn off _"Force randomization for images (Mandatory ASLR)"_, if this not solve the problem then,
  2. Try to turn off also _"Randomize memory allocations (Bottom-up ASLR)"_ .
 
-## Using other MinGW-w64 with MSYS2
+### Using other MinGW-w64 with MSYS2
 
 To use with MSYS2 a MinGW-w64 built by other projects, simply follow these instructions (Windows 64 bit):
 1. Download another version of MinGW-w64, e.g. [MinGW-w64 (64-bit) GCC 8.1.0](https://www.msys2.org/), extract the *mingw64* folder renaming it to *mingw64-810*, copy the folder into *C:\msys64*, check to have the directory *C:\msys64\mingw64-810\bin*
@@ -386,7 +386,7 @@ fi
 
 ---
 
-# macOS
+## macOS
 
 On macOS 10.14 or higher, it is possible to use the Clang compiler provided by Apple
 to compile Stockfish out of the box, and this is the method used by default
@@ -455,7 +455,7 @@ See [this pull request](https://github.com/official-stockfish/Stockfish/pull/304
 
 ---
 
-# For Android
+## For Android
 
 You can build Stockfish for your ARM CPU based mobile Android device,
 using the Stockfish supplied Makefile.
@@ -687,9 +687,9 @@ Enjoy!
 
 ---
 
-# Cross compilation
+## Cross compilation
 
-## For Windows in Ubuntu
+### For Windows in Ubuntu
 
 The script works with Ubuntu 18.04, Ubuntu 21.10 and Ubuntu 22.04, other versions could still have a packaging bug.
 
@@ -747,7 +747,7 @@ fi
 ```
 </details>
 
-## For all platforms using Zig
+### For all platforms using Zig
 
 [Zig](https://ziglang.org/) is a programming language in early development stage that is binary compatible with C.
 The Zig toolchain, based on LLVM, ships the source code of all the required libraries to easily cross compile Zig/C/C++ code for several CPU Architecture and OS combinations. All the work required is to set as target the proper supported [triple \<arch-os-abi\>](https://github.com/ziglang/zig-bootstrap#supported-triples) (eg `x86_64-windows-gnu`, `aarch64-linux-musl`).
@@ -816,7 +816,7 @@ mv stockfish.exe stockfish_armv8
 
 ---
 
-# Lower compilation time
+## Lower compilation time
 
 It is possible to lower the compile time on cpu multi core using make with the flag *-j \<n_jobs\>*, where \<n_jobs\> is the number of jobs (commands) to run simultaneously. The flag *-j* enables one job for each logical CPU core. 
 
@@ -826,7 +826,7 @@ make -j <n_jobs> profile-build ARCH=x86-64-modern COMP=mingw
 
 ---
 
-# Optimize for your CPU
+## Optimize for your CPU
 
 To get the max speedup for your CPU (1.5% on Ivy Bridge) simply prepend the shell variable `CXXFLAGS='-march=native'` to the `make` command. At example, for a CPU Sandy/Ivy Bridge use this command:
 
