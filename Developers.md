@@ -1,26 +1,26 @@
-# Using Stockfish in your own project
+## Using Stockfish in your own project
 
-## Resources
+### Resources
 
 * [Advanced topics](Advanced-topics)
 * [Commands](Commands)
 * [Useful data](Useful-data)
 
-## Terms of use
+### Terms of use
 
 Stockfish is free and distributed under the [**GNU General Public License version 3**](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) (GPL v3). Essentially, this means you are **free to do almost exactly what you want** with the program, including **distributing it** among your friends, **making it available for download** from your website, **selling it** (either by itself or as part of some bigger software package), or **using it as the starting point** for a software project of your own. This also means that you can distribute Stockfish [alongside your proprietary system](https://www.gnu.org/licenses/gpl-faq.html#GPLInProprietarySystem), but to do this validly, you must make sure that Stockfish and your program communicate at arm's length, that they are not combined in a way that would make them effectively a single program.
 
 The only real limitation is that whenever you distribute Stockfish in some way, **you MUST always include the license and the full source code** (or a pointer to where the source code can be found) to generate the exact binary you are distributing. If you make any changes to the source code, these changes must also be made available under GPL v3.
 
-# Participating in the project
+## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort. There are a few ways to help contribute to its growth.
 
-## Donating hardware
+### Donating hardware
 
 Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/glinscott/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
 
-## Improving the code
+### Improving the code
 
 If you want to help improve the code, there are several valuable resources:
 
