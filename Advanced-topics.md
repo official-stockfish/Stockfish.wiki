@@ -1,4 +1,4 @@
-# Classical versus NNUE evaluation
+## Classical versus NNUE evaluation
 
 Both approaches assign a value to a position that is used in alpha-beta (PVS) search to find the best move. The classical evaluation computes this value as a function of various chess concepts, handcrafted by experts, tested and tuned using fishtest. The NNUE evaluation computes this value with a neural network based on basic inputs (e.g. piece positions only). The network is optimized and trained on the evaluations of millions of positions at moderate search depth.
 
@@ -14,7 +14,7 @@ Notes:
 
 ---
 
-# Syzygy tablebases
+## Syzygy tablebases
 
 If the engine is searching a position that is not in the tablebases (e.g. a position with 8 pieces), it will access the tablebases (TB) during the search. If the engine reports a very large score (near 200.00), this means it has found a winning line into a tablebase position. For general game play, TB bring only a limited increase in strength (see [our Elo measurements](Useful-data#elo-gain-using-syzygy)).
 
@@ -26,24 +26,24 @@ Note that the use of TB 7 is possible with SF, it assumes that about 17TB of sto
 
 ---
 
-# Large Pages
+## Large Pages
 
 Stockfish supports large pages on Linux and Windows. Large pages make the hash access more efficient, improving the engine speed, especially on large hash sizes.  
 The support is automatic, Stockfish attempts to use large pages when available and will fall back to regular memory allocation when this is not the case.  
 Typical increases are 5-10% in terms of nodes per second, but speed increases up to 30% have been measured.
 
-## Linux
+### Linux
 
 Large page support on Linux is obtained by the Linux kernel transparent huge pages functionality. Typically, transparent huge pages are already enabled, and no configuration is needed.
 
-## Windows
+### Windows
 
 The use of large pages requires "Lock Pages in Memory" privilege. See [Enable the Lock Pages in Memory Option (Windows)](https://docs.microsoft.com/en-us/sql/database-engine/configure-windows/enable-the-lock-pages-in-memory-option-windows) on how to enable this privilege, then run [RAMMap](https://docs.microsoft.com/en-us/sysinternals/downloads/rammap) to double-check that large pages are used.  
 We suggest that you reboot your computer after you have enabled large pages, because long Windows sessions suffer from memory fragmentation, which may prevent Stockfish from getting large pages: a fresh session is better in this regard.
 
 ---
 
-# Measure the speed of Stockfish
+## Measure the speed of Stockfish
 
 The "speed of Stockfish" is the number of nodes (positions) Stockfish can search per second. 
 Nodes per second (nps) is a useful benchmark number as the same version of Stockfish playing will play stronger with larger nps.
@@ -143,7 +143,7 @@ To measure the speed of several builds of Stockfish, use one of these applicatio
 
 ---
 
-# Cluster version
+## Cluster version
 
 There is a branch developed with a MPI cluster implementation of Stockfish, allowing stockfish to run on clusters of compute nodes connected with a high-speed network. See https://github.com/official-stockfish/Stockfish/pull/1571 for some discussion of the initial implementation and https://github.com/official-stockfish/Stockfish/pull/1931 for some early performance results.
 
