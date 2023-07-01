@@ -1,12 +1,12 @@
 **Full UCI protocol description at https://backscattering.de/chess/uci**
 
-# Standard commands
+## Standard commands
 
-## `quit`
+### `quit`
 
 Quit the program as soon as possible.
 
-## `uci`
+### `uci`
 
 Tell the engine to use the UCI (universal chess interface).  
 This will be sent once, by a GUI, as a first command after the program boots to tell the engine to switch to UCI mode.  
@@ -47,7 +47,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   ```
 </details>
 
-## `setoption`
+### `setoption`
 
 Usage: `setoption name <id> [value <x>]`  
 
@@ -136,7 +136,7 @@ List of options:
   * `Debug Log File` `type string default`  
     Write all communication to and from the engine into a text file.
 
-## `position`
+### `position`
 
 Usage: `position [fen <fenstring> | startpos ]  moves <move1> .... <movei>`
 
@@ -151,7 +151,7 @@ Examples:
 > position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 moves g2g4 d7d5 f1g2 c8g4 c2c4
 ```
 
-## `ucinewgame`
+### `ucinewgame`
 
 This is sent to the engine when the next search (started with `position` and `go`) will be from a different game. This can be a new game the engine should play or a new game it should analyze but also the next position from a test suite with positions only.  
 If the GUI hasn't sent a `ucinewgame` before the first `position` command, the engine won't expect any further `ucinewgame` commands as the GUI is probably not supporting the `ucinewgame` command.  
@@ -177,7 +177,7 @@ As the engine's reaction to `ucinewgame` can take some time the GUI should alway
   ```
 </details>
 
-## `isready`
+### `isready`
 
 This is used to synchronize the engine with the GUI.  
 When the GUI has sent a command or multiple commands that can take some time to complete, this command can be used to wait for the engine to be ready again or to ping the engine to find out if it is still alive.  
@@ -191,7 +191,7 @@ Example:
 readyok
 ```
 
-## `go`
+### `go`
 
 Start calculating on the current position set up with the `position` command.  
 There are a number of parameters that can follow this command and all will be sent in the same string.  
@@ -425,7 +425,7 @@ Parameters:
   * `perft <x>`  
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
 
-## `stop`
+### `stop`
 
 Stop calculating as soon as possible
 
@@ -454,7 +454,7 @@ Stop calculating as soon as possible
   ```
 </details>
 
-## `ponderhit`
+### `ponderhit`
 
 The user has played the expected move.  
 This will be sent if the engine was told to ponder on the same move the user has played.  
@@ -530,9 +530,9 @@ The engine will continue searching but switch from pondering to normal search.
 
 ---
 
-# Non-standard commands
+## Non-standard commands
 
-## `bench`
+### `bench`
 
 This runs a standard search benchmark on a pre-selected assortment of positions. It prints the total combined nodes searched, as well as time taken. This command serves two primary purposes:
 
@@ -601,7 +601,7 @@ Notes:
 * The `[file path]` may contain **one or more positions**, each on a separate line.
 * When the `mixed` (default) `evalType` is used, odd positions will be evaluated with `Use NNUE value false` and even positions with `Use NNUE value true`. This is important because if the `fenFile` is `current` and the `evalType` is `mixed`, only the classical evaluation will be used in the bench.
 
-## `d`
+### `d`
 
 Display the current position, with ASCII art and FEN.
 
@@ -636,7 +636,7 @@ Display the current position, with ASCII art and FEN.
   ```
 </details>
 
-## `eval`
+### `eval`
 
 Display the static evaluation of the current position.
 
@@ -753,7 +753,7 @@ Display the static evaluation of the current position.
   ```
 </details>
 
-## `compiler`
+### `compiler`
 
 Give information about the compiler and environment used for building a binary.
 
@@ -766,12 +766,12 @@ Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT
 __VERSION__ macro expands to: 13.1.0
 ```
 
-## `export_net [filename]`
+### `export_net [filename]`
 
 Exports the currently loaded network to a file.
 If the currently loaded network is the embedded network and the filename is not specified then the network is saved to the file matching the name of the embedded network, as defined in `evaluate.h`.
 If the currently loaded network is not the embedded network (some net set through the UCI `setoption`) then the filename parameter is required and the network is saved into that file.
 
-## `flip`
+### `flip`
 
 Flips the side to move.
