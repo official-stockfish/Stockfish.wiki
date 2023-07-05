@@ -124,7 +124,7 @@ List of options:
     Limit Syzygy tablebase probing to positions with at most this many pieces left (including kings and pawns).
 
   * `Move Overhead` `type spin default 10 min 0 max 5000`  
-    Assume a time delay of x ms due to network and GUI overheads. Specifying a value larger than the default is needed to avoid time losses or near instantaneous moves, in particular for time controls without increment (e.g. sudden death). The default is suitable for engine-engine matches played locally on dedicated hardware, while it needs to be increased on a loaded system, or when playing over a network.
+    Assume a time delay of x ms due to network and GUI overheads. Specifying a value larger than the default is needed to avoid time losses or near instantaneous moves, in particular for time controls without increment (e.g. sudden death). The default is suitable for engine-engine matches played locally on dedicated hardware, while it needs to be increased on a loaded system, when playing over a network, or when using certain GUIs such as Arena or ChessGUI.
 
   * `Slow Mover` `type spin default 100 min 10 max 1000`  
     Lower values will make Stockfish take less time in games, higher values will make it think longer.
