@@ -9,7 +9,7 @@ Stockfish **does not include a graphical user interface** (GUI) that is required
   * [Download Stockfish](Download-and-usage#download-stockfish)
   * [Download GUI](Download-and-usage#download-a-chess-gui)
   * [Install in GUI](Download-and-usage#install-in-a-chess-gui)
-  * [FAQ](Stockfish-FAQ)
+  * [Frequently asked questions (FAQ)](Stockfish-FAQ)
 
 * [For Developers](Developers)
   * [Compiling from sources](Compiling-from-source)
