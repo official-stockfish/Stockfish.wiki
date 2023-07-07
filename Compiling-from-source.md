@@ -118,7 +118,7 @@ Each subsystem has an associated "terminal/shell", which is essentially a set of
 * `MSYS2 MinGW x86`, to build Windows-native 32-bit applications using GCC compiler using mvscrt.
 * `MSYS2 MSYS`, to build POSIX applications using the Cygwin compatibility layer.
 * `MSYS2 MinGW UCRT x64`, to build Windows-native 64-bit applications with GCC compiler using ucrt.
-* `MSYS2 MinGW Clang x86`, to build Windows-native 64-bit applications with Clang/LLVM compiler using ucrt.
+* `MSYS2 MinGW Clang x64`, to build Windows-native 64-bit applications with Clang/LLVM compiler using ucrt.
 
 Refer to the [MSYS2 homepage](https://www.msys2.org/) for more detailed information on the MSYS2 subsystems and terminals/shells.
 
