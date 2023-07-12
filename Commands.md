@@ -19,7 +19,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
   ```
   > uci
-  id name Stockfish 15.1
+  id name Stockfish dev-20230711-af110e02
   id author the Stockfish developers (see AUTHORS file)
 
   option name Debug Log File type string default
@@ -35,13 +35,13 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name UCI_Chess960 type check default false
   option name UCI_AnalyseMode type check default false
   option name UCI_LimitStrength type check default false
-  option name UCI_Elo type spin default 1350 min 1350 max 2850
+  option name UCI_Elo type spin default 1320 min 1320 max 3190
   option name UCI_ShowWDL type check default false
   option name SyzygyPath type string default <empty>
   option name SyzygyProbeDepth type spin default 1 min 1 max 100
   option name Syzygy50MoveRule type check default true
   option name SyzygyProbeLimit type spin default 7 min 0 max 7
-  option name EvalFile type string default nn-ad9b42354671.nnue
+  option name EvalFile type string default nn-c38c3d8d3920.nnue
   uciok
   ```
 </details>
@@ -549,12 +549,12 @@ The standardized nodecount signature of a version is obtained using all default 
 
   ```
   > position startpos
-  > bench 16 1 1 current depth NNUE
+  > bench 16 1 1 current depth
 
   Position: 1/1 (rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1)
-  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
-  info depth 1 seldepth 1 multipv 1 score cp 18 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv e2e4
-  bestmove e2e4
+  info string NNUE evaluation using nn-c38c3d8d3920.nnue
+  info depth 1 seldepth 1 multipv 1 score cp 25 nodes 20 nps 10000 hashfull 0 tbhits 0 time 2 pv d2d4
+  bestmove d2d4
 
   ===========================
   Total time (ms) : 2
@@ -578,7 +578,7 @@ The bench command may also be used in the command line when executing Stockfish.
   Running the benchmark with specific parameters in the starting position indefinitely and redirecting the output.
   Note than in this case, the `limit` is ignored.
   ```
-  ./stockfish bench 4096 16 _ current infinite NNUE > outputFile
+  ./stockfish bench 4096 16 _ current infinite > outputFile
   ```
 </details>
 
@@ -636,7 +636,7 @@ Display the current position, with ASCII art and FEN.
 Display the static evaluation of the current position.
 
 <details>
-<summary>Example: eval</summary>
+<summary>Example</summary>
 
 ```
 info string NNUE evaluation using nn-c38c3d8d3920.nnue
