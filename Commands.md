@@ -636,6 +636,8 @@ Display the current position, with ASCII art and FEN.
 Display the static evaluation of the current position.
 
 <details>
+<summary>Example: eval</summary>
+
 ```
 info string NNUE evaluation using nn-c38c3d8d3920.nnue
 
