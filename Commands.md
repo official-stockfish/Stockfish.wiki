@@ -41,7 +41,6 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name SyzygyProbeDepth type spin default 1 min 1 max 100
   option name Syzygy50MoveRule type check default true
   option name SyzygyProbeLimit type spin default 7 min 0 max 7
-  option name Use NNUE type check default true
   option name EvalFile type string default nn-ad9b42354671.nnue
   uciok
   ```
@@ -79,9 +78,6 @@ List of options:
   * `MultiPV` `type spin default 1 min 1 max 500`  
     Output the N best lines (principal variations, PVs) when searching.
     Leave at 1 for the best performance.
-
-  * `Use NNUE` `type check default true`  
-    Toggle between the NNUE and classical evaluation functions. If set to `true`, the network parameters must be available to load from the file (see also `EvalFile`), if they are not embedded in the binary.
 
   * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
@@ -593,13 +589,12 @@ The bench command may also be used in the command line when executing Stockfish.
 | `limit`     |    `13`   |                                                           | The limit of `limitType`         |
 | `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
 | `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
-| `evalType`  |  `mixed`  | `mixed`, `classical` or `NNUE`                            | The evaluation used              |
 
 Notes:
 
 * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
 * The `[file path]` may contain **one or more positions**, each on a separate line.
-* When the `mixed` (default) `evalType` is used, odd positions will be evaluated with `Use NNUE value false` and even positions with `Use NNUE value true`. This is important because if the `fenFile` is `current` and the `evalType` is `mixed`, only the classical evaluation will be used in the bench.
+
 
 ### `d`
 
@@ -641,116 +636,55 @@ Display the current position, with ASCII art and FEN.
 Display the static evaluation of the current position.
 
 <details>
-  <summary>Example with NNUE enabled</summary>
-
-  ```
-  > eval
-  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
-
-  Contributing terms for the classical eval:
-  +------------+-------------+-------------+-------------+
-  |    Term    |    White    |    Black    |    Total    |
-  |            |   MG    EG  |   MG    EG  |   MG    EG  |
-  +------------+-------------+-------------+-------------+
-  |   Material |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  |  Imbalance |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  |      Pawns |  0.13 -0.02 |  0.13 -0.02 |  0.00  0.00 |
-  |    Knights | -0.02 -0.11 | -0.02 -0.11 |  0.00  0.00 |
-  |    Bishops | -0.00 -0.21 | -0.00 -0.21 |  0.00  0.00 |
-  |      Rooks | -0.15 -0.04 | -0.15 -0.04 |  0.00  0.00 |
-  |     Queens |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |   Mobility | -0.50 -0.66 | -0.50 -0.66 |  0.00  0.00 |
-  |King safety |  0.53 -0.06 |  0.53 -0.06 |  0.00  0.00 |
-  |    Threats |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |     Passed |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |      Space |  0.23  0.00 |  0.23  0.00 |  0.00  0.00 |
-  |   Winnable |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  +------------+-------------+-------------+-------------+
-  |      Total |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  +------------+-------------+-------------+-------------+
-
-  NNUE derived piece values:
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |   r   |   n   |   b   |   q   |   k   |   b   |   n   |   r   |
-  | -7.30 | -5.60 | -6.37 | -8.54 |       | -6.39 | -5.49 | -7.67 |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |   p   |   p   |   p   |   p   |   p   |   p   |   p   |   p   |
-  | -0.71 | -1.13 | -1.04 | -1.11 | -1.18 | -1.47 | -1.18 | -0.62 |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |       |       |       |       |       |       |       |       |
-  |       |       |       |       |       |       |       |       |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |       |       |       |       |       |       |       |       |
-  |       |       |       |       |       |       |       |       |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |       |       |       |       |       |       |       |       |
-  |       |       |       |       |       |       |       |       |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |       |       |       |       |       |       |       |       |
-  |       |       |       |       |       |       |       |       |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |   P   |   P   |   P   |   P   |   P   |   P   |   P   |   P   |
-  | +0.66 | +0.99 | +0.92 | +1.03 | +1.08 | +1.33 | +1.16 | +0.40 |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-  |   R   |   N   |   B   |   Q   |   K   |   B   |   N   |   R   |
-  | +5.50 | +4.25 | +4.46 | +5.87 |       | +4.78 | +4.22 | +5.68 |
-  +-------+-------+-------+-------+-------+-------+-------+-------+
-
-  NNUE network contributions (White to move)
-  +------------+------------+------------+------------+
-  |   Bucket   |  Material  | Positional |   Total    |
-  |            |   (PSQT)   |  (Layers)  |            |
-  +------------+------------+------------+------------+
-  |  0         |     0.00   |  +  1.25   |  +  1.25   |
-  |  1         |     0.00   |  +  0.17   |  +  0.17   |
-  |  2         |     0.00   |  +  0.09   |  +  0.09   |
-  |  3         |     0.00   |  +  0.42   |  +  0.42   |
-  |  4         |     0.00   |  +  0.35   |  +  0.35   |
-  |  5         |     0.00   |  +  0.32   |  +  0.32   |
-  |  6         |     0.00   |  +  0.33   |  +  0.33   |
-  |  7         |     0.00   |  +  0.19   |  +  0.19   | <-- this bucket is used
-  +------------+------------+------------+------------+
+```
+info string NNUE evaluation using nn-c38c3d8d3920.nnue
 
 
-  Classical evaluation   +0.00 (white side)
-  NNUE evaluation        +0.19 (white side)
-  Final evaluation       +0.25 (white side) [with scaled NNUE, hybrid, ...]
-  ```
-</details>
+ NNUE derived piece values:
++-------+-------+-------+-------+-------+-------+-------+-------+
+|   r   |   n   |   b   |   q   |   k   |   b   |   n   |   r   |
+| -5.28 | -4.92 | -5.11 | -8.99 |       | -5.12 | -4.96 | -5.55 |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|   p   |   p   |   p   |   p   |   p   |   p   |   p   |   p   |
+| -0.70 | -1.17 | -1.15 | -1.14 | -1.27 | -1.69 | -1.41 | -0.72 |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|       |       |       |       |       |       |       |       |
+|       |       |       |       |       |       |       |       |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|       |       |       |       |       |       |       |       |
+|       |       |       |       |       |       |       |       |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|       |       |       |       |       |       |       |       |
+|       |       |       |       |       |       |       |       |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|       |       |       |       |       |       |       |       |
+|       |       |       |       |       |       |       |       |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|   P   |   P   |   P   |   P   |   P   |   P   |   P   |   P   |
+| +0.64 | +1.04 | +1.03 | +0.98 | +1.14 | +1.49 | +1.23 | +0.61 |
++-------+-------+-------+-------+-------+-------+-------+-------+
+|   R   |   N   |   B   |   Q   |   K   |   B   |   N   |   R   |
+| +4.38 | +4.13 | +4.52 | +7.67 |       | +4.37 | +4.11 | +4.65 |
++-------+-------+-------+-------+-------+-------+-------+-------+
 
-<details>
-  <summary>Example with NNUE disabled</summary>
+ NNUE network contributions (White to move)
++------------+------------+------------+------------+
+|   Bucket   |  Material  | Positional |   Total    |
+|            |   (PSQT)   |  (Layers)  |            |
++------------+------------+------------+------------+
+|  0         |     0.00   |  -  2.93   |  -  2.93   |
+|  1         |     0.00   |  -  0.16   |  -  0.16   |
+|  2         |     0.00   |  +  0.39   |  +  0.39   |
+|  3         |     0.00   |  +  0.43   |  +  0.43   |
+|  4         |     0.00   |  +  0.20   |  +  0.20   |
+|  5         |     0.00   |  +  0.26   |  +  0.26   |
+|  6         |     0.00   |  +  0.27   |  +  0.27   |
+|  7         |     0.00   |  +  0.10   |  +  0.10   | <-- this bucket is used
++------------+------------+------------+------------+
 
-  ```
-  > setoption name Use NNUE value false
-  > eval
-  info string classical evaluation enabled
-
-  Contributing terms for the classical eval:
-  +------------+-------------+-------------+-------------+
-  |    Term    |    White    |    Black    |    Total    |
-  |            |   MG    EG  |   MG    EG  |   MG    EG  |
-  +------------+-------------+-------------+-------------+
-  |   Material |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  |  Imbalance |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  |      Pawns |  0.13 -0.02 |  0.13 -0.02 |  0.00  0.00 |
-  |    Knights | -0.02 -0.11 | -0.02 -0.11 |  0.00  0.00 |
-  |    Bishops | -0.00 -0.21 | -0.00 -0.21 |  0.00  0.00 |
-  |      Rooks | -0.15 -0.04 | -0.15 -0.04 |  0.00  0.00 |
-  |     Queens |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |   Mobility | -0.50 -0.66 | -0.50 -0.66 |  0.00  0.00 |
-  |King safety |  0.53 -0.06 |  0.53 -0.06 |  0.00  0.00 |
-  |    Threats |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |     Passed |  0.00  0.00 |  0.00  0.00 |  0.00  0.00 |
-  |      Space |  0.23  0.00 |  0.23  0.00 |  0.00  0.00 |
-  |   Winnable |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  +------------+-------------+-------------+-------------+
-  |      Total |  ----  ---- |  ----  ---- |  0.00  0.00 |
-  +------------+-------------+-------------+-------------+
-
-  Classical evaluation   +0.00 (white side)
-  Final evaluation       +0.00 (white side)
-  ```
+NNUE evaluation        +0.10 (white side)
+Final evaluation       +0.11 (white side) [with scaled NNUE, ...]
+```
 </details>
 
 ### `compiler`
