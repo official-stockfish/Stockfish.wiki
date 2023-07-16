@@ -98,7 +98,8 @@ In general it is recommended to run `make help` to see a list of make targets wi
 ```bash
 cd src
 make help
-make -j profile-build ARCH=x86-64-avx2```
+make -j profile-build ARCH=x86-64-avx2
+```
 
 ---
 
