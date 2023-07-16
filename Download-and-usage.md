@@ -37,7 +37,7 @@ In order of preference:
    * AMD: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
 2. AVX2
    * AMD: Zen, Zen+ and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
-3. Modern
+3. SSE41-POPCNT
 4. 64-bit
 5. 32-bit
 
