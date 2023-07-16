@@ -158,6 +158,6 @@ Feedback on this branch is welcome! Here are some git commands for people intere
 2. After switching to the cluster branch as above, see the README.md for detailed instructions on how to compile and run the branch. TL;DR:
     ```bash
     make clean
-    make -j ARCH=x86-64-modern COMPILER=mpic++ build
+    make -j ARCH=x86-64-avx2 COMPILER=mpic++ build
     mpirun -np 4 ./stockfish bench
     ```
