@@ -24,7 +24,7 @@ x86-64-avxvnni          > x86 64-bit with vnni 256bit support
 x86-64-bmi2             > x86 64-bit with bmi2 support
 x86-64-avx2             > x86 64-bit with avx2 support
 x86-64-sse41-popcnt     > x86 64-bit with sse41 and popcnt support
-x86-64-modern           > common modern CPU, currently x86-64-sse41-popcnt
+x86-64-modern           > deprecated, currently x86-64-sse41-popcnt
 x86-64-ssse3            > x86 64-bit with ssse3 support
 x86-64-sse3-popcnt      > x86 64-bit with sse3 and popcnt support
 x86-64                  > x86 64-bit generic (with sse2 support)
@@ -60,7 +60,7 @@ If you don't know what to do, you likely want to run:
 
 Fast compile for most common modern CPUs
 ```bash
-make -j build ARCH=x86-64-modern
+make -j build ARCH=x86-64-avx2
 ```
 Slow compile for 64-bit systems
 ```bash
@@ -98,8 +98,7 @@ In general it is recommended to run `make help` to see a list of make targets wi
 ```bash
 cd src
 make help
-make -j build ARCH=x86-64-modern
-```
+make -j profile-build ARCH=x86-64-avx2```
 
 ---
 
@@ -191,7 +190,7 @@ elif [[ "${gcc_enabled}" =~ "-mbmi2 " && ! "${gcc_arch}" =~ "znver1" && ! "${gcc
 elif [[ "${gcc_enabled}" =~ "-mavx2 " ]] ; then
   arch_cpu="x86-64-avx2"
 elif [[ "${gcc_enabled}" =~ "-mpopcnt " && "${gcc_enabled}" =~ "-msse4.1 " ]] ; then
-  arch_cpu="x86-64-modern"
+  arch_cpu="x86-64-sse41-popcnt"
 elif [[ "${gcc_enabled}" =~ "-mssse3 " ]] ; then
   arch_cpu="x86-64-ssse3"
 elif [[ "${gcc_enabled}" =~ "-mpopcnt " && "${gcc_enabled}" =~ "-msse3 " ]] ; then
@@ -272,7 +271,7 @@ file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
 # write here your CPU architecture
-arch_cpu="x86-64-modern"
+arch_cpu="x86-64-avx2"
 
 # build the fastest Stockfish executable
 make -j profile-build ARCH=${arch_cpu} COMP=clang
@@ -361,7 +360,7 @@ if [ "$(g++ -Q -march=native --help=target | grep mbmi2 | grep enabled)" ] ; the
   fi
 # CPU with popcnt instruction (e.g. Intel Sandy Bridge)
 elif [ "$(g++ -Q -march=native --help=target | grep mpopcnt | grep enabled)" ] ; then
-  arch_cpu=x86-64-modern
+  arch_cpu=x86-64-sse41-popcnt
 fi
 
 # build the Stockfish executable
@@ -733,9 +732,9 @@ _build_sf_pgo
   
 # build the binary for CPU with popcnt instruction (e.g. Intel Sandy Bridge)
 if [ "$(x86_64-w64-mingw32-c++-posix -Q -march=native --help=target | grep mpopcnt | grep enabled)" ] ; then
-  _build_sf_pgo -modern
+  _build_sf_pgo -sse41-popcnt
 else
-  _build_sf -modern
+  _build_sf -sse41-popcnt
 fi
   
 # build the binary for CPU with bmi2 instruction (e.g. Intel Haswell or newer)
@@ -821,7 +820,7 @@ mv stockfish.exe stockfish_armv8
 It is possible to lower the compile time on cpu multi core using make with the flag *-j \<n_jobs\>*, where \<n_jobs\> is the number of jobs (commands) to run simultaneously. The flag *-j* enables one job for each logical CPU core. 
 
 ```bash
-make -j <n_jobs> profile-build ARCH=x86-64-modern COMP=mingw
+make -j <n_jobs> profile-build ARCH=x86-64-avx2 COMP=mingw
 ```
 
 ---
@@ -831,7 +830,7 @@ make -j <n_jobs> profile-build ARCH=x86-64-modern COMP=mingw
 To get the max speedup for your CPU (1.5% on Ivy Bridge) simply prepend the shell variable `CXXFLAGS='-march=native'` to the `make` command. At example, for a CPU Sandy/Ivy Bridge use this command:
 
 ```bash
-CXXFLAGS='-march=native' make -j profile-build ARCH=x86-64-modern COMP=gcc
+CXXFLAGS='-march=native' make -j profile-build ARCH=x86-64-avx2 COMP=gcc
 ```
 
 To view the compiler flags for your CPU: 
