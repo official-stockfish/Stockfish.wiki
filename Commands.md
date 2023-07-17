@@ -540,7 +540,7 @@ The main utility of the nodecount signature is to ensure that, when testing poss
 
 There are several parameters which can be used to tweak exactly what sort of benchmark is run:
 
-Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType] [evalType]`
+Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType]`
 
 The standardized nodecount signature of a version is obtained using all default parameters.
 
