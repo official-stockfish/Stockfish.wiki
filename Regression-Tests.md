@@ -5,7 +5,7 @@ All of the information below has been generated from the results of tests perfor
 Current Testing Criteria
 
 * `1 Thread` 60 seconds + 0.6 seconds for 60,000 games `(21/11/2019 - current)`
-* `8 Threads` 30 seconds + 0.3 seconds for 40,000 games `(13/12/2018 - current)`
+* `8 Threads` 60 seconds + 0.6 seconds for 60,000 games `(29/06/2023 - current)`
 * [UHO_4060_v2.epd][book-uho4060epd] opening book `(29/06/2023 - current)`
 
 <details>
@@ -14,6 +14,7 @@ Current Testing Criteria
 * `1 Thread` 60 seconds + 0.6 seconds for 40,000 games `(02/01/2016 - 21/11/2019)`
 * `1 Thread` 60 seconds + 0.5 seconds for 40,000 games `(13/10/2013 - 02/01/2016)`
 * `1 Thread` 60 seconds + 0.5 seconds for 20,000 games `(04/03/2013 - 13/10/2013)`
+* `8 Threads` 30 seconds + 0.3 seconds for 40,000 games `(13/12/2018 - 29/06/2023)`
 * 8moves_GM.pgn opening book `(10/04/13 - 01/11/13)`
 * varied.bin opening book `(04/03/13 - 07/04/13)`
 * [8moves_v3.pgn][book-8mv3] opening book `(09/11/2013 - 29/06/2023)`
