@@ -31,7 +31,7 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
-| 2023&#8209;07&#8209;19 | [master][190723-master] vs [Stockfish 15]<br><sub>`Bench: 1727577`<br>Do more futility pruning for cutNodes that are not in TT<br>[\[differences\]][190723-dif] `41`</sub> | Elo: [0.10][190723-elo1] ±1.4<br><sub>Ptnml:&nbsp;96,&nbsp;6835,&nbsp;16121,&nbsp;6851,&nbsp;97<br>nElo: 0.21 ±2.8<br>PairsRatio: 1.00<br>[\[raw statistics\]][190723-raw1]</sub> | Elo: [2.10][190723-elo8] ±1.3<br><sub>Ptnml:&nbsp;30,&nbsp;5872,&nbsp;17820,&nbsp;6261,&nbsp;17<br>nElo: 4.64 ±2.8<br>PairsRatio: 1.06<br>[\[raw statistics\]][190723-raw8]</sub>
+| 2023&#8209;07&#8209;19 | [master][190723-master] vs [Stockfish 16]<br><sub>`Bench: 1727577`<br>Do more futility pruning for cutNodes that are not in TT<br>[\[differences\]][190723-dif] `41`</sub> | Elo: [0.10][190723-elo1] ±1.4<br><sub>Ptnml:&nbsp;96,&nbsp;6835,&nbsp;16121,&nbsp;6851,&nbsp;97<br>nElo: 0.21 ±2.8<br>PairsRatio: 1.00<br>[\[raw statistics\]][190723-raw1]</sub> | Elo: [2.10][190723-elo8] ±1.3<br><sub>Ptnml:&nbsp;30,&nbsp;5872,&nbsp;17820,&nbsp;6261,&nbsp;17<br>nElo: 4.64 ±2.8<br>PairsRatio: 1.06<br>[\[raw statistics\]][190723-raw8]</sub>
 
 </div>
 
