@@ -4,21 +4,21 @@ All of the information below has been generated from the results of tests perfor
 
 Current Testing Criteria
 
-* `1 Thread` 60 seconds + 0.6 seconds for 60,000 games `(21/11/2019 - current)`
-* `8 Threads` 60 seconds + 0.6 seconds for 60,000 games `(29/06/2023 - current)`
-* [UHO_4060_v2.epd][book-uho4060epd] opening book `(29/06/2023 - current)`
+* `1 Thread` 60 seconds + 0.6 seconds for 60,000 games `(2019-11-21 - current)`
+* `8 Threads` 60 seconds + 0.6 seconds for 60,000 games `(2023-06-29 - current)`
+* [UHO_4060_v2.epd][book-uho4060epd] opening book `(2023-06-29 - current)`
 
 <details>
   <summary>Previous Testing Criteria</summary><br>
 
-* `1 Thread` 60 seconds + 0.6 seconds for 40,000 games `(02/01/2016 - 21/11/2019)`
-* `1 Thread` 60 seconds + 0.5 seconds for 40,000 games `(13/10/2013 - 02/01/2016)`
-* `1 Thread` 60 seconds + 0.5 seconds for 20,000 games `(04/03/2013 - 13/10/2013)`
-* `8 Threads` 30 seconds + 0.3 seconds for 40,000 games `(13/12/2018 - 29/06/2023)`
-* 8moves_GM.pgn opening book `(10/04/13 - 01/11/13)`
-* varied.bin opening book `(04/03/13 - 07/04/13)`
-* [8moves_v3.pgn][book-8mv3] opening book `(09/11/2013 - 29/06/2023)`
-* [UHO_XXL_+0.90_+1.19.epd][book-uho21epd] opening book `(17/04/2022 - 29/06/2023)`
+* `1 Thread` 60 seconds + 0.6 seconds for 40,000 games `(2016-01-02 - 2019-11-21)`
+* `1 Thread` 60 seconds + 0.5 seconds for 40,000 games `(2013-10-13 - 2016-01-02)`
+* `1 Thread` 60 seconds + 0.5 seconds for 20,000 games `(2013-03-04 - 2013-10-13)`
+* `8 Threads` 30 seconds + 0.3 seconds for 40,000 games `(2018-12-13 - 2023-06-29)`
+* 8moves_GM.pgn opening book `(2013-04-10 - 2013-11-01)`
+* varied.bin opening book `(2013-03-04 - 2013-04-07)`
+* [8moves_v3.pgn][book-8mv3] opening book `(2013-11-09 - 2023-06-29)`
+* [UHO_XXL_+0.90_+1.19.epd][book-uho21epd] opening book `(2022-04-17 - 2023-06-29)`
 
 </details>
 
@@ -65,7 +65,7 @@ Current Testing Criteria
 ## Historical Information
 
 <details>
-  <summary><code>Stockfish 3 Development (01/03/13 - 30/04/13)</code></summary><br>
+  <summary><code>Stockfish 3 Development (2013-03-01 - 2013-04-30)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -87,7 +87,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 4 Development (30/04/13 - 20/08/13)</code></summary><br>
+  <summary><code>Stockfish 4 Development (2013-04-30 - 2013-08-20)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -106,7 +106,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish DD Development (20/08/13 - 29/11/13)</code></summary><br>
+  <summary><code>Stockfish DD Development (2013-08-20 - 2013-11-29)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -141,7 +141,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 5 Development (29/11/13 - 31/05/14)</code></summary><br>
+  <summary><code>Stockfish 5 Development (2013-11-29 - 2014-05-31)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -172,7 +172,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 6 Development (31/05/14 - 27/01/15)</code></summary><br>
+  <summary><code>Stockfish 6 Development (2014-05-31 - 2015-01-27)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -196,7 +196,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 7 Development (27/01/15 - 02/01/16)</code></summary><br>
+  <summary><code>Stockfish 7 Development (2015-01-27 - 2016-01-02)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -216,7 +216,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 8 Development (02/01/16 - 01/11/16)</code></summary><br>
+  <summary><code>Stockfish 8 Development (2016-01-02 - 2016-11-01)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -234,7 +234,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 9 Development (01/11/16 - 31/01/18)</code></summary><br>
+  <summary><code>Stockfish 9 Development (2016-11-01 - 2018-01-31)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -254,7 +254,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 10 Development (31/01/18 - 29/11/18)</code></summary><br>
+  <summary><code>Stockfish 10 Development (2018-01-31 - 2018-11-29)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` |
 |:------:|:---------:|:----------:|
@@ -296,7 +296,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 11 Development (29/11/18 - 17/01/20)</code></summary><br>
+  <summary><code>Stockfish 11 Development (2018-11-29 - 2020-01-17)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:------:|:---------:|:----------:|:-----------:|
@@ -336,7 +336,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 12 Development (17/01/20 - 02/09/20)</code></summary><br>
+  <summary><code>Stockfish 12 Development (2020-01-17 - 2020-09-02)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:------:|:---------:|:----------:|:-----------:|
@@ -365,7 +365,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 13 Development (02/09/20 - 18/02/21)</code></summary><br>
+  <summary><code>Stockfish 13 Development (2020-09-02 - 2021-02-18)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:------:|:---------:|:----------:|:-----------:|
@@ -385,7 +385,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 14 Development (18/02/21 - 02/07/21)</code></summary><br>
+  <summary><code>Stockfish 14 Development (2021-02-18 - 2021-07-02)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:------:|:---------:|:----------:|:-----------:|
@@ -401,7 +401,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 15 Development (02/07/21 - 18/04/22)</code></summary><br>
+  <summary><code>Stockfish 15 Development (2021-07-02 - 2022-04-18)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` | `1 Thread (UHO)` |
 |:---:|:---:|:---:|:---:|:---:|
@@ -430,7 +430,7 @@ Current Testing Criteria
 </details>
 
 <details>
-  <summary><code>Stockfish 16 Development (18/04/22 - 29/06/23)</code></summary><br>
+  <summary><code>Stockfish 16 Development (2022-04-18 - 2023-06-29)</code></summary><br>
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` | `1 Thread (UHO)` |
 |:---:|:---:|:---:|:---:|:---:|
