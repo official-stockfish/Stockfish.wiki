@@ -178,26 +178,34 @@ cd Stockfish-master/src
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
-# find the CPU architecture
-gcc_enabled=$(g++ -Q -march=native --help=target | grep "\[enabled\]")
-gcc_arch=$(g++ -Q -march=native --help=target | grep "march")
+# check all given flags
+check_flags () {
+    for flag; do
+        printf '%s\n' "$flags" | grep -q -w "$flag" || return 1
+    done
+}
 
-if [[ "${gcc_enabled}" =~ "-mavx512vnni " && "${gcc_enabled}" =~ "-mavx512dq " && "${gcc_enabled}" =~ "-mavx512f " && "${gcc_enabled}" =~ "-mavx512bw " && "${gcc_enabled}" =~ "-mavx512vl " ]] ; then
-  arch_cpu="x86-64-vnni256"
-elif [[ "${gcc_enabled}" =~ "-mavx512f " && "${gcc_enabled}" =~ "-mavx512bw " ]] ; then
-  arch_cpu="x86-64-avx512"
-elif [[ "${gcc_enabled}" =~ "-mbmi2 " && ! "${gcc_arch}" =~ "znver1" && ! "${gcc_arch}" =~ "znver2" ]] ; then
-  arch_cpu="x86-64-bmi2"
-elif [[ "${gcc_enabled}" =~ "-mavx2 " ]] ; then
-  arch_cpu="x86-64-avx2"
-elif [[ "${gcc_enabled}" =~ "-mpopcnt " && "${gcc_enabled}" =~ "-msse4.1 " ]] ; then
-  arch_cpu="x86-64-sse41-popcnt"
-elif [[ "${gcc_enabled}" =~ "-mssse3 " ]] ; then
-  arch_cpu="x86-64-ssse3"
-elif [[ "${gcc_enabled}" =~ "-mpopcnt " && "${gcc_enabled}" =~ "-msse3 " ]] ; then
-  arch_cpu="x86-64-sse3-popcnt"
+# find the CPU architecture
+output=$(g++ -Q -march=native --help=target)
+flags=$(printf '%s\n' "$output" | awk '/\[enabled\]/ {print substr($1, 3)}' | tr '\n' ' ')
+arch=$(printf '%s\n' "$output" | awk '/march/ {print $NF; exit}' | tr -d '[:space:]')
+
+if check_flags 'avx512vnni' 'avx512dq' 'avx512f' 'avx512bw' 'avx512vl'; then
+  arch_cpu='x86-64-vnni256'
+elif check_flags 'avx512f' 'avx512bw'; then
+  arch_cpu='x86-64-avx512'
+elif check_flags 'bmi2' && [ $arch != 'znver1' ] && [ $arch != 'znver2' ]; then
+  arch_cpu='x86-64-bmi2'
+elif check_flags 'avx2'; then
+  arch_cpu='x86-64-avx2'
+elif check_flags 'sse4.1' 'popcnt'; then
+  arch_cpu='x86-64-sse41-popcnt'
+elif check_flags 'ssse3'; then
+  arch_cpu='x86-64-ssse3'
+elif check_flags 'sse3' 'popcnt'; then
+  arch_cpu='x86-64-sse3-popcnt'
 else
-  arch_cpu="x86-64"
+  arch_cpu='x86-64'
 fi
 
 # build the fastest Stockfish executable
@@ -271,8 +279,35 @@ cd Stockfish-master/src
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
-# write here your CPU architecture
-arch_cpu="x86-64-avx2"
+# check all given flags
+check_flags () {
+    for flag; do
+        printf '%s\n' "$flags" | grep -q -w "$flag" || return 1
+    done
+}
+
+# find the CPU architecture
+output=$(clang++ -E - -march=native -### 2>&1)
+flags=$(printf '%s\n' "$output" | grep -o '"-target-feature" "[^"]*"' | cut -d '"' -f 4 | grep '^\+' | cut -c 2- | tr '\n' ' ')
+arch=$(printf '%s\n' "$output" | grep -o '"-target-cpu" "[^"]*"' | cut -d '"' -f 4)
+
+if check_flags 'avx512vnni' 'avx512dq' 'avx512f' 'avx512bw' 'avx512vl'; then
+  arch_cpu='x86-64-vnni256'
+elif check_flags 'avx512f' 'avx512bw'; then
+  arch_cpu='x86-64-avx512'
+elif check_flags 'bmi2' && [ $arch != 'znver1' ] && [ $arch != 'znver2' ]; then
+  arch_cpu='x86-64-bmi2'
+elif check_flags 'avx2'; then
+  arch_cpu='x86-64-avx2'
+elif check_flags 'sse4.1' 'popcnt'; then
+  arch_cpu='x86-64-sse41-popcnt'
+elif check_flags 'ssse3'; then
+  arch_cpu='x86-64-ssse3'
+elif check_flags 'sse3' 'popcnt'; then
+  arch_cpu='x86-64-sse3-popcnt'
+else
+  arch_cpu='x86-64'
+fi
 
 # build the fastest Stockfish executable
 make -j profile-build ARCH=${arch_cpu} COMP=clang
