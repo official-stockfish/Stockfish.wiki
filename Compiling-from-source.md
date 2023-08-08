@@ -171,10 +171,13 @@ This works with all the Windows versions.
 # install packages if not already installed
 pacman -S --noconfirm --needed unzip make mingw-w64-x86_64-gcc
 
+branch='master'
+github_user='official-stockfish'
+
 # download the Stockfish source code
-wget -O master.zip https://github.com/official-stockfish/Stockfish/archive/master.zip
-unzip -o master.zip
-cd Stockfish-master/src
+wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
+unzip -o ${branch}.zip
+cd Stockfish-${branch}/src
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
@@ -226,10 +229,13 @@ cd
 # install packages if not already installed
 pacman -S --noconfirm --needed unzip make mingw-w64-i686-gcc
 
+branch='master'
+github_user='official-stockfish'
+
 # download the Stockfish source code
-wget -O master.zip https://github.com/official-stockfish/Stockfish/archive/master.zip
-unzip -o master.zip
-cd Stockfish-master/src
+wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
+unzip -o ${branch}.zip
+cd Stockfish-${branch}/src
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
@@ -272,10 +278,13 @@ With Windows version older than Windows 10 you could need to install the Microso
 # install packages if not already installed
 pacman -S --noconfirm --needed unzip make mingw-w64-clang-x86_64-clang
 
+branch='master'
+github_user='official-stockfish'
+
 # download the Stockfish source code
-wget -O master.zip https://github.com/official-stockfish/Stockfish/archive/master.zip
-unzip -o master.zip
-cd Stockfish-master/src
+wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
+unzip -o ${branch}.zip
+cd Stockfish-${branch}/src
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
 ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
 
@@ -378,10 +387,13 @@ else
   exit 1
 fi
 
+branch='master'
+github_user='official-stockfish'
+
 # download the Stockfish source code
-wget -O master.zip https://github.com/official-stockfish/Stockfish/archive/master.zip
-unzip master.zip
-cd Stockfish-master/src
+wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
+unzip ${branch}.zip
+cd Stockfish-${branch}/src
 
 # find the CPU architecture
 # CPU without popcnt and bmi2 instructions (e.g. older than Intel Sandy Bridge)
