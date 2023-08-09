@@ -9,13 +9,13 @@
 **Link**: https://github.com/official-stockfish/Stockfish  
 **Owners**: 
 [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
-**Team "Maintainers"**: [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
+**Team "Maintainers"**: [@Disservin](https://github.com/Disservin) [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
 Owners and Maintainers have "Admin" permission level on the repos
 
 ### Books repository
 **Link**: https://github.com/official-stockfish/books  
 **Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet)  
-**Team "Maintainers"**: [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
+**Team "Maintainers"**: [@Disservin](https://github.com/Disservin) [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
 Owners and Maintainers have "Admin" permission level on the repo
 
 ### NN trainer repository
