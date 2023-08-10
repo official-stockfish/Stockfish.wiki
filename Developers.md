@@ -15,6 +15,7 @@ The only real limitation is that whenever you distribute Stockfish in some way, 
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort. There are a few ways to help contribute to its growth.
+Nowadays most development talk takes place on [discord](https://discord.gg/GWDRS3kU6R).
 
 ### Donating hardware
 
