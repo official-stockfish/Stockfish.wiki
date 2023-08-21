@@ -72,6 +72,8 @@ Collaborators have "Write" permission level on the repo.
 **Owner**: [@glinscott](https://github.com/glinscott)
 
 ### History of past tests
+**Link**: https://groups.google.com/g/fishcooking-results  
+**Owners**: [@ppigazzini](https://github.com/ppigazzini) [@vondele](https://github.com/vondele) [@zungur](https://github.com/zungur) 
 **Link**: https://groups.google.com/g/fishcooking_results  
 **Owner**: [@mcostalba](https://github.com/mcostalba)
 
