@@ -27,12 +27,12 @@ If you're looking for any kind of assistance with Stockfish.
 
 ## Related repositories
 
-* Trainer: [glinscott/nnue-pytorch](https://github.com/glinscott/nnue-pytorch)
-* Fishtest: [glinscott/fishtest](https://github.com/glinscott/fishtest)
-* Fishtest worker setup: [ppigazzini/worker-setup](https://github.com/ppigazzini/worker-setup)
+* Trainer: [official-stockfish/nnue-pytorch](https://github.com/official-stockfish/nnue-pytorch)
+* Fishtest: [official-stockfish/fishtest](https://github.com/official-stockfish/fishtest)
+* Fishtest worker setup: [ppigazzini/fishtest-worker-setup](https://github.com/ppigazzini/fishtest-worker-setup)
 * Website: [daylen/stockfish-web](https://github.com/daylen/stockfish-web)
 * Mac app: [daylen/stockfish-mac](https://github.com/daylen/stockfish-mac)
 * Matetrack: [vondele/matetrack](https://github.com/vondele/matetrack)
-* WDL model: [vondele/WLD_model](https://github.com/vondele/WLD_model)
+* WDL model: [official-stockfish/WDL_model](https://github.com/official-stockfish/WDL_model)
 
 See also our overview of [Governance and Responsibilities](Governance-and-responsibilities).
