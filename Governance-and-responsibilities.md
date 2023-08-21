@@ -44,9 +44,8 @@ Collaborators have "Write" permission level on the repo.
 **Link**: https://stockfishchess.org/  
 **Repository**: https://github.com/daylen/stockfish-web  
 **Owner**: [@daylen](https://github.com/daylen)  
-**Maintainer**: [@daylen](https://github.com/daylen) 
+**Maintainer**: [@daylen](https://github.com/daylen)  
 **Collaborators**: [@vondele](https://github.com/vondele) [@dav1312](https://github.com/dav1312)
-Collaborators have "Write" permission level
 
 ### Domain stockfishchess.org + CDN
 **Owner**: [@daylen](https://github.com/daylen)
