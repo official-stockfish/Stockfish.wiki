@@ -3,27 +3,29 @@
 ### Stockfish organization
 **Link**: https://github.com/official-stockfish  
 **Type**: Organization, GitHub Team for Open Source  
-**Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet)
+**Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
+**Maintainers**: [@locutus2](https://github.com/locutus2) [@mcostalba](https://github.com/mcostalba) [@vondele](https://github.com/vondele) [@snicolet](https://github.com/snicolet) [@Disservin](https://github.com/Disservin)
 
-### Stockfish repository
+Owners have access to all repositories and can add new owners and maintainers.
+Maintainers have "Admin" permission level on the repos
+
+#### Stockfish repository
 **Link**: https://github.com/official-stockfish/Stockfish  
-**Owners**: 
-[@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
-**Team "Maintainers"**: [@Disservin](https://github.com/Disservin) [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
-Owners and Maintainers have "Admin" permission level on the repos
 
-### Books repository
+#### Books repository
 **Link**: https://github.com/official-stockfish/books  
-**Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet)  
-**Team "Maintainers"**: [@Disservin](https://github.com/Disservin) [@locutus2](https://github.com/locutus2) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
-Owners and Maintainers have "Admin" permission level on the repo
 
-### NN trainer repository
-**Link**: https://github.com/glinscott/nnue-pytorch  
-**Type**: Personal  
-**Owner**: [@glinscott](https://github.com/glinscott)  
-**Collaborators**: [@Sopel97](https://github.com/Sopel97) [@vondele](https://github.com/vondele)  
+#### NN trainer repository
+**Link**: https://github.com/official-stockfish/nnue-pytorch  
+**Collaborators**: [@Sopel97](https://github.com/Sopel97)
 Collaborators have "Write" permission level
+
+#### Fishtest repository
+**Link**: https://github.com/official-stockfish/fishtest  
+**Collaborators**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)  
+Collaborators have "Write" permission level
+
+---
 
 ### Discord server
 **Link**: https://discord.gg/GWDRS3kU6R  
@@ -38,7 +40,9 @@ Collaborators have "Write" permission level
 **Link**: https://stockfishchess.org/  
 **Repository**: https://github.com/daylen/stockfish-web  
 **Owner**: [@daylen](https://github.com/daylen)  
-**Maintainer**: [@daylen](https://github.com/daylen)
+**Maintainer**: [@daylen](https://github.com/daylen) 
+**Collaborators**: [@vondele](https://github.com/vondele) [@dav1312](https://github.com/dav1312)
+Collaborators have "Write" permission level
 
 ### Domain stockfishchess.org + CDN
 **Owner**: [@daylen](https://github.com/daylen)
@@ -50,16 +54,6 @@ Collaborators have "Write" permission level
 ---
 
 ## Fishtest
-
-**Link**: https://github.com/glinscott  
-**Owner**: [@glinscott](https://github.com/glinscott)
-
-### Fishtest repository
-**Link**: https://github.com/glinscott/fishtest  
-**Type**: Personal  
-**Owner**: [@glinscott](https://github.com/glinscott)  
-**Collaborators**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)  
-Collaborators have "Write" permission level
 
 ### VPS
 **Link**: https://tests.stockfishchess.org  
