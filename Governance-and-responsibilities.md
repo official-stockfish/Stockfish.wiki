@@ -6,7 +6,7 @@
 **Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
 **Maintainers**: [@locutus2](https://github.com/locutus2) [@mcostalba](https://github.com/mcostalba) [@vondele](https://github.com/vondele) [@snicolet](https://github.com/snicolet) [@Disservin](https://github.com/Disservin)
 
-Owners have access to all repositories and can add new owners and maintainers.
+Owners have access to all repositories and can add new owners and maintainers.  
 Maintainers have "Admin" permission level on the repos
 
 #### Stockfish repository
