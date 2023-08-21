@@ -7,7 +7,7 @@
 **Maintainers**: [@locutus2](https://github.com/locutus2) [@mcostalba](https://github.com/mcostalba) [@vondele](https://github.com/vondele) [@snicolet](https://github.com/snicolet) [@Disservin](https://github.com/Disservin)
 
 Owners have access to all repositories and can add new owners and maintainers.  
-Maintainers have "Admin" permission level on the repos
+Maintainers have "Admin" permission level on the repos.
 
 #### Stockfish repository
 **Link**: https://github.com/official-stockfish/Stockfish  
@@ -17,7 +17,7 @@ Maintainers have "Admin" permission level on the repos
 
 #### NN trainer repository
 **Link**: https://github.com/official-stockfish/nnue-pytorch  
-**Collaborators**: [@Sopel97](https://github.com/Sopel97)
+**Collaborators**: [@Sopel97](https://github.com/Sopel97)  
 Collaborators have "Write" permission level
 
 #### Fishtest repository
