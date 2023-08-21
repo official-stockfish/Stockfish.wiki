@@ -1,7 +1,7 @@
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort.
-Nowadays most development talk takes place on [discord](https://discord.gg/GWDRS3kU6R).
+Nowadays most development talk takes place on [Discord](https://discord.gg/GWDRS3kU6R).
 
 There are many ways to contribute to Stockfish:
 
