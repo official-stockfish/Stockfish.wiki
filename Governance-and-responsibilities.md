@@ -4,26 +4,30 @@
 **Link**: https://github.com/official-stockfish  
 **Type**: Organization, GitHub Team for Open Source  
 **Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
-**Maintainers**: [@locutus2](https://github.com/locutus2) [@mcostalba](https://github.com/mcostalba) [@vondele](https://github.com/vondele) [@snicolet](https://github.com/snicolet) [@Disservin](https://github.com/Disservin)
 
-Owners have access to all repositories and can add new owners and maintainers.  
-Maintainers have "Admin" permission level on the repos.
+The Owners of the organization have Admin access to all repositories and can add new owners and maintainers.  
+Maintainers have "Admin" permission level on the repo.
+Collaborators have "Write" permission level on the repo.
 
 #### Stockfish repository
 **Link**: https://github.com/official-stockfish/Stockfish  
-
-#### Books repository
-**Link**: https://github.com/official-stockfish/books  
-
-#### NN trainer repository
-**Link**: https://github.com/official-stockfish/nnue-pytorch  
-**Collaborators**: [@Sopel97](https://github.com/Sopel97)  
-Collaborators have "Admin" permission level
+**Active Maintainers**: [@Disservin](https://github.com/Disservin) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)   
+**Inactive Maintainers**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@locutus2](https://github.com/locutus2) 
 
 #### Fishtest repository
 **Link**: https://github.com/official-stockfish/fishtest  
-**Collaborators**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)  
-Collaborators have "Admin" permission level
+**Maintainers**: [@ppigazzini](https://github.com/ppigazzini) [@glinscott](https://github.com/glinscott)  
+**Collaborators**: [@zungur](https://github.com/zungur)  
+**Inactive Maintainers**: [@tomtor](https://github.com/tomtor) [@stefano80](https://github.com/stefano80)   
+
+
+#### NN trainer repository
+**Link**: https://github.com/official-stockfish/nnue-pytorch  
+**Maintainers**: [@Sopel97](https://github.com/Sopel97) [@vondele](https://github.com/vondele) [@glinscott](https://github.com/glinscott)
+
+#### Books repository
+**Link**: https://github.com/official-stockfish/books  
+**Maintainers**: [@vondele](https://github.com/vondele) [@snicolet](https://github.com/snicolet) [@Disservin](https://github.com/Disservin) 
 
 ---
 
