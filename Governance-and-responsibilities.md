@@ -18,7 +18,7 @@ Maintainers have "Admin" permission level on the repos.
 #### NN trainer repository
 **Link**: https://github.com/official-stockfish/nnue-pytorch  
 **Collaborators**: [@Sopel97](https://github.com/Sopel97)  
-Collaborators have "Write" permission level
+Collaborators have "Admin" permission level
 
 #### Fishtest repository
 **Link**: https://github.com/official-stockfish/fishtest  
