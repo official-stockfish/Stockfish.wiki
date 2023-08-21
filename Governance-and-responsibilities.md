@@ -23,7 +23,7 @@ Collaborators have "Admin" permission level
 #### Fishtest repository
 **Link**: https://github.com/official-stockfish/fishtest  
 **Collaborators**: [@ppigazzini](https://github.com/ppigazzini) [@zungur](https://github.com/zungur)  
-Collaborators have "Write" permission level
+Collaborators have "Admin" permission level
 
 ---
 
