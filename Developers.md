@@ -43,7 +43,7 @@ These change the search behaviour and lead to a different search tree.
 Every functional patch (commit) has to be verified by
 [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
 
-Follow the steps described in our [Fishtest wiki](https://github.com/glinscott/fishtest/wiki/Creating-my-first-test), to create your first test.
+Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test), to create your first test.
 
 ### Fishtest
 
@@ -56,4 +56,4 @@ tested by training a new network and testing it against the current network via 
 
 ### Donating hardware
 
-Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/glinscott/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
+Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/official-stockfish/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
