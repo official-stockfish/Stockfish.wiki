@@ -2,9 +2,9 @@
 
 ### Resources
 
-* [Advanced topics](Advanced-topics)
-* [Commands](Commands)
-* [Useful data](Useful-data)
+- [Advanced topics](Advanced-topics)
+- [Commands](Commands)
+- [Useful data](Useful-data)
 
 ### Terms of use
 
@@ -14,38 +14,46 @@ The only real limitation is that whenever you distribute Stockfish in some way, 
 
 ## Participating in the project
 
-Stockfish's improvement over the last decade has been a great community effort. There are a few ways to help contribute to its growth.
+Stockfish's improvement over the last decade has been a great community effort.
 Nowadays most development talk takes place on [discord](https://discord.gg/GWDRS3kU6R).
 
-### Donating hardware
+There are many ways to contribute to Stockfish:
 
-Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/glinscott/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
+- [Stockfish](#stockfish) (C++)
+- [Fishtest](#fishtest) (Python)
+- [nnue-pytorch](#nnue-pytorch) (C++ and Python)
+- [Donating hardware](#donating-hardware)
 
-### Improving the code
+### Stockfish
 
-If you want to help improve the code, there are several valuable resources:
+If you want to contribute to Stockfish directly, you can do so in a couple of ways:
 
-### Chessprogramming wiki
-
-https://www.chessprogramming.org/
-
-The wiki has many techniques used in Stockfish are explained with a lot of background information.  
-
-[The section on Stockfish](https://www.chessprogramming.org/Stockfish) describes many features and techniques used by Stockfish. However, it is generic rather than being focused on Stockfish's precise implementation. Nevertheless, a helpful resource.
-
-### Fishtest
-
-New commits to stockfish can mostly be categorised in 2 categories:
 #### Non functional changes
 
-Changes that don't change the search behaviour, for example:
-* Code cleanups
-* Comments
-* New commands
+These are changes that don't change the search behaviour and can be directly
+submitted as pull requests, for example:
+
+- Code cleanups
+- Comments
+- New commands
 
 #### Functional changes
 
 These change the search behaviour and lead to a different search tree.  
-Every functional patch (commit) has to be verified by [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
+Every functional patch (commit) has to be verified by
+[Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
 
 Follow the steps described in our [Fishtest wiki](https://github.com/glinscott/fishtest/wiki/Creating-my-first-test), to create your first test.
+
+### Fishtest
+
+New commits to stockfish can mostly be categorised in 2 categories:
+
+### NNUE Pytorch
+
+NNUE Pytorch is the trainer for Stockfish's neural network. Usually changes here are
+tested by training a new network and testing it against the current network via Fishtest.
+
+### Donating hardware
+
+Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/glinscott/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
