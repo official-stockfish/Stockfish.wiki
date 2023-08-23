@@ -1,10 +1,10 @@
 ## Download Stockfish
 
-_Note: Stockfish is a **command line program**. You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
+_Note: Stockfish is a [**command line program**](Stockfish-FAQ#executing-stockfish-opens-a-cmd-window). You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui)._
 
 ### Get started
 
-1. First download Stockfish. There are multiple choices. Refer to the [official](#official-downloads) and [unofficial](#unofficial) downloads. Stockfish itself is *completely free* with all its options.
+1. First [download](#official-downloads) Stockfish. Stockfish itself is *completely free* with all its options.
 2. Next, [download a GUI](#download-a-chess-gui) (Graphical User Interface) as it is needed to conveniently use Stockfish. There are multiple free and commercial GUIs available. Different GUI's have more or less advanced features, for example, an opening explorer or automatic game analysis.
 3. Now Stockfish must be made available to the GUI. [Install in a Chess GUI](#install-in-a-chess-gui) explains how this can be done for some of them. If a different GUI is used, please read the GUI's manual.
 4. Ultimately, change the default [settings](#change-settings) of Stockfish to get the [best possible analysis](Stockfish-FAQ#optimal-settings).
@@ -22,6 +22,8 @@ https://stockfishchess.org/download/
   * [App Store](https://itunes.apple.com/us/app/stockfish/id801463932?ls=1&mt=12)
   * `brew install stockfish`
 * [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
+
+Binaries are also available on GitHub: https://github.com/official-stockfish/Stockfish/releases/latest
 
 #### Latest development build
 
