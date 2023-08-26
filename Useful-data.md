@@ -239,7 +239,7 @@ In a collection of a few million games, the longest was [902 plies](https://gith
 
 The following graph give information on the Win-Loss-Draw (WLD) statistics, relating them to score and move number. It answers the question 'What fraction of positions that have a given score + (move number) in fishtest LTC, have a Win a Loss or a Draw ?'.
 
-[<img src="https://raw.githubusercontent.com/vondele/WLD_model/master/WLD_model_summary.png" width="800">](https://raw.githubusercontent.com/vondele/WLD_model/master/WLD_model_summary.png)
+[<img src="https://github.com/official-stockfish/WDL_model/blob/master/WDL_model_summary.png" width="800">](https://github.com/official-stockfish/WDL_model/blob/master/WDL_model_summary.png)
 
 This model is used when Stockfish provides WLD statistics during analysis with the `UCI_ShowWDL` option set to True.
 
