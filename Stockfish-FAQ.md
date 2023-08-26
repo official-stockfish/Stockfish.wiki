@@ -127,7 +127,7 @@ If you prefer a **more user-friendly experience** with a **chessboard and additi
 
 ### Available commands
 
-The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](Commands) page but this is **only recommended for advanced users and developers**.
+The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](UCI-&-Commands) page but this is **only recommended for advanced users and developers**.
 
 ## What is depth?
 

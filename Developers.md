@@ -51,7 +51,7 @@ Improving Stockfish requires a massive amount of testing. You can donate your ha
 ### Resources
 
 - [Advanced topics](Advanced-topics)
-- [Commands](Commands)
+- [Commands](UCI-&-Commands)
 - [Useful data](Useful-data)
 
 ### Terms of use
