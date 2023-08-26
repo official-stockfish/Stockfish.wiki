@@ -263,6 +263,27 @@ Presents nodes per second (nps) measurements for all SF version between the firs
 
 ---
 
+## The impact of efficient (incremental) updates (NNUE)
+
+As measured with SF17dev (dev-20230824-4c4cb185), disabling the update_accumulator_incremental() functionality.
+
+Speedup:
+```
+Result of  10 runs
+==================
+base (./stockfish.master       ) =    1287575  +/- 8703
+test (./stockfish.patch        ) =     696064  +/- 3451
+diff                             =    -591511  +/- 7318
+
+speedup        = -0.4594
+P(speedup > 0) =  0.0000
+
+CPU: 16 x AMD Ryzen 9 3950X 16-Core Processor
+```
+
+Which corresponds to [-67.55 ± 9.5 Elo on fishtest](https://tests.stockfishchess.org/tests/view/64e8f64085e3e95030fd80bf) with the UHO book at LTC.
+
+---
 ## Round-robin tournament with SF releases, impact of book and time odds
 
 Measured playing games of 5+0.05s, with SF 7 - 15, using the three different books. Each version plays once with the base TC, and once with 20% time odds.
@@ -271,6 +292,7 @@ Measured playing games of 5+0.05s, with SF 7 - 15, using the three different boo
 
 <details>
   <summary><code>Raw data for the above graph</code></summary><br>
+
 
 ### UHO
 
