@@ -113,7 +113,7 @@ MSYS2 consists of several subsystems, `msys2`, `mingw32`, and `mingw64`:
 * The `mingw32` and `mingw64` subsystems are native Windows applications that use either the mvscrt or the ucrt.
 * The `msys2` subsystem provides an emulated mostly-POSIX-compliant environment based on Cygwin.
 
-Each subsystem has an associated "terminal/shell", which is essentially a set of environment variables that allow the subsystems to co-operate properly:
+Each subsystem has an associated "terminal/shell", which is essentially a set of environment variables that allows the subsystems to co-operate properly:
 * `MSYS2 MinGW x64`, to build Windows-native 64-bit applications with GCC compiler using mvscrt.
 * `MSYS2 MinGW x86`, to build Windows-native 32-bit applications using GCC compiler using mvscrt.
 * `MSYS2 MSYS`, to build POSIX applications using the Cygwin compatibility layer.
