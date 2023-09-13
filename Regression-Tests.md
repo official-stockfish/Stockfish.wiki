@@ -6,7 +6,7 @@ Current Testing Criteria
 
 * `1 Thread` 60 seconds + 0.6 seconds for 60,000 games `(2019-11-21 - current)`
 * `8 Threads` 60 seconds + 0.6 seconds for 60,000 games `(2023-06-29 - current)`
-* [UHO_4060_v2.epd][book-uho4060epd] opening book `(2023-06-29 - current)`
+* [UHO_4060_v3.epd][book-uho4060v3] opening book `(2023-09-10 - current)`
 
 <details>
   <summary>Previous Testing Criteria</summary><br>
@@ -19,6 +19,7 @@ Current Testing Criteria
 * varied.bin opening book `(2013-03-04 - 2013-04-07)`
 * [8moves_v3.pgn][book-8mv3] opening book `(2013-11-09 - 2023-06-29)`
 * [UHO_XXL_+0.90_+1.19.epd][book-uho21epd] opening book `(2022-04-17 - 2023-06-29)`
+* [UHO_4060_v2.epd][book-uho4060v2] opening book `(2023-06-29 - 2023-09-10)`
 
 </details>
 
@@ -34,6 +35,7 @@ Current Testing Criteria
 |:---:|:---:|:---:|:---:|
 | 2023&#8209;07&#8209;19 | [master][190723-master] vs [Stockfish 16]<br><sub>`Bench: 1727577`<br>Do more futility pruning for cutNodes that are not in TT<br>[\[differences\]][190723-dif] `41`</sub> | Elo: [0.10][190723-elo1] ±1.4<br><sub>Ptnml:&nbsp;96,&nbsp;6835,&nbsp;16121,&nbsp;6851,&nbsp;97<br>nElo: 0.21 ±2.8<br>PairsRatio: 1.00<br>[\[raw statistics\]][190723-raw1]</sub> | Elo: [2.10][190723-elo8] ±1.3<br><sub>Ptnml:&nbsp;30,&nbsp;5872,&nbsp;17820,&nbsp;6261,&nbsp;17<br>nElo: 4.64 ±2.8<br>PairsRatio: 1.06<br>[\[raw statistics\]][190723-raw8]</sub>
 | 2023&#8209;08&#8209;13 | [master][130823-master] vs [Stockfish 16]<br><sub>`Bench: 1447866`<br>Simplify material difference in evaluate<br>[\[differences\]][130823-dif] `68`</sub> | Elo: [0.58][130823-elo1] ±1.4<br><sub>Ptnml:&nbsp;120,&nbsp;6787,&nbsp;16066,&nbsp;6927,&nbsp;100<br>nElo: 1.17 ±2.8<br>PairsRatio: 1.02<br>[\[raw statistics\]][130823-raw1]</sub> | Elo: [2.08][130823-elo8] ±1.2<br><sub>Ptnml:&nbsp;15,&nbsp;5797,&nbsp;18021,&nbsp;6147,&nbsp;20<br>nElo: 4.65 ±2.8<br>PairsRatio: 1.06<br>[\[raw statistics\]][130823-raw8]</sub>
+| 2023&#8209;09&#8209;11 | [master][110923-master] vs [Stockfish 16]<br><sub>`Bench: 1603079`<br>Cleanup code after dropping ICC support in favor of ICX<br>[\[differences\]][110923-dif] `93`</sub> | Elo: [7.66][110923-elo1] ±1.4<br><sub>Ptnml:&nbsp;86,&nbsp;6160,&nbsp;16212,&nbsp;7429,&nbsp;113<br>nElo: 15.68 ±2.8<br>PairsRatio: 1.21<br>[\[raw statistics\]][110923-raw1]</sub> | Elo: [5.65][110923-elo8] ±1.2<br><sub>Ptnml:&nbsp;16,&nbsp;5524,&nbsp;17944,&nbsp;6500,&nbsp;16<br>nElo: 12.57 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][110923-raw8]</sub>
 </div>
 
 ---
@@ -477,7 +479,8 @@ chess engines. Here is a collection of some useful links in that regard.
 
 [book-8mv3]:      https://github.com/official-stockfish/books/blob/master/8moves_v3.pgn.zip
 [book-uho21epd]:  https://github.com/official-stockfish/books/blob/master/UHO_XXL_%2B0.90_%2B1.19.epd.zip
-[book-uho4060epd]:https://github.com/official-stockfish/books/blob/master/UHO_4060_v2.epd.zip
+[book-uho4060v2]: https://github.com/official-stockfish/books/blob/master/UHO_4060_v2.epd.zip
+[book-uho4060v3]: https://github.com/official-stockfish/books/blob/master/UHO_4060_v3.epd.zip
 [Fishtest]:       https://tests.stockfishchess.org/tests
 [Stockfish 2.3.1]:https://github.com/official-stockfish/Stockfish/commit/3caeabf73b12ad53ac7ba64122a2feab819c6527
 [040313-dif]:     https://github.com/official-stockfish/Stockfish/compare/3caeabf73b...10429dd616
@@ -1750,6 +1753,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [130823-master]:  https://github.com/official-stockfish/Stockfish/commit/9b80897657bde99cfb6568d8bd3386c3999f22c4
 [130823-raw1]:    https://tests.stockfishchess.org/tests/stats/64d8af545b17f7c21c0e854c
 [130823-raw8]:    https://tests.stockfishchess.org/tests/stats/64d8af655b17f7c21c0e854f
+[110923-dif]:     https://github.com/official-stockfish/Stockfish/compare/68e1e9b381...b9319c4fa4
+[110923-elo1]:    https://tests.stockfishchess.org/tests/view/64ff804d2cd016da89ab747f
+[110923-elo8]:    https://tests.stockfishchess.org/tests/view/64ff80602cd016da89ab7484
+[110923-master]:  https://github.com/official-stockfish/Stockfish/commit/b9319c4fa4f42438f484d144be9a1306765cf998
+[110923-raw1]:    https://tests.stockfishchess.org/tests/stats/64ff804d2cd016da89ab747f
+[110923-raw8]:    https://tests.stockfishchess.org/tests/stats/64ff80602cd016da89ab7484
 [google-drive]:   https://drive.google.com/file/d/1-nrLSeYllEUHbdacXgyRFHbuBiIZr0jJ/view
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-daily1]:   https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
