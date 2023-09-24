@@ -12,7 +12,9 @@ There are many ways to contribute to Stockfish:
 
 ### Stockfish
 
-If you want to contribute to Stockfish directly, you can do so in a couple of ways:
+If you want to contribute to Stockfish directly, you can do so in a couple of ways.
+Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test),
+and enjoy [creating your first test](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test).
 
 #### Non functional changes
 
@@ -28,8 +30,6 @@ submitted as pull requests, for example:
 These change the search behaviour and lead to a different search tree.  
 Every functional patch (commit) has to be verified by
 [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
-
-Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test), to create your first test.
 
 ### Fishtest
 
