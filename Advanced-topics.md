@@ -146,6 +146,8 @@ Feedback on this branch is welcome! Here are some git commands for people intere
     mpirun -np 4 ./stockfish bench
     ```
 
+---
+
 ## Classical versus NNUE evaluation
 
 Current versions of Stockfish use a strong neural network (NNUE) to evaluate positions. The venerable "Classical" evaluation, which was about 200 Elo points weake, has been removed from the codebase in August 2023.
