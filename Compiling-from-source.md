@@ -61,7 +61,7 @@ If you don't know what to do, you likely want to run:
 
 Fast compile for most common modern CPUs
 ```bash
-make -j build ARCH=x86-64-avx2
+make -j build
 ```
 Slow compile for 64-bit systems
 ```bash
