@@ -48,8 +48,8 @@ riscv64                 > RISC-V 64-bit
 ### Compilers
 
 ```
-gcc                     > Gnu compiler (default)
-mingw                   > Gnu compiler with MinGW under Windows
+gcc                     > GNU compiler (default)
+mingw                   > GNU compiler with MinGW under Windows
 clang                   > LLVM Clang compiler
 icc                     > Intel compiler
 ndk                     > Google NDK to cross-compile for Android
