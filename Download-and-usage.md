@@ -52,6 +52,8 @@ A chess graphical user interface allows you to interact with the engine in a use
 
 ### Free
 
+#### Computer
+
 * [Arena](http://www.playwitharena.de/)
   * [How to install Stockfish](#arena)
   * [Change settings](#arena-1)
@@ -69,6 +71,10 @@ A chess graphical user interface allows you to interact with the engine in a use
 * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2))
 * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/))
 * [XBoard](https://www.gnu.org/software/xboard/#download) ([source code](https://ftp.gnu.org/gnu/xboard/))
+
+#### Mobile
+
+* [DroidFish](https://f-droid.org/packages/org.petero.droidfish/) ([source code](https://github.com/peterosterlund2/droidfish))
 
 ### Paid
 
