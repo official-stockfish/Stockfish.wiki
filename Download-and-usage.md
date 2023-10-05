@@ -64,6 +64,8 @@ A chess graphical user interface allows you to interact with the engine in a use
 * [BanksiaGUI](https://banksiagui.com/download/)
 * [Cutechess](https://github.com/cutechess/cutechess/releases/latest) ([source code](https://github.com/cutechess/cutechess))
 * [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/))
+* [En Croissant](https://github.com/franciscoBSalgueiro/en-croissant/releases/latest) ([source code](https://github.com/franciscoBSalgueiro/en-croissant))
+* [LiGround](https://github.com/ml-research/liground/releases/latest) ([source code](https://github.com/ml-research/liground))
 * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2))
 * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/))
 * [XBoard](https://www.gnu.org/software/xboard/#download) ([source code](https://ftp.gnu.org/gnu/xboard/))
