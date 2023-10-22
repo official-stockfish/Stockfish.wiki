@@ -35,14 +35,18 @@ Binaries are also available on GitHub: https://github.com/official-stockfish/Sto
 ### Choose a binary
 
 In order of preference:
-1. BMI2
+1. x86-64-vnni512
+2. x86-64-vnni256
+3. x86-64-avx512
+4. x86-64-avxvnni
+5. x86-64-bmi2
    * Intel: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
    * AMD: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
-2. AVX2
-   * AMD: Zen, Zen+ and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
-3. SSE41-POPCNT
-4. 64-bit
-5. 32-bit
+6. x86-64-avx2
+   * AMD: Zen, Zen+, and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
+7. x86-64-sse41-popcnt
+8. x86-64
+9. x86-32
 
 ---
 
@@ -60,13 +64,15 @@ A chess graphical user interface allows you to interact with the engine in a use
 * [Nibbler](https://github.com/rooklift/nibbler/releases/latest) ([source code](https://github.com/rooklift/nibbler))
   * [How to install Stockfish](#nibbler)
   * [Change settings](#nibbler-1)
+* [En Croissant](https://github.com/franciscoBSalgueiro/en-croissant/releases/latest) ([source code](https://github.com/franciscoBSalgueiro/en-croissant))
+  * [How to install Stockfish](#en-croissant)
+  * [Change settings](#en-croissant-1)
 * [Lichess Local Engine](https://github.com/fitztrev/lichess-tauri/releases/latest) ([source code](https://github.com/fitztrev/lichess-tauri)) (**WIP**)
   * [How to install Stockfish](#lichess-local-engine)
   * [Change settings](#lichess)
 * [BanksiaGUI](https://banksiagui.com/download/)
 * [Cutechess](https://github.com/cutechess/cutechess/releases/latest) ([source code](https://github.com/cutechess/cutechess))
 * [ChessX](https://chessx.sourceforge.io) ([source code](https://sourceforge.net/projects/chessx/))
-* [En Croissant](https://github.com/franciscoBSalgueiro/en-croissant/releases/latest) ([source code](https://github.com/franciscoBSalgueiro/en-croissant))
 * [LiGround](https://github.com/ml-research/liground/releases/latest) ([source code](https://github.com/ml-research/liground))
 * [Lucas Chess](https://lucaschess.pythonanywhere.com/downloads) ([source code](https://github.com/lukasmonk/lucaschessR2))
 * [Scid vs. PC](https://scidvspc.sourceforge.net/#toc3) ([source code](https://sourceforge.net/projects/scidvspc/))
@@ -115,6 +121,16 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
 
     <img src="https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png" width="300">
 
+### En Croissant
+
+1. Engines tab > Add new
+
+    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/5e0ebb3d-ef21-47b3-a392-42cf8db810cc" width="300">
+
+2. Click the Install button
+
+    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/b513adb7-9edb-4467-a588-8aacbae56bc6" width="300">
+
 ### Lichess Local Engine
 
 1. Log in with Lichess
@@ -153,6 +169,16 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 * In the Engine section
 
     <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
+
+### En Croissant
+
+1. Go to the Analysis Board
+
+    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/175c3d96-c411-473e-874d-dd3c27cda6d5" width="300">
+
+2. Go to the Analysis tab, enable Stockfish, and click the settings button
+
+    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/98eb595b-5357-4298-ab8f-cd02dd8465e9" width="300">
 
 ### Lichess
 
