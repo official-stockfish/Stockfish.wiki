@@ -6,7 +6,7 @@ Current Testing Criteria
 
 * `1 Thread` 60 seconds + 0.6 seconds for 60,000 games `(2019-11-21 - current)`
 * `8 Threads` 60 seconds + 0.6 seconds for 60,000 games `(2023-06-29 - current)`
-* [UHO_4060_v3.epd][book-uho4060v3] opening book `(2023-09-10 - current)`
+* [UHO_Lichess_4852_v1.epd][book-uholichess4852v1] opening book `(2023-10-21 - current)`
 
 <details>
   <summary>Previous Testing Criteria</summary><br>
@@ -20,6 +20,7 @@ Current Testing Criteria
 * [8moves_v3.pgn][book-8mv3] opening book `(2013-11-09 - 2023-06-29)`
 * [UHO_XXL_+0.90_+1.19.epd][book-uho21epd] opening book `(2022-04-17 - 2023-06-29)`
 * [UHO_4060_v2.epd][book-uho4060v2] opening book `(2023-06-29 - 2023-09-10)`
+* [UHO_4060_v3.epd][book-uho4060v3] opening book `(2023-09-10 - 2023-10-21)`
 
 </details>
 
@@ -484,6 +485,7 @@ chess engines. Here is a collection of some useful links in that regard.
 [book-uho21epd]:  https://github.com/official-stockfish/books/blob/master/UHO_XXL_%2B0.90_%2B1.19.epd.zip
 [book-uho4060v2]: https://github.com/official-stockfish/books/blob/master/UHO_4060_v2.epd.zip
 [book-uho4060v3]: https://github.com/official-stockfish/books/blob/master/UHO_4060_v3.epd.zip
+[book-uholichess4852v1]: https://github.com/official-stockfish/books/blob/master/UHO_Lichess_4852_v1.epd.zip
 [Fishtest]:       https://tests.stockfishchess.org/tests
 [Stockfish 2.3.1]:https://github.com/official-stockfish/Stockfish/commit/3caeabf73b12ad53ac7ba64122a2feab819c6527
 [040313-dif]:     https://github.com/official-stockfish/Stockfish/compare/3caeabf73b...10429dd616
