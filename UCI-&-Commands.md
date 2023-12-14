@@ -18,10 +18,11 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
 <details>
   <summary>Example</summary>
+  <i>Note that a different Stockfish version than the one used below may have a different output, with different values and other available options. Please run this command yourself to know what values are available in your specific version.</i>
 
   ```
   > uci
-  id name Stockfish dev-20230711-af110e02
+  id name Stockfish dev-20231214-c53d2ec2
   id author the Stockfish developers (see AUTHORS file)
 
   option name Debug Log File type string default
@@ -41,7 +42,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name SyzygyProbeDepth type spin default 1 min 1 max 100
   option name Syzygy50MoveRule type check default true
   option name SyzygyProbeLimit type spin default 7 min 0 max 7
-  option name EvalFile type string default nn-c38c3d8d3920.nnue
+  option name EvalFile type string default nn-0000000000a0.nnue
   uciok
   ```
 </details>
