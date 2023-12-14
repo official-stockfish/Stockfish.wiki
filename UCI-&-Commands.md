@@ -32,10 +32,8 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name MultiPV type spin default 1 min 1 max 500
   option name Skill Level type spin default 20 min 0 max 20
   option name Move Overhead type spin default 10 min 0 max 5000
-  option name Slow Mover type spin default 100 min 10 max 1000
   option name nodestime type spin default 0 min 0 max 10000
   option name UCI_Chess960 type check default false
-  option name UCI_AnalyseMode type check default false
   option name UCI_LimitStrength type check default false
   option name UCI_Elo type spin default 1320 min 1320 max 3190
   option name UCI_ShowWDL type check default false
@@ -84,9 +82,6 @@ List of options:
   * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
 
-  * `UCI_AnalyseMode` `type check default false`  
-    An option handled by your GUI. This currently doesn't do anything.
-
   * `UCI_Chess960` `type check default false`  
     An option handled by your GUI. If true, Stockfish will play Chess960.
 
@@ -123,9 +118,6 @@ List of options:
 
   * `Move Overhead` `type spin default 10 min 0 max 5000`  
     Assume a time delay of x ms due to network and GUI overheads. Specifying a value larger than the default is needed to avoid time losses or near instantaneous moves, in particular for time controls without increment (e.g. sudden death). The default is suitable for engine-engine matches played locally on dedicated hardware, while it needs to be increased on a loaded system, when playing over a network, or when using certain GUIs such as Arena or ChessGUI.
-
-  * `Slow Mover` `type spin default 100 min 10 max 1000`  
-    Lower values will make Stockfish take less time in games, higher values will make it think longer.
 
   * `nodestime` `type spin default 0 min 0 max 10000`  
     Tells the engine to use nodes searched instead of wall time to account for elapsed time. Useful for engine testing. When this option is set, the engine is only limited by the total amount of nodes searched per game; this limit is calculated once per game. The initial time control values in milliseconds (time `time` and increment per move `inc`) are used as input values to calculate the total number of nodes per game (`totalnodes`). The increment per move `inc` is used as if it was just one move per game. The formula is `totalnodes = (time + inc * 1) * nodestime`. Suppose you specified `nodestime = 600`, and the time control per game is 300 seconds plus 3 seconds increment per move ("300+3s"), or 300000 milliseconds plus 3000 milliseconds increment per move. In that case, the maximum total number of nodes searched per game by the engine is `totalnodes = (300000 + 3000 * 1) * 600 = 181800000` (one hundred eighty-one million, eight hundred thousand) nodes, regardless of how much wall time it will actually take.
