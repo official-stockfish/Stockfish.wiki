@@ -334,7 +334,7 @@ cd
 
 ### Microsoft Visual Studio
 
-_Note: Building Stockfish with Visual Studio is **not officialy supported**._
+_Note: Building Stockfish with Visual Studio is **not officially supported**._
 
 It is required to explicitly set the stack reserve to avoid crashes. See point 5. below.
 
