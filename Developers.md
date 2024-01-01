@@ -45,15 +45,13 @@ submitted as pull requests, for example:
 - Comments
 - New commands
 
+New commits to stockfish can mostly be categorised in 2 categories:
+
 #### Functional changes
 
 These change the search behaviour and lead to a different search tree.  
 Every functional patch (commit) has to be verified by
 [Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
-
-### Fishtest
-
-New commits to stockfish can mostly be categorised in 2 categories:
 
 ### NNUE Pytorch
 
