@@ -36,6 +36,8 @@ If you want to contribute to Stockfish directly, you can do so in a couple of wa
 Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test),
 and enjoy [creating your first test](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test).
 
+New commits to stockfish can mostly be categorised in 2 categories:
+
 #### Non functional changes
 
 These are changes that don't change the search behaviour and can be directly
@@ -44,8 +46,6 @@ submitted as pull requests, for example:
 - Code cleanups
 - Comments
 - New commands
-
-New commits to stockfish can mostly be categorised in 2 categories:
 
 #### Functional changes
 
