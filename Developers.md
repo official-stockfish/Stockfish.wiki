@@ -10,13 +10,13 @@ In the `URTC64` Shell run:
 `pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain`
 
 ### clang-format
+
 From https://github.com/llvm/llvm-project/releases/tag/llvmorg-17.0.3 download `LLVM-17.0.3-win64.exe`
 
 Run the executable and in the installer choose:  
 `Add LLVM to the system PATH for current user`
 
 Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
-
 
 ## Participating in the project
 
@@ -63,6 +63,47 @@ tested by training a new network and testing it against the current network via 
 ### Donating hardware
 
 Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/official-stockfish/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
+
+---
+
+## Git Hooks
+
+Place the following file into `.git/hooks/pre-push` and make it executable.
+`chmod +x .git/hooks/pre-push`. This will prevent you from pushing commits that
+do not contain a Bench or 'No functional change' in the commit message.
+
+Only really useful for maintainers.
+
+```bash
+#!/bin/bash
+
+while read local_ref local_sha remote_ref remote_sha; do
+    if [[ "$remote_ref" == "refs/heads/master" ]]; then
+        # Iterate through commits
+        for commit in $(git rev-list --no-merges $remote_sha..$local_sha); do
+            # Get the commit message
+            commit_msg=$(git log --format=%B -n 1 $commit)
+
+            # Check for the bench regex
+            bench_regex='\b[Bb]ench[ :]+[1-9][0-9]{5,7}\b'
+            if echo "$commit_msg" | grep -m 1 -o -x -E "$bench_regex" >/dev/null; then
+                continue
+            fi
+
+            # Check for the "No functional change" regex
+            no_functional_change_regex='\b[Nn]o[[:space:]][Ff]unctional[[:space:]][Cc]hange\b'
+            if echo "$commit_msg" | grep -o -x -E "$no_functional_change_regex" >/dev/null; then
+                continue
+            fi
+
+            echo "Commit $commit does not contain a Bench or 'No functional change'"
+            exit 1
+        done
+    fi
+done
+
+exit 0
+```
 
 ---
 
