@@ -3,7 +3,7 @@
 ### Stockfish organization
 **Link**: https://github.com/official-stockfish  
 **Type**: Organization, GitHub Team for Open Source  
-**Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele)  
+**Owners**: [@glinscott](https://github.com/glinscott) [@mcostalba](https://github.com/mcostalba) [@zamar](https://github.com/zamar) [@snicolet](https://github.com/snicolet) [@vondele](https://github.com/vondele) [@Disservin](https://github.com/Disservin)
 
 The Owners of the organization have Admin access to all repositories and can add new owners and maintainers.  
 Maintainers have "Admin" permission level on the repo.
