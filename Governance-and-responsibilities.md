@@ -16,10 +16,9 @@ Collaborators have "Write" permission level on the repo.
 
 #### Fishtest repository
 **Link**: https://github.com/official-stockfish/fishtest  
-**Maintainers**: [@ppigazzini](https://github.com/ppigazzini) [@glinscott](https://github.com/glinscott)  
+**Maintainers**: [@ppigazzini](https://github.com/ppigazzini)
 **Collaborators**: [@zungur](https://github.com/zungur)  
-**Inactive Maintainers**: [@tomtor](https://github.com/tomtor) [@stefano80](https://github.com/stefano80)   
-
+**Inactive Maintainers**: [@tomtor](https://github.com/tomtor) [@stefano80](https://github.com/stefano80) [@glinscott](https://github.com/glinscott)
 
 #### NN trainer repository
 **Link**: https://github.com/official-stockfish/nnue-pytorch  
@@ -42,10 +41,8 @@ Collaborators have "Write" permission level on the repo.
 
 ### Website
 **Link**: https://stockfishchess.org/  
-**Repository**: https://github.com/daylen/stockfish-web  
-**Owner**: [@daylen](https://github.com/daylen)  
-**Maintainer**: [@daylen](https://github.com/daylen)  
-**Collaborators**: [@vondele](https://github.com/vondele) [@dav1312](https://github.com/dav1312)
+**Repository**: https://github.com/official-stockfish/stockfish-web
+**Maintainer**: [@daylen](https://github.com/daylen) [@dav1312](https://github.com/dav1312)
 
 ### Domain stockfishchess.org + CDN
 **Owner**: [@daylen](https://github.com/daylen)
