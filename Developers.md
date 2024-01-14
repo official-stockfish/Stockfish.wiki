@@ -28,6 +28,8 @@ _There's a much higher quality version of this available on our [Discord](https:
 
 https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d1d-aa86-183a7e10ed06
 
+_More in depth information about various compilers can be found [here](https://github.com/official-stockfish/Stockfish/wiki/Compiling-from-source#windows)._
+
 </details>
 
 ### Ubuntu
