@@ -48,6 +48,8 @@ sudo apt install build-essential git
 sudo apt install clang-format-17
 ```
 
+</details>
+
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort.
