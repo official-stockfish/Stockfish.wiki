@@ -107,10 +107,32 @@ exit 0
 
 ## Using Stockfish in your own project
 
-### Resources
+First of all, you should **read our [Terms of Use](#terms-of-use)** and follow them carefully.
 
-- [Advanced topics](Advanced-topics)
+Stockfish is a UCI chess engine, but what does that mean? It means that Stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you do not need to write any C++!
+
+Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to `stdin` and listen to `stdout`, that is where Stockfish's output will end up.
+
+### Examples
+* Python: https://python-chess.readthedocs.io/en/latest/engine.html
+* NodeJS: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program. 
+* C++: You can try out [this wrapper](https://github.com/Disservin/fast-process-communication) for process communication.
+* Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
+
+### Limitations
+
+> I want Stockfish to comment on the move it made, what do I need to do?
+
+That is not possible. You will have to write your own logic to create such a feature.
+
+> I want to get an evaluation of the current position.
+
+While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
+
+### Other resources
+
 - [Commands](UCI-&-Commands)
+- [Advanced topics](Advanced-topics)
 - [Useful data](Useful-data)
 
 ### Terms of use
