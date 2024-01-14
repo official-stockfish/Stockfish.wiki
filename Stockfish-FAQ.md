@@ -9,9 +9,6 @@ Table of Contents
 - [Stockfish crashed](#stockfish-crashed)
 - [Does Stockfish support chess variants?](#does-stockfish-support-chess-variants)
 - [Can Stockfish use my GPU?](#can-stockfish-use-my-gpu)
-- [How can I use Stockfish in my own Software Application?](#how-can-i-use-stockfish-in-my-own-software-application)
-  - [Examples](#examples)
-  - [Limitations](#limitations)
 - [Executing Stockfish opens a CMD window](#executing-stockfish-opens-a-cmd-window)
   - [User-friendly experience](#user-friendly-experience)
   - [Available commands](#available-commands)
@@ -90,30 +87,6 @@ The official Stockfish engine only supports standard chess and Chess960 or Fisch
 ## Can Stockfish use my GPU?
 
 No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its NNUE evaluation ([see this in-depth description](https://github.com/official-stockfish/nnue-pytorch/blob/master/docs/nnue.md)) is very effective on CPUs. With extremely short inference times (sub-micro-second), this network can not be efficiently evaluated on GPUs, in particular with the alpha-beta search that Stockfish employs. However, for training networks, Stockfish employs GPUs with effective code that is part of the [NNUE pytorch trainer](https://github.com/official-stockfish/nnue-pytorch). Other chess engines require GPUs for effective evaluation, as they are based on large convolutional or transformer networks, and use a search algorithm that allows for batching evaluations. See also the [Leela Chess Zero (Lc0) project](https://github.com/LeelaChessZero/lc0).
-
-## How can I use Stockfish in my own Software Application?
-
-First of all, you should **read our [Terms of Use](Developers#terms-of-use)** and follow them carefully.
-
-Stockfish is a UCI Chess Engine, but what does that mean? It means that stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you do not need to write any C++!
-
-Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to `stdin` and listen to `stdout`, that is where Stockfish's output will end up.
-
-### Examples
-* Python: https://python-chess.readthedocs.io/en/latest/engine.html
-* NodeJS: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program. 
-* C++: You can try out [this wrapper](https://github.com/Disservin/fast-process-communication) for process communication.
-* Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
-
-### Limitations
-
-> I want Stockfish to comment on the move it made, what do I need to do?
-
-That is not possible. You will have to write your own logic to create such a feature.
-
-> I want to get an evaluation of the current position.
-
-While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
 
 ## Executing Stockfish opens a CMD window
 
