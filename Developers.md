@@ -37,10 +37,10 @@ https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d
 <details>
 <summary>Show more</summary>
 
+#### Installing a compiler
+
 On Unix-like systems you will most likely have all the tools installed,  
 which are required to build Stockfish. Expect `clang-format` which we use to format our codebase.
-
-#### Installing a compiler
 
 ```bash
 sudo apt install build-essential git
