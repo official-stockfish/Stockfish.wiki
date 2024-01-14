@@ -54,6 +54,28 @@ sudo apt install clang-format-17
 
 </details>
 
+### MacOS
+
+<details>
+<summary>Show more</summary>
+
+#### Installing a compiler
+
+On MacOS you will need to install the Xcode Command Line Tools.  
+It is enough to run the following command in your terminal, instead of installing the full Xcode.
+
+```bash
+sudo xcode-select --install
+``` 
+
+#### clang-format
+
+```bash
+brew install clang-format@17
+```
+
+</details>
+
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort.
