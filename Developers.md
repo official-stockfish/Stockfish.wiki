@@ -1,9 +1,11 @@
-## Windows Development Setup
+## Stockfish Development Setup
+
+### Windows
 
 <details>
 <summary>Show more</summary>
 
-### Installing a compiler
+#### Installing a compiler
 1. https://www.msys2.org/
 2. Download the installer
 
@@ -15,34 +17,33 @@ In the `URTC64` Shell run:
 
 Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
 
-### clang-format
+#### clang-format
 
 From https://github.com/llvm/llvm-project/releases/tag/llvmorg-17.0.3 download `LLVM-17.0.3-win64.exe`
 
 Run the executable and in the installer choose:
 `Add LLVM to the system PATH for current user`
 
-### Video Setup
+#### Video Setup
 
 _There's a much higher quality version of this available on our [discord](https://discord.com/channels/435943710472011776/1032922913499783169/1191837643256901732)._
 
 https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d1d-aa86-183a7e10ed06
 
-
 </details>
 
-## Ubuntu Development Setup
+### Ubuntu
 
 <details>
 <summary>Show more</summary>
 
-### Installing a compiler
+#### Installing a compiler
 
 ```bash
 sudo apt install build-essential git
 ```
 
-### clang-format
+#### clang-format
 
 ```bash
 sudo apt install clang-format-17
