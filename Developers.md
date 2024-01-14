@@ -15,8 +15,6 @@ In the MSYS2 Installer change the installation folder to:
 In the `URTC64` Shell run:
 `pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain`
 
-Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
-
 #### clang-format
 
 Download [LLVM 17](https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/LLVM-17.0.3-win64.exe)
