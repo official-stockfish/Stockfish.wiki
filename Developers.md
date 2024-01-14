@@ -31,6 +31,23 @@ https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d
 
 </details>
 
+## Ubuntu Development Setup
+
+<details>
+<summary>Show more</summary>
+
+### Installing a compiler
+
+```bash
+sudo apt install build-essential git
+```
+
+### clang-format
+
+```bash
+sudo apt install clang-format-17
+```
+
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort.
