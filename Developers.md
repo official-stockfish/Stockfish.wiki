@@ -65,7 +65,7 @@ There are many ways to contribute to Stockfish:
 
 ### Stockfish
 
-If you want to contribute to Stockfish directly, you can do so in a couple of ways.
+If you want to contribute to Stockfish directly, you can do so in a couple of ways.  
 Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test),
 and enjoy [creating your first test](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test).
 
@@ -74,11 +74,7 @@ New commits to stockfish can mostly be categorised in 2 categories:
 #### Non functional changes
 
 These are changes that don't change the search behaviour and can be directly
-submitted as pull requests, for example:
-
-- Code cleanups
-- Comments
-- New commands
+submitted as pull requests.
 
 #### Functional changes
 
@@ -88,12 +84,13 @@ Every functional patch (commit) has to be verified by
 
 ### NNUE Pytorch
 
-NNUE Pytorch is the trainer for Stockfish's neural network. Usually changes here are
-tested by training a new network and testing it against the current network via Fishtest.
+NNUE Pytorch is the trainer for Stockfish's neural network.  
+Usually changes here are tested by training a new network and testing it against the current network via Fishtest.
 
 ### Donating hardware
 
-Improving Stockfish requires a massive amount of testing. You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/official-stockfish/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
+Improving Stockfish requires a massive amount of testing.  
+You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/official-stockfish/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
 
 ---
 
