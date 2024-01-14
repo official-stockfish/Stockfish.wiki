@@ -1,12 +1,16 @@
 ## Windows Development Setup
 
+<details>
+<summary>Show more</summary>
+
+### Installing a compiler
 1. https://www.msys2.org/
 2. Download the installer
 
-In the MSYS2 Installer change the installation folder to:  
+In the MSYS2 Installer change the installation folder to:
 `C:\tools\msys64`
 
-In the `URTC64` Shell run:  
+In the `URTC64` Shell run:
 `pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain`
 
 Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
@@ -15,8 +19,17 @@ Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
 
 From https://github.com/llvm/llvm-project/releases/tag/llvmorg-17.0.3 download `LLVM-17.0.3-win64.exe`
 
-Run the executable and in the installer choose:  
+Run the executable and in the installer choose:
 `Add LLVM to the system PATH for current user`
+
+### Video Setup
+
+_There's a much higher quality version of this available on our [discord](https://discord.com/channels/435943710472011776/1032922913499783169/1191837643256901732)._
+
+https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d1d-aa86-183a7e10ed06
+
+
+</details>
 
 ## Participating in the project
 
@@ -64,6 +77,45 @@ Improving Stockfish requires a massive amount of testing. You can donate your ha
 
 ---
 
+## Using Stockfish in your own project
+
+First of all, you should **read our [Terms of Use](#terms-of-use)** and follow them carefully.
+
+Stockfish is a UCI chess engine, but what does that mean? It means that Stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you do not need to write any C++!
+
+Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to `stdin` and listen to `stdout`, that is where Stockfish's output will end up.
+
+### Examples
+
+- Python: https://python-chess.readthedocs.io/en/latest/engine.html
+- NodeJS: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program.
+- C++: You can try out [this wrapper](https://github.com/Disservin/fast-process-communication) for process communication.
+- Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
+
+### Limitations
+
+> I want Stockfish to comment on the move it made, what do I need to do?
+
+That is not possible. You will have to write your own logic to create such a feature.
+
+> I want to get an evaluation of the current position.
+
+While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
+
+### Other resources
+
+- [Commands](UCI-&-Commands)
+- [Advanced topics](Advanced-topics)
+- [Useful data](Useful-data)
+
+### Terms of use
+
+Stockfish is free and distributed under the [**GNU General Public License version 3**](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) (GPL v3). Essentially, this means you are **free to do almost exactly what you want** with the program, including **distributing it** among your friends, **making it available for download** from your website, **selling it** (either by itself or as part of some bigger software package), or **using it as the starting point** for a software project of your own. This also means that you can distribute Stockfish [alongside your proprietary system](https://www.gnu.org/licenses/gpl-faq.html#GPLInProprietarySystem), but to do this validly, you must make sure that Stockfish and your program communicate at arm's length, that they are not combined in a way that would make them effectively a single program.
+
+The only real limitation is that whenever you distribute Stockfish in some way, **you MUST always include the license and the full source code** (or a pointer to where the source code can be found) to generate the exact binary you are distributing. If you make any changes to the source code, these changes must also be made available under GPL v3.
+
+---
+
 ## Git Hooks
 
 Place the following file into `.git/hooks/pre-push` and make it executable.
@@ -102,41 +154,3 @@ done
 
 exit 0
 ```
-
----
-
-## Using Stockfish in your own project
-
-First of all, you should **read our [Terms of Use](#terms-of-use)** and follow them carefully.
-
-Stockfish is a UCI chess engine, but what does that mean? It means that Stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you do not need to write any C++!
-
-Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to `stdin` and listen to `stdout`, that is where Stockfish's output will end up.
-
-### Examples
-* Python: https://python-chess.readthedocs.io/en/latest/engine.html
-* NodeJS: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program. 
-* C++: You can try out [this wrapper](https://github.com/Disservin/fast-process-communication) for process communication.
-* Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
-
-### Limitations
-
-> I want Stockfish to comment on the move it made, what do I need to do?
-
-That is not possible. You will have to write your own logic to create such a feature.
-
-> I want to get an evaluation of the current position.
-
-While Stockfish has an [`eval`](Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](Commands#go) command together with a specified limit.
-
-### Other resources
-
-- [Commands](UCI-&-Commands)
-- [Advanced topics](Advanced-topics)
-- [Useful data](Useful-data)
-
-### Terms of use
-
-Stockfish is free and distributed under the [**GNU General Public License version 3**](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) (GPL v3). Essentially, this means you are **free to do almost exactly what you want** with the program, including **distributing it** among your friends, **making it available for download** from your website, **selling it** (either by itself or as part of some bigger software package), or **using it as the starting point** for a software project of your own. This also means that you can distribute Stockfish [alongside your proprietary system](https://www.gnu.org/licenses/gpl-faq.html#GPLInProprietarySystem), but to do this validly, you must make sure that Stockfish and your program communicate at arm's length, that they are not combined in a way that would make them effectively a single program.
-
-The only real limitation is that whenever you distribute Stockfish in some way, **you MUST always include the license and the full source code** (or a pointer to where the source code can be found) to generate the exact binary you are distributing. If you make any changes to the source code, these changes must also be made available under GPL v3.
