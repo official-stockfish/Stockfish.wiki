@@ -81,6 +81,8 @@ A chess graphical user interface allows you to interact with the engine in a use
 #### Mobile
 
 * [DroidFish](https://f-droid.org/packages/org.petero.droidfish/) ([source code](https://github.com/peterosterlund2/droidfish))
+* [SmallFish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147)
+* [Chessis](https://play.google.com/store/apps/details?id=com.chessimprovement.chessis)
 
 ### Paid
 
@@ -96,6 +98,9 @@ _Note: If you don't want to download a GUI, you can also use some of the availab
   * [Change settings](#lichess)
 * [Chess.com](https://www.chess.com/analysis)
   * [Change settings](#chesscom)
+* [ChessMonitor](https://www.chessmonitor.com/explorer)
+* [Chessify](https://chessify.me/analysis)
+* [DecodeChess](https://app.decodechess.com/)
 
 ---
 
