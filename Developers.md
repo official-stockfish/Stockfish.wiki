@@ -19,7 +19,7 @@ Finally rename `mingw32-make` to `make` in `C:\tools\msys64\ucrt64\bin`
 
 #### clang-format
 
-From https://github.com/llvm/llvm-project/releases/tag/llvmorg-17.0.3 download `LLVM-17.0.3-win64.exe`
+Download [LLVM 17](https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/LLVM-17.0.3-win64.exe)
 
 Run the executable and in the installer choose:
 `Add LLVM to the system PATH for current user`
