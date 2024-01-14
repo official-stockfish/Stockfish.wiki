@@ -26,7 +26,7 @@ Run the executable and in the installer choose:
 
 #### Video Setup
 
-_There's a much higher quality version of this available on our [discord](https://discord.com/channels/435943710472011776/1032922913499783169/1191837643256901732)._
+_There's a much higher quality version of this available on our [Discord](https://discord.com/channels/435943710472011776/1032922913499783169/1191837643256901732)._
 
 https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d1d-aa86-183a7e10ed06
 
@@ -95,8 +95,6 @@ Usually changes here are tested by training a new network and testing it against
 Improving Stockfish requires a massive amount of testing.  
 You can donate your hardware resources by installing the [Fishtest Worker](https://github.com/official-stockfish/fishtest/wiki/Running-the-worker) and view the current tests on [Fishtest](https://tests.stockfishchess.org/tests).
 
----
-
 ## Using Stockfish in your own project
 
 First of all, you should **read our [Terms of Use](#terms-of-use)** and follow them carefully.
@@ -133,8 +131,6 @@ While Stockfish has an [`eval`](Commands#eval) command, it only statically evalu
 Stockfish is free and distributed under the [**GNU General Public License version 3**](https://github.com/official-stockfish/Stockfish/blob/master/Copying.txt) (GPL v3). Essentially, this means you are **free to do almost exactly what you want** with the program, including **distributing it** among your friends, **making it available for download** from your website, **selling it** (either by itself or as part of some bigger software package), or **using it as the starting point** for a software project of your own. This also means that you can distribute Stockfish [alongside your proprietary system](https://www.gnu.org/licenses/gpl-faq.html#GPLInProprietarySystem), but to do this validly, you must make sure that Stockfish and your program communicate at arm's length, that they are not combined in a way that would make them effectively a single program.
 
 The only real limitation is that whenever you distribute Stockfish in some way, **you MUST always include the license and the full source code** (or a pointer to where the source code can be found) to generate the exact binary you are distributing. If you make any changes to the source code, these changes must also be made available under GPL v3.
-
----
 
 ## Git Hooks
 
