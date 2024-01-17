@@ -74,27 +74,31 @@ A chess graphical user interface allows you to interact with the engine in a use
 
 #### Mobile
 
-* [DroidFish](https://f-droid.org/packages/org.petero.droidfish/) ([source code](https://github.com/peterosterlund2/droidfish))
-* [SmallFish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147)
-* [Chessis](https://play.google.com/store/apps/details?id=com.chessimprovement.chessis)
+| **[DroidFish](https://f-droid.org/packages/org.petero.droidfish/)** ([source code](https://github.com/peterosterlund2/droidfish)) | **[SmallFish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147)** |
+|:---|:---|
+| [![][droidfish]][droidfish] | [![][smallfish]][smallfish] |
+| **[Chessis](https://play.google.com/store/apps/details?id=com.chessimprovement.chessis)** |  |
+| [![][chessis]][chessis] |  |
 
 ### Paid
 
-* [Chessbase](https://chessbase.com/)
-* [Hiarcs](https://www.hiarcs.com/chess-explorer.html)
-* [Shredder](https://www.shredderchess.com/)
+| **[Chessbase](https://shop.chessbase.com/en/categories/chessprogramms)** | **[Hiarcs](https://www.hiarcs.com/chess-explorer.html)** |
+|:---|:---|
+| [![][chessbase]][chessbase] | [![][hiarcs]][hiarcs] |
+| **[Shredder](https://www.shredderchess.com/)** |  |
+| [![][shredder]][shredder] |  |
 
 ### Online
 
 _Note: If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish, settings might be limited and speed will be slower._
 
-* [Lichess](https://lichess.org/analysis)
-  * [Change settings](#lichess)
-* [Chess.com](https://www.chess.com/analysis)
-  * [Change settings](#chesscom)
-* [ChessMonitor](https://www.chessmonitor.com/explorer)
-* [Chessify](https://chessify.me/analysis)
-* [DecodeChess](https://app.decodechess.com/)
+| **[Lichess](https://lichess.org/analysis)**<br>[Change settings](#lichess) | **[Chess.com](https://www.chess.com/analysis)**<br>[Change settings](#chesscom) |
+|:---|:---|
+| [![][lichess]][lichess] | [![][chesscom]][chesscom] |
+| **[ChessMonitor](https://www.chessmonitor.com/explorer)** | **[Chessify](https://chessify.me/analysis)** |
+| [![][chessmonitor]][chessmonitor] | [![][chessify]][chessify] |
+| **[DecodeChess](https://app.decodechess.com/)** |  |
+| [![][decodechess]][decodechess] |  |
 
 ---
 
@@ -203,3 +207,17 @@ _Note: Please check our [FAQ guide](Stockfish-FAQ#optimal-settings) to set the o
 [liground]: https://github.com/official-stockfish/Stockfish/assets/63931154/75692235-227a-415f-8e39-1d8f21c36d92
 [scidvspc]: https://github.com/official-stockfish/Stockfish/assets/63931154/d3d9ad5d-29f7-4675-be68-306195e53ca3
 [xboard]: https://github.com/official-stockfish/Stockfish/assets/63931154/e336adf5-b5d7-47b4-81d2-5c276d174648
+
+[droidfish]: https://github.com/official-stockfish/Stockfish/assets/63931154/f575a217-2153-45e3-be1d-223d4344fd44
+[smallfish]: https://github.com/official-stockfish/Stockfish/assets/63931154/0ec44c5b-82de-4fb4-a662-63615a4a971a
+[chessis]: https://github.com/official-stockfish/Stockfish/assets/63931154/fdcc0c02-5fe7-4b67-8fdf-ab3be4e7b4cd
+
+[chessbase]: https://github.com/official-stockfish/Stockfish/assets/63931154/3fd2f64d-bb04-4b8e-b193-3aa53033d897
+[hiarcs]: https://github.com/official-stockfish/Stockfish/assets/63931154/a1e7a951-a743-4e04-9029-c97f2550a773
+[shredder]: https://github.com/official-stockfish/Stockfish/assets/63931154/66d0186c-9286-466e-95b5-8f88cbeb9214
+
+[lichess]: https://github.com/official-stockfish/Stockfish/assets/63931154/cc6ea148-2a1a-4b61-a4fa-6af3b076e408
+[chesscom]: https://github.com/official-stockfish/Stockfish/assets/63931154/f5b31849-0429-45d0-8dbc-758959352f9b
+[chessmonitor]: https://github.com/official-stockfish/Stockfish/assets/63931154/d4f6d61b-3492-4c1f-998d-99d82252fd89
+[chessify]: https://github.com/official-stockfish/Stockfish/assets/63931154/36cee80d-f63c-4ff9-97e9-5d51539589a8
+[decodechess]: https://github.com/official-stockfish/Stockfish/assets/63931154/20042d29-b50b-4d37-b8f7-e6fb65c18e6a
