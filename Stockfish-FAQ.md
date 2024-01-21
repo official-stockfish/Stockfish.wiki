@@ -101,7 +101,7 @@ On the other hand, the GUI must carefully check fens. If you find a GUI through 
 
 ## Does Stockfish support chess variants?
 
-The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably [The Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
+The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably the [Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
 
 ## Can Stockfish use my GPU?
 
