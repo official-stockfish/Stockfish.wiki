@@ -92,7 +92,7 @@ There are many ways to contribute to Stockfish:
 
 If you want to contribute to Stockfish directly, you can do so in a couple of ways.  
 Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test) to create your first test.  
-__It is advised to first follow the [development setup](https://github.com/official-stockfish/Stockfish/wiki/Developers/_edit#stockfish-development-setup) steps for your platform__
+__It is advised to first follow the [development setup](https://github.com/official-stockfish/Stockfish/wiki/Developers#stockfish-development-setup) steps for your platform__
 
 New commits to stockfish can mostly be categorised in 2 categories:
 
