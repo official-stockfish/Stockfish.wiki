@@ -22,28 +22,29 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
   ```
   > uci
-  id name Stockfish dev-20231214-c53d2ec2
-  id author the Stockfish developers (see AUTHORS file)
+    id name Stockfish 16.1
+    id author the Stockfish developers (see AUTHORS file)
 
-  option name Debug Log File type string default
-  option name Threads type spin default 1 min 1 max 1024
-  option name Hash type spin default 16 min 1 max 33554432
-  option name Clear Hash type button
-  option name Ponder type check default false
-  option name MultiPV type spin default 1 min 1 max 500
-  option name Skill Level type spin default 20 min 0 max 20
-  option name Move Overhead type spin default 10 min 0 max 5000
-  option name nodestime type spin default 0 min 0 max 10000
-  option name UCI_Chess960 type check default false
-  option name UCI_LimitStrength type check default false
-  option name UCI_Elo type spin default 1320 min 1320 max 3190
-  option name UCI_ShowWDL type check default false
-  option name SyzygyPath type string default <empty>
-  option name SyzygyProbeDepth type spin default 1 min 1 max 100
-  option name Syzygy50MoveRule type check default true
-  option name SyzygyProbeLimit type spin default 7 min 0 max 7
-  option name EvalFile type string default nn-0000000000a0.nnue
-  uciok
+    option name Debug Log File type string default
+    option name Threads type spin default 1 min 1 max 1024
+    option name Hash type spin default 16 min 1 max 33554432
+    option name Clear Hash type button
+    option name Ponder type check default false
+    option name MultiPV type spin default 1 min 1 max 256
+    option name Skill Level type spin default 20 min 0 max 20
+    option name Move Overhead type spin default 10 min 0 max 5000
+    option name nodestime type spin default 0 min 0 max 10000
+    option name UCI_Chess960 type check default false
+    option name UCI_LimitStrength type check default false
+    option name UCI_Elo type spin default 1320 min 1320 max 3190
+    option name UCI_ShowWDL type check default false
+    option name SyzygyPath type string default <empty>
+    option name SyzygyProbeDepth type spin default 1 min 1 max 100
+    option name Syzygy50MoveRule type check default true
+    option name SyzygyProbeLimit type spin default 7 min 0 max 7
+    option name EvalFile type string default nn-b1a57edbea57.nnue
+    option name EvalFileSmall type string default nn-baff1ede1f90.nnue
+    uciok
   ```
 </details>
 
@@ -82,6 +83,9 @@ List of options:
 
   * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
+
+  * `EvalFileSmall` `type string default nn-[SHA256 first 12 digits].nnue`
+    Same as EvalFile.
 
   * `UCI_Chess960` `type check default false`  
     An option handled by your GUI. If true, Stockfish will play Chess960.
