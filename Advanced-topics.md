@@ -41,7 +41,8 @@ Notes:
 To measure the speed of several builds of Stockfish, use one of these applications:
 * All OS:
   * [pyshbench](https://github.com/hazzl/pyshbench): Latest release [pyshbench](https://github.com/hazzl/pyshbench/archive/master.zip)
-  * bash script `bench_parallel.sh` (run `bash bench_parallel.sh` for the help):
+  * bash script `bench_parallel.sh` (run `bash bench_parallel.sh` for the help)  
+    it might be that you have to install gawk as well on your system to not get syntax errors.
 
     <details><summary>Click to view</summary>
     
