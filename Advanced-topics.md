@@ -143,12 +143,12 @@ To measure the speed of several builds of Stockfish, use one of these applicatio
     echo "Switching to $BRANCH1 and building..."
     git switch $BRANCH1
     make clean
-    make -j build EXE=stockfish-$BRANCH1 $COMPILE_FLAGS
+    make -j profile-build EXE=stockfish-$BRANCH1 $COMPILE_FLAGS
 
     echo "Switching to $BRANCH2 and building..."
     git switch $BRANCH2
     make clean
-    make -j build EXE=stockfish-$BRANCH2 $COMPILE_FLAGS
+    make -j profile-build EXE=stockfish-$BRANCH2 $COMPILE_FLAGS
 
     echo "Running bench_parallel.sh with stockfish-$BRANCH1 and stockfish-$BRANCH2..."
     ./bench_parallel.sh ./stockfish-$BRANCH1 ./stockfish-$BRANCH2 $DEPTH $RUNS
