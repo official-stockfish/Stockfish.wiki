@@ -122,6 +122,39 @@ To measure the speed of several builds of Stockfish, use one of these applicatio
     ```
     </details>
 
+    <details><summary>Bench two git branches with bench_parallel</summary>
+
+    ```bash
+    #!/bin/bash
+
+    if [ "$#" -ne 5 ]; then
+    echo "Usage: $0 branch1 branch2 depth runs compile_flags"
+    exit 1
+    fi
+
+    BRANCH1=$1
+    BRANCH2=$2
+    DEPTH=$3
+    RUNS=$4
+    COMPILE_FLAGS=$5
+
+    set -e
+
+    echo "Switching to $BRANCH1 and building..."
+    git switch $BRANCH1
+    make clean
+    make -j build EXE=stockfish-$BRANCH1 $COMPILE_FLAGS
+
+    echo "Switching to $BRANCH2 and building..."
+    git switch $BRANCH2
+    make clean
+    make -j build EXE=stockfish-$BRANCH2 $COMPILE_FLAGS
+
+    echo "Running bench_parallel.sh with stockfish-$BRANCH1 and stockfish-$BRANCH2..."
+    ./bench_parallel.sh ./stockfish-$BRANCH1 ./stockfish-$BRANCH2 $DEPTH $RUNS
+    ```
+    </details>
+
 * Windows only:
   * [FishBench](https://github.com/zardav/FishBench): Latest release [Fishbench v6.0](https://github.com/zardav/FishBench/releases/download/v6.0/FishBench.zip)
   * [Buildtester](http://software.farseer.org/): Latest release [Buildtester 1.4.7.0](http://software.farseer.org/Software/BuildTester.7z)
