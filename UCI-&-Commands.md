@@ -701,7 +701,7 @@ Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT
 __VERSION__ macro expands to: 13.1.0
 ```
 
-### `export_net [filename]`
+### `export_net [filenameBigNet] [filenameSmallNet]`
 
 Exports the currently loaded network to a file.
 If the currently loaded network is the embedded network and the filename is not specified then the network is saved to the file matching the name of the embedded network, as defined in `evaluate.h`.
