@@ -486,7 +486,7 @@ There are several pages on the web run by chess engine fans. Some collect progre
 over previous stable versions and development builds. Some compare Stockfish progress to other
 chess engines. Here is a collection of some useful links in that regard.
 
-* [Computer Chess Rating Lists (CCRL)](https://ccrl.chessdom.com)
+* [Computer Chess Rating Lists (CCRL)](https://computerchess.org.uk/ccrl/4040/)
 * [FastGMs Rating Lists (FGRL)](http://www.fastgm.de)
 * [Ipman Chess](http://ipmanchess.yolasite.com)
 * [Mate Finding Effectiveness](https://github.com/vondele/matetrack)
