@@ -38,10 +38,11 @@ In order of preference:
 1. x86-64-vnni512
 2. x86-64-vnni256
 3. x86-64-avx512
+* AMD: Zen 4 and newer (e.g. Ryzen 9 7950X).
 4. x86-64-avxvnni
 5. x86-64-bmi2
    * Intel: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
-   * AMD: Zen 3 and newer (e.g. Ryzen 5 5600X, Ryzen 9 7950X).
+   * AMD: Zen 3 (e.g. Ryzen 5 5600X).
 6. x86-64-avx2
    * AMD: Zen, Zen+, and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
 7. x86-64-sse41-popcnt
