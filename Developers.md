@@ -167,18 +167,26 @@ Only really useful for maintainers.
 
 while read local_ref local_sha remote_ref remote_sha; do
     if [[ "$remote_ref" == "refs/heads/master" ]]; then
+        # Run formatting
+        make -C src format >/dev/null
+
+        if ! git diff --exit-code >/dev/null; then
+            echo "clang-format has been run, please rebase the last commit with the changes"
+            exit 1
+        fi
+
         # Iterate through commits
         for commit in $(git rev-list --no-merges $remote_sha..$local_sha); do
-            # Get the commit message
             commit_msg=$(git log --format=%B -n 1 $commit)
 
-            # Check for the bench regex
+            # bench regex as defined in ci
+            # check for the existence of a bench in the commit message
             bench_regex='\b[Bb]ench[ :]+[1-9][0-9]{5,7}\b'
             if echo "$commit_msg" | grep -m 1 -o -x -E "$bench_regex" >/dev/null; then
                 continue
             fi
 
-            # Check for the "No functional change" regex
+            # check for the existence of "No functional change" in the commit message
             no_functional_change_regex='\b[Nn]o[[:space:]][Ff]unctional[[:space:]][Cc]hange\b'
             if echo "$commit_msg" | grep -o -x -E "$no_functional_change_regex" >/dev/null; then
                 continue
