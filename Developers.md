@@ -165,13 +165,27 @@ Only really useful for maintainers.
 ```bash
 #!/bin/bash
 
+if ! which clang-format-17 >/dev/null; then
+    CLANG_FORMAT=clang-format
+else
+    CLANG_FORMAT=clang-format-17
+fi
+
+# Extracted from the Makefile
+SRCS=$(awk '/^SRCS = /{flag=1; sub(/^SRCS = /,""); print} /^$/{flag=0} flag && !/^SRCS = /{print}' ./src/Makefile | tr -d '\\' | xargs echo | tr ' ' '\n' | sed 's|^|./src/|')
+HEADERS=$(awk '/^HEADERS = /{flag=1; sub(/^HEADERS = /,""); print} /^$/{flag=0} flag && !/^HEADERS = /{print}' ./src/Makefile | tr -d '\\' | xargs echo | tr ' ' '\n' | sed 's|^|./src/|')
+
 while read local_ref local_sha remote_ref remote_sha; do
     if [[ "$remote_ref" == "refs/heads/master" ]]; then
-        # Run formatting
-        make -C src format >/dev/null
+        # Check open diffs
+        if [[ -n $(git status --porcelain) ]]; then
+            echo "Please commit or stash your changes before pushing."
+            exit 1
+        fi
 
-        if ! git diff --exit-code >/dev/null; then
-            echo "clang-format has been run, please rebase the last commit with the changes"
+        # Check formatting
+        if ! $CLANG_FORMAT --dry-run -Werror -style=file $SRCS $HEADERS; then
+            echo "Please run 'make format' to fix formatting issues and rebase the last commit."
             exit 1
         fi
 
@@ -192,7 +206,7 @@ while read local_ref local_sha remote_ref remote_sha; do
                 continue
             fi
 
-            echo "Commit $commit does not contain a Bench or 'No functional change'"
+            echo "Commit $commit does not contain a Bench or 'No functional change'."
             exit 1
         done
     fi
