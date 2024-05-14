@@ -50,6 +50,7 @@ Current Testing Criteria
 | 2024&#8209;04&#8209;11 | [master][110424-master] vs [Stockfish 16]<br><sub>`Bench: 1479416`<br>Simplify the depth-dependent part of the best value adjustment formula in main search<br>[\[differences\]][110424-dif] `333`</sub> | Elo: [23.53][110424-elo1] ±1.4<br><sub>Ptnml:&nbsp;75,&nbsp;5095,&nbsp;15696,&nbsp;8965,&nbsp;169<br>nElo: 47.82 ±2.8<br>PairsRatio: 1.77<br>[\[raw statistics\]][110424-raw1]</sub> | Elo: [35.27][110424-elo8] ±1.2<br><sub>Ptnml:&nbsp;10,&nbsp;3235,&nbsp;17465,&nbsp;9255,&nbsp;35<br>nElo: 80.49 ±2.9<br>PairsRatio: 2.86<br>[\[raw statistics\]][110424-raw8]</sub>
 | 2024&#8209;04&#8209;24 | [master][240424-master] vs [Stockfish 16]<br><sub>`Bench: 1836777`<br>Implement accumulator refresh table<br>[\[differences\]][240424-dif] `348`</sub> | Elo: [32.04][240424-elo1] ±1.4<br><sub>Ptnml:&nbsp;51,&nbsp;4471,&nbsp;15578,&nbsp;9709,&nbsp;191<br>nElo: 65.84 ±2.9<br>PairsRatio: 2.19<br>[\[raw statistics\]][240424-raw1]</sub> | Elo: [37.86][240424-elo8] ±1.2<br><sub>Ptnml:&nbsp;7,&nbsp;3255,&nbsp;17012,&nbsp;9670,&nbsp;56<br>nElo: 85.18 ±2.9<br>PairsRatio: 2.98<br>[\[raw statistics\]][240424-raw8]</sub>
 | 2024&#8209;05&#8209;05 | [master][050524-master] vs [Stockfish 16]<br><sub>`Bench: 2180675`<br>VVLTC search tune<br>[\[differences\]][050524-dif] `369`</sub> | Elo: [28.90][050524-elo1] ±1.4<br><sub>Ptnml:&nbsp;70,&nbsp;4716,&nbsp;15571,&nbsp;9451,&nbsp;192<br>nElo: 58.87 ±2.9<br>PairsRatio: 2.01<br>[\[raw statistics\]][050524-raw1]</sub> | Elo: [40.41][050524-elo8] ±1.2<br><sub>Ptnml:&nbsp;6,&nbsp;3047,&nbsp;16994,&nbsp;9899,&nbsp;54<br>nElo: 91.59 ±2.9<br>PairsRatio: 3.26<br>[\[raw statistics\]][050524-raw8]</sub>
+| 2024&#8209;05&#8209;13 | [master][130524-master] vs [Stockfish 16]<br><sub>`Bench: 1876282`<br>Optimize update_accumulator_refresh_cache()<br>[\[differences\]][130524-dif] `386`</sub> | Elo: [28.23][130524-elo1] ±1.4<br><sub>Ptnml:&nbsp;94,&nbsp;4694,&nbsp;15651,&nbsp;9376,&nbsp;185<br>nElo: 57.50 ±2.9<br>PairsRatio: 2.00<br>[\[raw statistics\]][130524-raw1]</sub> | Elo: [39.08][130524-elo8] ±1.2<br><sub>Ptnml:&nbsp;12,&nbsp;3037,&nbsp;17207,&nbsp;9707,&nbsp;37<br>nElo: 89.14 ±2.9<br>PairsRatio: 3.20<br>[\[raw statistics\]][130524-raw8]</sub>
 </div>
 
 ---
@@ -1875,6 +1876,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [050524-master]:  https://github.com/official-stockfish/Stockfish/commit/070e564c389eb2c263f3982060ab5899b67d0a62
 [050524-raw1]:    https://tests.stockfishchess.org/tests/stats/663787949819650825aa6773
 [050524-raw8]:    https://tests.stockfishchess.org/tests/stats/663787959819650825aa6777
+[130524-dif]:     https://github.com/official-stockfish/Stockfish/compare/68e1e9b381...e608eab8dd
+[130524-elo1]:    https://tests.stockfishchess.org/tests/view/6641a8bef9f4e8fc783cb991
+[130524-elo8]:    https://tests.stockfishchess.org/tests/view/6641a8c8f9f4e8fc783cb993
+[130524-master]:  https://github.com/official-stockfish/Stockfish/commit/e608eab8dd9f7bd68f192d56d742f621674b8fa8
+[130524-raw1]:    https://tests.stockfishchess.org/tests/stats/6641a8bef9f4e8fc783cb991
+[130524-raw8]:    https://tests.stockfishchess.org/tests/stats/6641a8c8f9f4e8fc783cb993
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
