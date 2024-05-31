@@ -32,6 +32,10 @@ Binaries are also available on GitHub: https://github.com/official-stockfish/Sto
 2. Expand the Assets
 3. Download your preferred binary
 
+> [!NOTE]
+> [Abrok](<https://abrok.eu/stockfish/>) is a third party, so we cannot guarantee the safety, reliability, and availability of those binaries because we are not responsible for them.
+> Therefore, we only recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases).
+
 ### Choose a binary
 
 In order of preference:
