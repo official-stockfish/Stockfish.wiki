@@ -165,10 +165,10 @@ Only really useful for maintainers.
 ```bash
 #!/bin/bash
 
-if ! which clang-format-17 >/dev/null; then
+if ! which clang-format-18 >/dev/null; then
     CLANG_FORMAT=clang-format
 else
-    CLANG_FORMAT=clang-format-17
+    CLANG_FORMAT=clang-format-18
 fi
 
 # Extracted from the Makefile
