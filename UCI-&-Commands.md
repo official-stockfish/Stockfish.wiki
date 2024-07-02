@@ -108,7 +108,7 @@ List of options:
     Enable weaker play aiming for an Elo rating as set by `UCI_Elo`. This option overrides `Skill Level`.
 
   * `UCI_Elo` `type spin default 1320 min 1320 max 3190`  
-    If enabled by UCI_LimitStrength, aim for an engine strength of the given Elo.
+    If `UCI_LimitStrength` is enabled, it aims for an engine strength of the given Elo.
     This Elo rating has been calibrated at a time control of 60s+0.6s and anchored to CCRL 40/4.
 
   * `Skill Level` `type spin default 20 min 0 max 20`  
@@ -147,7 +147,8 @@ Usage: `position [fen <fenstring> | startpos ]  moves <move1> .... <movei>`
 
 Set up the position described in `fenstring`.  
 If the game was played from the start position the string `startpos` must be sent.  
-_Note: If this position is from a different game than the last position sent to the engine, the GUI should have sent a `ucinewgame` in between._
+> [!NOTE]
+> If this position is from a different game than the last position sent to the engine, the GUI should have sent a `ucinewgame` in between.
 
 Examples:
 ```
@@ -601,10 +602,9 @@ The bench command may also be used in the command line when executing Stockfish.
 | `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
 | `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
 
-Notes:
-
-* **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
-* The `[file path]` may contain **one or more positions**, each on a separate line.
+> [!NOTE]
+> * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
+> * The `[file path]` may contain **one or more positions**, each on a separate line.
 
 
 ### `d`
