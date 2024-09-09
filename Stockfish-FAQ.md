@@ -1,26 +1,3 @@
-Table of Contents
-
-- [Interpretation of the Stockfish evaluation](#interpretation-of-the-stockfish-evaluation)
-- [Optimal settings](#optimal-settings)
-  - [Threads](#threads)
-  - [Hash](#hash)
-  - [MultiPV](#multipv)
-- [The Elo rating of Stockfish](#the-elo-rating-of-stockfish)
-  - [Background information](#background-information)
-  - [Caveats](#caveats)
-  - [Conclusion](#conclusion)
-- [Stockfish crashed](#stockfish-crashed)
-- [Does Stockfish support chess variants?](#does-stockfish-support-chess-variants)
-- [Can Stockfish use my GPU?](#can-stockfish-use-my-gpu)
-- [Executing Stockfish opens a CMD window](#executing-stockfish-opens-a-cmd-window)
-  - [User-friendly experience](#user-friendly-experience)
-  - [Available commands](#available-commands)
-- [What is depth?](#what-is-depth)
-  - [Minimax](#minimax)
-  - [Pruning](#pruning)
-  - [Extensions](#extensions)
-  - [Conclusion](#conclusion-1)
-
 ## Interpretation of the Stockfish evaluation
 
 The evaluation of a position that results from search has traditionally been measured in `pawns` or `centipawns` (1 pawn = 100 centipawns). A value of 1, implied a 1 pawn advantage. However, with engines being so strong, and the NNUE evaluation being much less tied to material value, a new scheme was needed. The new normalized evaluation is now linked to the probability of winning, with a 1.0 pawn advantage being a 0.5 (that is 50%) win probability. An evaluation of 0.0 means equal chances for a win or a loss, but also nearly 100% chance of a draw.
