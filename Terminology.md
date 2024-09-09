@@ -44,7 +44,7 @@ The idea of performing consecutive searches at higher depths each time.
 
 ### Null Move
 
-Also known as "passing move", it is when you don't make a move, "passing" the ability to move to the opponent. Although not a legal move, it is useful in Null Move Pruning. 
+Also known as "passing move", it is when you don't make a move, "passing" the ability to move to the opponent. Although not a legal move, it is used in Null Move Pruning. 
 
 ### Time Control
 
