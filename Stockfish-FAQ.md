@@ -116,7 +116,7 @@ How to combat this? With a thing called pruning. Pruning splits into quite a lot
 
 ### Reductions
 
-Another way we combat this is with reductions. **Reductions are when you reduce the depth of a certain position**. While pruning completely eliminates a branch, reductions only make the branch smaller. We often use these on positions that are not too desirable, but we give it the benefit of the doubt. We search at a shallow depth to confirm whether it was desirable or not. An advantage of reductions over pruning is that it allows us to double check positions to avoid missing winning tactics while reducing the game tree. 
+Another way we combat this is with reductions, techniques to reduce the depth of a certain position. While pruning results in the complete elimination of a branch, a reduction merely reduces its size. We often use these on positions that are not too desirable, but we give them the benefit of the doubt and search them at a shallow depth to confirm whether they were desirable or not. An advantage over pruning is that it allows us to double-check positions to avoid missing winning tactics while reducing the game tree. 
 
 ### Extensions
 
