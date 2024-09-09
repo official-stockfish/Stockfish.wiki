@@ -137,9 +137,13 @@ So, for now, "depth" is a perfect thing - it means you fully calculated the sear
 
 How to combat this? With a thing called pruning. Pruning splits into quite a lot of different heuristics, but they mostly serve one purpose - **remove branches in search that do not look too desirable**, to re-explore them later when iterative deepening depth goes higher. So this is where "depth" starts to mean less - because you do not search the entire game tree and modern engines prune large percentages of branches.
 
+### Reductions
+
+Another way we combat this is with reductions. **Reductions are when you reduce the depth of a certain position**. While pruning completely eliminates a branch, while reductions only make the branch smaller. We often use these on positions that are not too desirable, but we give it the benefit of the doubt. We search at a shallow depth to confirm whether it was desirable or not. An advantage of reductions over pruning is that it allows us to double check positions to avoid missing winning tactics while reducing the game tree. 
+
 ### Extensions
 
-But then there is also a thing called "**extensions**" which is more or less the opposite of pruning. With extensions, you start by **searching "important" branches deeper** (for example, checks) than what is needed to complete the iterative deepening iteration.
+But then there is also a thing called "**extensions**" which is more or less the opposite of reductions. With extensions, you start by **searching "important" branches deeper** (for example, checks) than what is needed to complete the iterative deepening iteration.
 
 ### Conclusion
 
