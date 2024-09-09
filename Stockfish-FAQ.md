@@ -70,7 +70,7 @@ Having introduced all these caveats, accurately measuring Elo differences is cen
 
 Rating Stockfish on a human scale (e.g. FIDE Elo) has become an almost impossible task, as the difference in strength between it and humans is now so large that this difference can hardly be measured. This would require a human to play Stockfish long enough to have at least a handful of draws and wins.
 
-### Why is Stockfish Regressing?
+## Why is Stockfish Regressing?
 Sometimes, instead of the Elo difference increasing as expected in regression tests, it will decrease. This does not mean Stockfish is regressing. Regression tests do not return a number for the Elo gained, it returns a range. This range is dictated by the error bound. All Regression Tests have an error bound, usually the second number in the Elo. Even when the Elo gained decreases between regression tests, they are within the error bounds, therefore not indicative of Stockfish regressing. 
 
 ## Stockfish crashed
