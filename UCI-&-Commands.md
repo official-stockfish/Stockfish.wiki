@@ -433,6 +433,9 @@ Parameters:
   * `perft <x>`  
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
 
+> [!NOTE]
+> Mixing and matching different ways of limiting the search time (depth, nodes, movetime, wtime + winc + btime + binc) will result in the search ending when it hits any one of those limits. 
+ 
 ### `stop`
 
 Stop calculating as soon as possible
