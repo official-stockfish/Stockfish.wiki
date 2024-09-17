@@ -59,6 +59,7 @@ Current Testing Criteria
 | 2024&#8209;07&#8209;23 | [master][230724-master] vs [Stockfish 16]<br><sub>`Bench: 1371485`<br>Update default main net to nn-31337bea577c.nnue<br>[\[differences\]][230724-dif] `578`</sub> | Elo: [42.30][230724-elo1] ±1.4<br><sub>Ptnml:&nbsp;59,&nbsp;3800,&nbsp;15131,&nbsp;10833,&nbsp;177<br>nElo: 87.72 ±3.0<br>PairsRatio: 2.85<br>[\[raw statistics\]][230724-raw1]</sub> | Elo: [45.06][230724-elo8] ±1.2<br><sub>Ptnml:&nbsp;14,&nbsp;2685,&nbsp;16907,&nbsp;10337,&nbsp;57<br>nElo: 103.20 ±3.0<br>PairsRatio: 3.85<br>[\[raw statistics\]][230724-raw8]</sub>
 | 2024&#8209;08&#8209;20 | [master][200824-master] vs [Stockfish 16]<br><sub>`Bench: 1484730`<br>Tweak late move extensions<br>[\[differences\]][200824-dif] `595`</sub> | Elo: [44.12][200824-elo1] ±1.4<br><sub>Ptnml:&nbsp;69,&nbsp;3686,&nbsp;15064,&nbsp;10960,&nbsp;221<br>nElo: 91.20 ±3.0<br>PairsRatio: 2.98<br>[\[raw statistics\]][200824-raw1]</sub> | Elo: [44.32][200824-elo8] ±1.2<br><sub>Ptnml:&nbsp;16,&nbsp;2814,&nbsp;16741,&nbsp;10400,&nbsp;29<br>nElo: 100.85 ±3.0<br>PairsRatio: 3.69<br>[\[raw statistics\]][200824-raw8]</sub>
 | 2024&#8209;09&#8209;03 | [master][030924-master] vs [Stockfish 16]<br><sub>`Bench: 1484730`<br>Update Top CPU Contributors<br>[\[differences\]][030924-dif] `601`</sub> | Elo: [46.04][030924-elo1] ±1.3<br><sub>Ptnml:&nbsp;50,&nbsp;3562,&nbsp;15030,&nbsp;11150,&nbsp;208<br>nElo: 95.92 ±3.0<br>PairsRatio: 3.14<br>[\[raw statistics\]][030924-raw1]</sub> | Elo: [42.62][030924-elo8] ±1.2<br><sub>Ptnml:&nbsp;15,&nbsp;2882,&nbsp;16912,&nbsp;10147,&nbsp;44<br>nElo: 96.95 ±3.0<br>PairsRatio: 3.52<br>[\[raw statistics\]][030924-raw8]</sub>
+| 2024&#8209;09&#8209;06 | [Stockfish 17] [[[https://stockfishchess.org/images/logo/icon_128x128.png\|width=20px]]][SF17RN] [[[https://github.githubassets.com/images/icons/emoji/unicode/1f4c8.png\|width=20px]]][SF17DP]<br><sub>`Bench: 1484730`<br>[\[differences\]][060924-dif] `602`</sub> | |
 </div>
 
 ---
@@ -1938,6 +1939,11 @@ chess engines. Here is a collection of some useful links in that regard.
 [030924-master]:  https://github.com/official-stockfish/Stockfish/commit/38e0cc7b909796c1a71d9c07b636698b69420975
 [030924-raw1]:    https://tests.stockfishchess.org/tests/stats/66d738ba9de3e7f9b33d159a
 [030924-raw8]:    https://tests.stockfishchess.org/tests/stats/66d738c69de3e7f9b33d159c
+
+[Stockfish 17]:   https://github.com/official-stockfish/Stockfish/commit/e0bfc4b69bbe928d6f474a46560bcc3b3f6709aa
+[SF17DP]:         https://github.com/user-attachments/assets/9e3c74ea-93bf-4f4d-94ca-a344efbc2da6 "Development Progress"
+[SF17RN]:         https://stockfishchess.org/blog/2024/stockfish-17/ "Release Notes"
+[060924-dif]:     https://github.com/official-stockfish/Stockfish/compare/68e1e9b381...e0bfc4b69b
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
