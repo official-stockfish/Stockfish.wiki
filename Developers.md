@@ -156,6 +156,10 @@ The only real limitation is that whenever you distribute Stockfish in some way, 
 
 ## Git Hooks
 
+<details>
+
+<summary>Show more</summary>
+
 Place the following file into `.git/hooks/pre-push` and make it executable.
 `chmod +x .git/hooks/pre-push`. This will prevent you from pushing commits that
 do not contain a Bench or 'No functional change' in the commit message.
@@ -214,3 +218,4 @@ done
 
 exit 0
 ```
+</details>
