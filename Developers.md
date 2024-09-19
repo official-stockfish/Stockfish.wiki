@@ -17,7 +17,7 @@ In the `URTC64` Shell run:
 
 #### clang-format
 
-Download [LLVM 17](https://github.com/llvm/llvm-project/releases/download/llvmorg-17.0.3/LLVM-17.0.3-win64.exe)
+Download [LLVM 18](https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/LLVM-18.1.8-win64.exe)
 
 Run the executable and in the installer choose:
 `Add LLVM to the system PATH for current user`
@@ -49,7 +49,7 @@ sudo apt install build-essential git
 #### clang-format
 
 ```bash
-sudo apt install clang-format-17
+sudo apt install clang-format-18
 ```
 
 </details>
