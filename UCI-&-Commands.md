@@ -76,14 +76,13 @@ List of options:
     Leave at 1 for the best performance.
 
   * `NumaPolicy` `type string default auto`  
-    Bind threads to ensure execution on a specific NUMA node. 
-    Improves performance on systems with multiple CPUs or CPUs with multiple NUMA domains. 
-    The following values can be used:
-       * `system` - gathers NUMA node information from the system (including affinities preset by the user or the GUI), for each thread binds it to a single NUMA node
-       * `none` - assumes there is 1 NUMA node, never binds threads
-       * `auto` - this is the default value, automatically selects `system` or `none` depending on the number of set threads and available NUMA nodes. Will only select `system` when the number of threads reaches a system-dependent threshold.
-       * `hardware` - gathers NUMA node information for the underlying hardware (disregards and overrides affinities preset by the user or the GUI, e.g. current ChessBase GUIs), for each thread binds it to a single NUMA node
-       * `[[custom]]` - specify precisely the available CPUs per numa domain. ':' separates numa nodes; ',' separates cpu indices; supports "first-last" range syntax for cpu indices, for example `0-15,32-47:16-31,48-63`
+    Binds threads to a specific NUMA node to enhance performance on multi-CPU or multi-NUMA domain systems. Options:
+       * `none` - assumes a single NUMA node, no thread binding
+       * `system` - uses NUMA information available from the system and binds the threads accordingly
+       * `auto` - default; automatically selects `system` or `none` based on the system   
+       * `hardware` - uses NUMA information from the underlying hardware and binds the threads accordingly, overrides any previous affinities.  
+       _Should be used if Stockfish doesn't utilize all threads, e.g. Windows 10 or certain GUI's like ChessBase._
+       * `[[custom]]` - precisely specify the available CPUs per numa domain. ':' separates numa nodes; ',' separates cpu indices; supports "first-last" range syntax for cpu indices, for example `0-15,32-47:16-31,48-63`
 
   * `Clear Hash` `type button`  
     Clear the hash table.
