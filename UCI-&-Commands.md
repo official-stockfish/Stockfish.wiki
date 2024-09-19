@@ -75,7 +75,7 @@ List of options:
     Output the N best lines (principal variations, PVs) when searching.
     Leave at 1 for the best performance.
 
-  * `NumaPolicy` `type string default auto`
+  * `NumaPolicy` `type string default auto`  
     Bind threads to ensure execution on a specific NUMA node. 
     Improves performance on systems with multiple CPUs or CPUs with multiple NUMA domains. 
     The following values can be used:
@@ -94,7 +94,7 @@ List of options:
   * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
 
-  * `EvalFileSmall` `type string default nn-[SHA256 first 12 digits].nnue`
+  * `EvalFileSmall` `type string default nn-[SHA256 first 12 digits].nnue`  
     Same as EvalFile.
 
   * `UCI_Chess960` `type check default false`  
