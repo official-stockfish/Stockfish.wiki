@@ -28,38 +28,15 @@ Collaborators have "Write" permission level on the repo.
 **Link**: https://github.com/official-stockfish/nnue-pytorch  
 **Maintainers**: [Sopel97] [vondele] [glinscott]
 
+#### Website repository
+
+**Link**: https://github.com/official-stockfish/stockfish-web  
+**Maintainer**: [daylen] [dav1312]
+
 #### Books repository
 
 **Link**: https://github.com/official-stockfish/books  
 **Maintainers**: [vondele] [snicolet] [disservin]
-
----
-
-### Discord server
-
-**Link**: https://discord.gg/GWDRS3kU6R  
-**Owner**: [disservin]  
-**Admins**: [Sopel97] [vondele]
-
-### Forum (deprecated, use discord)
-
-**Link**: https://groups.google.com/g/fishcooking  
-**Owner**: [mcostalba]
-
-### Website
-
-**Link**: https://stockfishchess.org/  
-**Repository**: https://github.com/official-stockfish/stockfish-web  
-**Maintainer**: [daylen] [dav1312]
-
-### Domain stockfishchess.org + CDN
-
-**Owner**: [daylen]
-
-### Abrok (unofficial development versions)
-
-**Link**: http://abrok.eu/stockfish/  
-**Owner**: Roman Korba ([roman.korba@t-online.de](mailto:roman.korba@t-online.de), [korba.roman@gmail.com](mailto:korba.roman@gmail.com))
 
 ---
 
@@ -90,6 +67,16 @@ Collaborators have "Write" permission level on the repo.
 
 ---
 
+## Website
+
+### Hosting
+
+**Link**: https://stockfishchess.org/  
+**Domain**: [daylen] (stockfishchess.org)  
+**CDN**: [daylen]
+
+---
+
 ## Social
 
 ### Twitter
@@ -103,6 +90,22 @@ Collaborators have "Write" permission level on the repo.
 **Link**: https://www.facebook.com/stockfishchess  
 **Owner**: [daylen]  
 **Maintainer**: [daylen]
+
+### Discord server
+
+**Link**: https://discord.gg/GWDRS3kU6R  
+**Owner**: [disservin]  
+**Admins**: [Sopel97] [vondele]
+
+### Forum (deprecated, use discord)
+
+**Link**: https://groups.google.com/g/fishcooking  
+**Owner**: [mcostalba]
+
+### Abrok (unofficial development versions)
+
+**Link**: http://abrok.eu/stockfish/  
+**Owner**: Roman Korba ([roman.korba@t-online.de](mailto:roman.korba@t-online.de), [korba.roman@gmail.com](mailto:korba.roman@gmail.com))
 
 [glinscott]: https://github.com/glinscott
 [mcostalba]: https://github.com/mcostalba
