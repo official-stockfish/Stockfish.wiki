@@ -102,7 +102,7 @@ Performed at the end of the main search, the purpose of this search is to only e
 
 Also known as "classic", "classical" or "HCE". 
 
-This is the older evaluation method that is generally not used today. It uses various heuristics and rules (e.g. material, pawn structure, king safety, mobility, etc.) to assign the evaluation. Although it is slightly faster than NNUE evaluation, it is much less accurate, and is not used most of the time.
+This is the older evaluation method that is generally not used today. It uses various heuristics and rules (e.g. material, pawn structure, king safety, mobility, etc.) to assign the evaluation. Although it is slightly faster than NNUE evaluation, it is much less accurate, and has been removed since July 2023.
 
 ### Efficiently Updatable Neural Network
 
