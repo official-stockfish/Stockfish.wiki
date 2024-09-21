@@ -111,55 +111,51 @@ A chess graphical user interface allows you to interact with the engine in a use
 
 ## Install in a Chess GUI
 
+### En Croissant
+
+Engines tab > Add new > Install Stockfish
+
+![encroissant_install](https://github.com/user-attachments/assets/4bf61e37-5a69-4059-ba3e-f7c2f5020aee)
+
 ### Arena
 
 1. Engines > Install New Engine...
 
-    <img src="https://user-images.githubusercontent.com/63931154/206901675-33341f5f-03c7-4ca1-aaa5-185a2a7f5b83.png" width="300">
+    ![arena_install_1](https://user-images.githubusercontent.com/63931154/206901675-33341f5f-03c7-4ca1-aaa5-185a2a7f5b83.png)
 
 2. Select and open the Stockfish executable
 
-    <img src="https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png" width="300">
+    ![arena_install_2](https://user-images.githubusercontent.com/63931154/206901703-a6538e9f-352b-4a6e-9c89-be804d57f010.png)
 
 ### Nibbler
 
 1. Engine > Choose engine...
 
-    <img src="https://user-images.githubusercontent.com/63931154/206902163-8a92d15c-0793-4b1a-9f9c-c5d8a9dd294e.png" width="300">
+    ![nibbler_install_1](https://user-images.githubusercontent.com/63931154/206902163-8a92d15c-0793-4b1a-9f9c-c5d8a9dd294e.png)
 
 2. Select and open the Stockfish executable
 
-    <img src="https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png" width="300">
-
-### En Croissant
-
-1. Engines tab > Add new
-
-    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/5e0ebb3d-ef21-47b3-a392-42cf8db810cc" width="300">
-
-2. Click the Install button
-
-    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/b513adb7-9edb-4467-a588-8aacbae56bc6" width="300">
+    ![nibbler_install_2](https://user-images.githubusercontent.com/63931154/206902197-0062badd-3d12-45dd-b19f-918edfbb22ca.png)
 
 ### Lichess Local Engine
 
 1. Log in with Lichess
 
-    <img src="https://user-images.githubusercontent.com/63931154/232722746-b85d345f-e455-4d62-ad33-98d29756d51c.png" width="300">
+    ![lichesslocalengine_install_1](https://user-images.githubusercontent.com/63931154/232722746-b85d345f-e455-4d62-ad33-98d29756d51c.png)
 
-    <img src="https://user-images.githubusercontent.com/63931154/232723150-5e51029a-b345-4789-b12d-beef91c7e835.png" width="300">
+    ![lichesslocalengine_install_2](https://user-images.githubusercontent.com/63931154/232723150-5e51029a-b345-4789-b12d-beef91c7e835.png)
 
 2. Click the Install Stockfish button
 
-    <img src="https://user-images.githubusercontent.com/63931154/232723405-8c15861d-578d-432b-a009-362d63bd69d0.png" width="300">
+    ![lichesslocalengine_install_3](https://user-images.githubusercontent.com/63931154/232723405-8c15861d-578d-432b-a009-362d63bd69d0.png)
 
 3. Go to the Lichess analysis page
 
    https://lichess.org/analysis
 
-4. Select the engine in the engine manager
+4. Select the engine from the engine list
 
-    <img src="https://user-images.githubusercontent.com/63931154/232724185-b3427cd5-8a7e-4dca-aa76-7e3afdd81c0f.png" width="300">
+    ![lichesslocalengine_install_4](https://github.com/user-attachments/assets/9bcaccfb-9eb1-43a6-9379-c118f2ac77bf)
 
 ---
 
@@ -170,39 +166,45 @@ A chess graphical user interface allows you to interact with the engine in a use
 
 ### Arena
 
-* Right click in the engine name > Configure
+> [!NOTE]
+> First uncheck these two settings
+> 
+> ![arena_settings_note](https://github.com/user-attachments/assets/c33d0e80-611a-4044-8f3f-04b18268e098)
 
-    <img src="https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png" width="300"><br>
-    <img src="https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png" width="300">
+Right click in the engine name > Configure
+
+![arena_settings_1](https://user-images.githubusercontent.com/63931154/206901924-aad83991-dfde-4083-a29c-a565effca034.png)
+![arena_settings_2](https://user-images.githubusercontent.com/63931154/206913983-82b8cf42-2a03-4896-9511-3472b1185a7e.png)
+![arena_settings_3](https://github.com/user-attachments/assets/aa0ae3fa-1848-4c54-953c-090a860471e8)
 
 ### Nibbler
 
-* In the Engine section
+Open the Engine menu
 
-    <img src="https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png" width="300">
+![nibbler_settings_1](https://user-images.githubusercontent.com/63931154/206902419-4a2a5580-2d66-4ea1-97f2-93bc2ff846bd.png)
 
 ### En Croissant
 
-1. Go to the Analysis Board
+Select Stockfish in the engines tab
 
-    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/175c3d96-c411-473e-874d-dd3c27cda6d5" width="300">
+![encroissant_settings_1](https://github.com/user-attachments/assets/e6d8dec3-9a1e-4171-8b6e-ffac9bd51cea)
 
-2. Go to the Analysis tab, enable Stockfish, and click the settings button
+or open the engine settings in the Analysis board
 
-    <img src="https://github.com/official-stockfish/Stockfish/assets/63931154/98eb595b-5357-4298-ab8f-cd02dd8465e9" width="300">
+![encroissant_settings_2](https://github.com/user-attachments/assets/e20112a3-d627-46d1-8423-93c39b17f4b5)
 
 ### Lichess
 
-* In the menu
+Open the engine settings
 
-    <img src="https://user-images.githubusercontent.com/63931154/206903008-a672ea93-09a0-4ca7-94e0-2d1228c7c25d.png" width="300">
+![lichess_settings_1](https://github.com/user-attachments/assets/d2f48f41-1c68-4e14-902b-cb1f270618e6)
 
 ### Chess.com
 
-* In the settings
+Click the settings button in the [analysis page](https://www.chess.com/analysis?tab=analysis)
 
-    <img src="https://user-images.githubusercontent.com/63931154/206903150-e0fa28c8-60dd-4f82-aea2-5cf35c6fa56d.png" width="300"><br>
-    <img src="https://user-images.githubusercontent.com/63931154/206903463-d96e3a59-52b6-4966-aed2-716c9f9c6c24.png" width="300">
+![chesscom_settings_1](https://github.com/user-attachments/assets/c2be2d17-9be4-4e32-a17c-9bdb8e456944)
+![chesscom_settings_2](https://github.com/user-attachments/assets/3ee3ce21-fb11-4443-84fc-20c2d7e41166)
 
 [encroissant]: https://github.com/official-stockfish/Stockfish/assets/63931154/e7b46c8a-6d96-49c7-b3a3-885a7a450037
 [nibbler]: https://github.com/official-stockfish/Stockfish/assets/63931154/06d67bf8-4ed8-466f-a79d-c185c6103d51
