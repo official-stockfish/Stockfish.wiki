@@ -608,6 +608,47 @@ The bench command may also be used in the command line when executing Stockfish.
 > * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
 > * The `[file path]` may contain **one or more positions**, each on a separate line.
 
+### `speedtest`
+
+Measures the speed of the computer with a realistic and stable hardware benchmark. By default, Stockfish will run on all available threads, using a reasonable hash, on a number of positions that represent at typical game. The output is the achieved Nodes/second. 
+
+The simplest and intended usage is:
+`./stockfish speedtest`
+
+The advanced usage is `speedtest [threads] [hash (MiB)] [runtime (s)]`
+
+<details>
+ <summary>Example with output</summary>
+
+```
+C:\dev\stockfish-master\src>stockfish.exe speedtest
+Stockfish dev-20240928-nogit by the Stockfish developers (see AUTHORS file)
+info string Using 16 threads
+Warmup position 3/3
+Position 258/258
+===========================
+Version                    : Stockfish dev-20240928-nogit
+Compiled by                : g++ (GNUC) 13.2.0 on MinGW64
+Compilation architecture   : x86-64-vnni256
+Compilation settings       : 64bit VNNI BMI2 AVX2 SSE41 SSSE3 SSE2 POPCNT
+Compiler __VERSION__ macro : 13.2.0
+Large pages                : yes
+User invocation            : speedtest
+Filled invocation          : speedtest 16 2048 150
+Available processors       : 0-15
+Thread count               : 16
+Thread binding             : none
+TT size [MiB]              : 2048
+Hash max, avg [per mille]  :
+    single search          : 40, 21
+    single game            : 631, 428
+Total nodes searched       : 2099917842
+Total search time [s]      : 153.937
+Nodes/second               : 13641410
+```
+
+</details>
+
 
 ### `d`
 
