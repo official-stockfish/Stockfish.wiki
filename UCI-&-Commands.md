@@ -163,7 +163,8 @@ If the GUI hasn't sent a `ucinewgame` before the first `position` command, the e
 So the engine will not rely on this command even though all new GUIs should support it.  
 As the engine's reaction to `ucinewgame` can take some time the GUI should always send `isready` after `ucinewgame` to wait for the engine to finish its operation. The engine will respond with `readyok`.
 
-_This clears the hash and any information which was collected during the previous search._
+> [!NOTE]
+> This clears the hash and any information which was collected during the previous search.
 
 <details>
   <summary>Example</summary>
@@ -202,7 +203,12 @@ readyok
 
 Start calculating on the current position set up with the `position` command.  
 There are a number of parameters that can follow this command and all will be sent in the same string.  
-If no parameter is sent, then `go depth 245` will be executed.
+
+> [!NOTE]
+> If no parameter is sent, then `go depth 245` will be executed.
+
+> [!NOTE]
+> Mixing and matching different ways of limiting the search time (depth, nodes, movetime, wtime + winc + btime + binc) will result in the search ending when it hits any one of those limits. 
 
 <details>
   <summary>Example: go infinite</summary>
@@ -431,9 +437,6 @@ Parameters:
 
   * `perft <x>`  
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
-
-> [!NOTE]
-> Mixing and matching different ways of limiting the search time (depth, nodes, movetime, wtime + winc + btime + binc) will result in the search ending when it hits any one of those limits. 
  
 ### `stop`
 
