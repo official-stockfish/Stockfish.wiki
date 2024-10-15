@@ -31,7 +31,7 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
-| 2024&#8209;10&#8209;12 | [master][121024-master] vs [Stockfish 16]<br><sub>`Bench: 1283457`<br>Make low ply history size fixed<br>[\[differences\]][121024-dif] `40`</sub> | Elo: [8.99][121024-elo1] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;5604,&nbsp;17142,&nbsp;7159,&nbsp;47<br>nElo: 19.27 ±2.8<br>PairsRatio: 1.27<br>[\[raw statistics\]][121024-raw1]</sub> | Elo: [4.85][121024-elo8] ±1.1<br><sub>Ptnml:&nbsp;4,&nbsp;4647,&nbsp;19867,&nbsp;5471,&nbsp;11<br>nElo: 11.80 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][121024-raw8]</sub>
+| 2024&#8209;10&#8209;12 | [master][121024-master] vs [Stockfish 17]<br><sub>`Bench: 1283457`<br>Make low ply history size fixed<br>[\[differences\]][121024-dif] `40`</sub> | Elo: [8.99][121024-elo1] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;5604,&nbsp;17142,&nbsp;7159,&nbsp;47<br>nElo: 19.27 ±2.8<br>PairsRatio: 1.27<br>[\[raw statistics\]][121024-raw1]</sub> | Elo: [4.85][121024-elo8] ±1.1<br><sub>Ptnml:&nbsp;4,&nbsp;4647,&nbsp;19867,&nbsp;5471,&nbsp;11<br>nElo: 11.80 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][121024-raw8]</sub>
 </div>
 
 ---
