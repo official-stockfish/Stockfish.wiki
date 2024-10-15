@@ -31,7 +31,7 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
-
+| 2024&#8209;10&#8209;12 | [master][121024-master] vs [Stockfish 16]<br><sub>`Bench: 1283457`<br>Make low ply history size fixed<br>[\[differences\]][121024-dif] `40`</sub> | Elo: [8.99][121024-elo1] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;5604,&nbsp;17142,&nbsp;7159,&nbsp;47<br>nElo: 19.27 ±2.8<br>PairsRatio: 1.27<br>[\[raw statistics\]][121024-raw1]</sub> | Elo: [4.85][121024-elo8] ±1.1<br><sub>Ptnml:&nbsp;4,&nbsp;4647,&nbsp;19867,&nbsp;5471,&nbsp;11<br>nElo: 11.80 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][121024-raw8]</sub>
 </div>
 
 ---
@@ -1953,6 +1953,13 @@ chess engines. Here is a collection of some useful links in that regard.
 [SF17DP]:         https://github.com/user-attachments/assets/9e3c74ea-93bf-4f4d-94ca-a344efbc2da6 "Development Progress"
 [SF17RN]:         https://stockfishchess.org/blog/2024/stockfish-17/ "Release Notes"
 [060924-dif]:     https://github.com/official-stockfish/Stockfish/compare/68e1e9b381...e0bfc4b69b
+
+[121024-dif]:     https://github.com/official-stockfish/Stockfish/compare/e0bfc4b69b...9766db8139
+[121024-elo1]:    https://tests.stockfishchess.org/tests/view/670b8b7f86d5ee47d953c2c3
+[121024-elo8]:    https://tests.stockfishchess.org/tests/view/670b8b8086d5ee47d953c2c5
+[121024-master]:  https://github.com/official-stockfish/Stockfish/commit/9766db8139ce8815110c15bdde8381d0564a63fa
+[121024-raw1]:    https://tests.stockfishchess.org/tests/stats/670b8b7f86d5ee47d953c2c3
+[121024-raw8]:    https://tests.stockfishchess.org/tests/stats/670b8b8086d5ee47d953c2c5
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
