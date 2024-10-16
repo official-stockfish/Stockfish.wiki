@@ -8,7 +8,7 @@
 help                    > Display architecture details
 profile-build           > standard build with profile-guided optimization
 build                   > skip profile-guided optimization
-net                     > Download the default nnue net
+net                     > Download the default nnue nets
 strip                   > Strip executable
 install                 > Install executable
 clean                   > Clean up
@@ -27,12 +27,14 @@ x86-64-avx2             > x86 64-bit with avx2 support
 x86-64-sse41-popcnt     > x86 64-bit with sse41 and popcnt support
 x86-64-modern           > deprecated, currently x86-64-sse41-popcnt
 x86-64-ssse3            > x86 64-bit with ssse3 support
-x86-64-sse3-popcnt      > x86 64-bit with sse3 and popcnt support
+x86-64-sse3-popcnt      > x86 64-bit with sse3 compile and popcnt support
 x86-64                  > x86 64-bit generic (with sse2 support)
 x86-32-sse41-popcnt     > x86 32-bit with sse41 and popcnt support
 x86-32-sse2             > x86 32-bit with sse2 support
-x86-32                  > x86 32-bit generic (with mmx and sse support)
+x86-32                  > x86 32-bit generic (with mmx compile support)
 ppc-64                  > PPC 64-bit
+ppc-64-altivec          > PPC 64-bit with altivec support
+ppc-64-vsx              > PPC 64-bit with vsx support
 ppc-32                  > PPC 32-bit
 armv7                   > ARMv7 32-bit
 armv7-neon              > ARMv7 32-bit with popcnt and neon
@@ -43,6 +45,9 @@ apple-silicon           > Apple silicon ARM64
 general-64              > unspecified 64-bit
 general-32              > unspecified 32-bit
 riscv64                 > RISC-V 64-bit
+loongarch64             > LoongArch 64-bit
+loongarch64-lsx         > LoongArch 64-bit with SIMD eXtension
+loongarch64-lasx        > LoongArch 64-bit with Advanced SIMD eXtension
 ```
 
 ### Compilers
@@ -51,7 +56,7 @@ riscv64                 > RISC-V 64-bit
 gcc                     > GNU compiler (default)
 mingw                   > GNU compiler with MinGW under Windows
 clang                   > LLVM Clang compiler
-icc                     > Intel compiler
+icx                     > Intel oneAPI DPC++/C++ Compiler
 ndk                     > Google NDK to cross-compile for Android
 ```
 
