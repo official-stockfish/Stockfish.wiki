@@ -811,7 +811,7 @@ You can use Zig:
 * installing Zig with a [package manager](https://github.com/ziglang/zig/wiki/Install-Zig-from-a-Package-Manager) for your OS, or
 * unzipping the [Zig archive](https://ziglang.org/download/) (~50 Mbi) and setting the PATH for the shell with `export PATH=/home/username/zig:$PATH`
 
-> [!NOTE]
+> [!IMPORTANT]
 > `snap` does not work on WSL, download the archive.
 
 Here is a script to cross compile from a clean Ubuntu a static build of Stockfish targeting an armv8 or armv7 CPU running on Linux or Android:
