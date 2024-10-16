@@ -160,7 +160,8 @@ With MSYS2 installed to `C:\tools\msys64` your home directory will be `C:\tools\
 * Windows path: `C:\tools\msys64\home`
 * Unix-like path: `/home` or `/c/tools/msys64/home`
 
-_Note: You can also use `ls` to list the files and folders in a directory, similar to how you would use `dir` in Windows._
+> [!TIP]
+> You can also use `ls` to list the files and folders in a directory, similar to how you would use `dir` in Windows.
 
 ### GCC
 This works with all the Windows versions.
@@ -338,7 +339,8 @@ cd
 
 ### Microsoft Visual Studio
 
-_Note: Building Stockfish with Visual Studio is **not officially supported**._
+> [!CAUTION]
+> Building Stockfish with Visual Studio is **not officially supported**.
 
 It is required to explicitly set the stack reserve to avoid crashes. See point 5. below.
 
@@ -578,7 +580,8 @@ b) If you do NOT have Android Studio installed, don't worry! You don't need it.
    and pick the latest version for your platform. In this example we will stick to either Windows
    or Linux, but the Mac version should be not much different to use.
 
-_Note: The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529), so if you already have that, you are all set._
+> [!NOTE]
+> The latest LTS version is r23b (23.1.7779620). This will work fine. The minimum version you need is r21e (21.4.7075529), so if you already have that, you are all set.
 
 If you downloaded it directly, unzip it to "C:\Android\Sdk\ndk\", or if you are on Linux, inside your home
 directory to /home/(your user name)/Android/Sdk/ndk
@@ -622,7 +625,8 @@ On Linux:
 $ export PATH=/home/johndoe/Android/Sdk/ndk/23.1.7779620/toolchains/llvm/prebuilt/linux-x86_64/bin:$PATH
 ```
 
-_Note: These PATH settings are in effect only for your current session._
+> [!NOTE]
+> These PATH settings are in effect only for your current session.
 
 Now you should be able to call the compiler we will use from the command line.
 Let's check which version we have, this example output is from Windows, the Linux output should be quite similar.
@@ -731,9 +735,8 @@ and in the configuration menu adjust its UCI parameter settings. Depending on th
 and the available memory, you should probably give it more than the default one Thread, and more than the default
 16 MB of Hash memory. A good start would be to try 2 Threads, and 512 MB for the Hash tables, and see if you can beat it ;-)
 
-_Note: As Stockfish is a very computation-intense program, you should probably not give it as many threads as
-your device CPU has processor cores. Especially in Analysis mode, when Stockfish is thinking permanently, and for
-extended amounts of time, this might suck your device battery empty quite quickly._
+> [!WARNING]
+> As Stockfish is a very computation-intense program, you should probably not give it as many threads as your device CPU has processor cores. Especially in Analysis mode, when Stockfish is thinking permanently, and for extended amounts of time, this might suck your device battery empty quite quickly.
 
 Enjoy!
 
@@ -808,7 +811,8 @@ You can use Zig:
 * installing Zig with a [package manager](https://github.com/ziglang/zig/wiki/Install-Zig-from-a-Package-Manager) for your OS, or
 * unzipping the [Zig archive](https://ziglang.org/download/) (~50 Mbi) and setting the PATH for the shell with `export PATH=/home/username/zig:$PATH`
 
-Note: `snap` does not work on WSL, download the archive. 
+> [!NOTE]
+> `snap` does not work on WSL, download the archive.
 
 Here is a script to cross compile from a clean Ubuntu a static build of Stockfish targeting an armv8 or armv7 CPU running on Linux or Android:
 
