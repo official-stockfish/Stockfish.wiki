@@ -769,3 +769,10 @@ If the currently loaded network is not the embedded network (some net set throug
 
 Flips the side to move.
 
+### `help`
+
+Gives version info, describes Stockfish as a chess engine using UCI, and points to the GitHub page for more details.
+
+### `license`
+
+Gives version info, describes Stockfish as a chess engine using UCI, and points to the GitHub page for more details.
