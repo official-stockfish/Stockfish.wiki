@@ -20,7 +20,7 @@ The following settings are important as well:
 
 ### Threads
 
-**Set it to the maximum - (1 or 2 threads).**
+**Set it to the maximum minus 1 or 2 threads.**
 
 Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
@@ -28,7 +28,7 @@ Set the number of threads to the maximum available, possibly leaving 1 or 2 thre
 
 ### Hash
 
-**Set it to the maximum - (1 or 2 GiB RAM).**
+**Set it to the maximum minus 1 or 2 GiB RAM.**
 
 Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM, one could use 6000 as a reasonable value for the Hash.
 
@@ -70,7 +70,12 @@ Having introduced all these caveats, accurately measuring Elo differences is cen
 
 Rating Stockfish on a human scale (e.g. FIDE Elo) has become an almost impossible task, as the difference in strength between it and humans is now so large that this difference can hardly be measured. This would require a human to play Stockfish long enough to have at least a handful of draws and wins.
 
+## Move annotations
+
+Stockfish does not provide move annotations such as blunders or brilliants, it only provides evaluations and what it considers the best move in the position. Websites and GUIs often add move annotations separately, using Stockfish's output as a basis for them.
+
 ## Why is Stockfish regressing?
+
 Sometimes, Elo gain may seem to be decreasing over time in [regression tests](Regression-Tests), but this does not necessarily mean that Stockfish is regressing. Regression tests don't provide an exact number for Elo gain, instead, they return a range dictated by an error bound (usually displayed next to the Elo) where the true Elo likely lies on. As long as the error bounds overlap, there is a substantial likelihood that Stockfish did not regress, even if the amount of Elo gain decreased between regression tests.
 
 ## Stockfish crashed
@@ -81,7 +86,7 @@ On the other hand, the GUI must carefully check fens. If you find a GUI through 
 
 ## Does Stockfish support chess variants?
 
-The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC). However, various forks based on Stockfish support variants, most notably the [Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
+The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC) as well as Double Fischer Random Chess (DFRC). However, various forks based on Stockfish support more variants, most notably the [Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
 
 ## Can Stockfish use my GPU?
 
