@@ -32,6 +32,7 @@ Current Testing Criteria
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
 | 2024&#8209;10&#8209;12 | [master][121024-master] vs [Stockfish 17]<br><sub>`Bench: 1283457`<br>Make low ply history size fixed<br>[\[differences\]][121024-dif] `40`</sub> | Elo: [8.99][121024-elo1] ±1.3<br><sub>Ptnml:&nbsp;48,&nbsp;5604,&nbsp;17142,&nbsp;7159,&nbsp;47<br>nElo: 19.27 ±2.8<br>PairsRatio: 1.27<br>[\[raw statistics\]][121024-raw1]</sub> | Elo: [4.85][121024-elo8] ±1.1<br><sub>Ptnml:&nbsp;4,&nbsp;4647,&nbsp;19867,&nbsp;5471,&nbsp;11<br>nElo: 11.80 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][121024-raw8]</sub>
+| 2024&#8209;11&#8209;13 | [master][131124-master] vs [Stockfish 17]<br><sub>`Bench: 840721`<br>Adjust statscore for captures<br>[\[differences\]][131124-dif] `63`</sub> | Elo: [11.88][131124-elo1] ±1.3<br><sub>Ptnml:&nbsp;34,&nbsp;5232,&nbsp;17427,&nbsp;7263,&nbsp;44<br>nElo: 25.85 ±2.8<br>PairsRatio: 1.39<br>[\[raw statistics\]][131124-raw1]</sub> | Elo: [4.81][131124-elo8] ±1.1<br><sub>Ptnml:&nbsp;3,&nbsp;4639,&nbsp;19887,&nbsp;5466,&nbsp;5<br>nElo: 11.72 ±2.8<br>PairsRatio: 1.18<br>[\[raw statistics\]][131124-raw8]</sub>
 </div>
 
 ---
@@ -1960,6 +1961,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [121024-master]:  https://github.com/official-stockfish/Stockfish/commit/9766db8139ce8815110c15bdde8381d0564a63fa
 [121024-raw1]:    https://tests.stockfishchess.org/tests/stats/670b8b7f86d5ee47d953c2c3
 [121024-raw8]:    https://tests.stockfishchess.org/tests/stats/670b8b8086d5ee47d953c2c5
+[131124-dif]:     https://github.com/official-stockfish/Stockfish/compare/e0bfc4b69b...82b092ca48
+[131124-elo1]:    https://tests.stockfishchess.org/tests/view/6735001986d5ee47d953ea7c
+[131124-elo8]:    https://tests.stockfishchess.org/tests/view/6735001986d5ee47d953ea7e
+[131124-master]:  https://github.com/official-stockfish/Stockfish/commit/82b092ca48c2efeadf2108a8351bb1309c4b7780
+[131124-raw1]:    https://tests.stockfishchess.org/tests/stats/6735001986d5ee47d953ea7c
+[131124-raw8]:    https://tests.stockfishchess.org/tests/stats/6735001986d5ee47d953ea7e
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
