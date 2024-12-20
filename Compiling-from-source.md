@@ -807,17 +807,14 @@ fi
 ```
 </details>
 
-### For all platforms using Zig
+### For all platforms (host/target) using Zig
 
 [Zig](https://ziglang.org/) is a programming language in early development stage that is binary compatible with C.
 The Zig toolchain, based on LLVM, ships the source code of all the required libraries to easily cross compile Zig/C/C++ code for several CPU Architecture and OS combinations. All the work required is to set as target the proper supported [triple \<arch-os-abi\>](https://github.com/ziglang/zig-bootstrap#supported-triples) (eg `x86_64-windows-gnu`, `aarch64-linux-musl`).
 
 You can use Zig:
 * installing Zig with a [package manager](https://github.com/ziglang/zig/wiki/Install-Zig-from-a-Package-Manager) for your OS, or
-* unzipping the [Zig archive](https://ziglang.org/download/) (~50 Mbi) and setting the PATH for the shell with `export PATH=/home/username/zig:$PATH`
-
-> [!IMPORTANT]
-> `snap` does not work on WSL, download the archive.
+* unzipping the [Zig archive](https://ziglang.org/download/) (~70 Mbi) and setting the PATH for the shell with `export PATH=/home/username/zig:$PATH`
 
 Here is a script to cross compile from a clean Ubuntu a static build of Stockfish targeting an armv8 or armv7 CPU running on Linux or Android:
 
@@ -835,16 +832,15 @@ sudo apt install -y qemu-user
 # armv8 static build with musl libc
 git clone https://github.com/official-stockfish/Stockfish.git
 cd Stockfish/src
-make -j build ARCH=armv8 COMP=gcc CXX="zig c++ -target aarch64-linux-musl"
+make -j build ARCH=armv8 COMP=clang CXX="zig c++ -target aarch64-linux-musl"
 
 # test: qemu's magic at work
 qemu-aarch64 stockfish compiler
 qemu-aarch64 stockfish bench
 
 # armv7 static build with musl libc
-# comment out "-latomic" flag in Makefile
 make clean
-make -j build ARCH=armv7 COMP=gcc CXX="zig c++ -target arm-linux-musleabihf"
+make -j build ARCH=armv7 COMP=clang CXX="zig c++ -target arm-linux-musleabihf"
 
 # test: qemu's magic at work
 qemu-arm stockfish compiler
@@ -863,14 +859,15 @@ Here is a script to cross compile from a msys2 msys/mingw-w64 shell a static bui
 
 # one time configuration
 pacman -S --noconfirm --needed git make unzip
-wget https://ziglang.org/builds/zig-windows-x86_64-0.10.0-dev.2220+802f22073.zip
-unzip zig-windows-x86_64-0.10.0-dev.2220+802f22073.zip
-PATH=$(pwd)/zig-windows-x86_64-0.10.0-dev.2220+802f22073:${PATH}
+wget https://ziglang.org/builds/zig-windows-x86_64-0.14.0-dev.2546+0ff0bdb4a.zip
+
+unzip zig-windows-x86_64-0.14.0-dev.2546+0ff0bdb4a.zip
+export PATH="$(pwd)/zig-windows-x86_64-0.14.0-dev.2546+0ff0bdb4a:$PATH"
 
 # armv8 static build with musl libc
 git clone https://github.com/official-stockfish/Stockfish.git
 cd Stockfish/src
-make -j build ARCH=armv8 COMP=gcc CXX="zig c++ -target aarch64-linux-musl"
+make -j build ARCH=armv8 COMP=clang CXX="zig c++ -target aarch64-linux-musl"
 mv stockfish.exe stockfish_armv8
 ```
 </details>
