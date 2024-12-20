@@ -208,7 +208,8 @@ There are a number of parameters that can follow this command and all will be se
 > If no parameter is sent, then `go depth 245` will be executed.
 
 > [!NOTE]
-> Mixing and matching different ways of limiting the search time (depth, nodes, movetime, wtime + winc + btime + binc) will result in the search ending when it hits any one of those limits. 
+> Mixing and matching different ways of limiting the search time (depth, nodes, movetime, wtime + winc + btime + binc) will result in the search ending when it hits any one of those limits.  
+> For example, you can limit the search to a maximum depth and time with `go depth x movetime y`.
 
 <details>
   <summary>Example: go infinite</summary>
@@ -405,39 +406,40 @@ Parameters:
     However, if the engine decides to ponder on a different move, it won't display any mainlines as they are likely to be misinterpreted by the GUI because the GUI expects the engine to ponder on the suggested move.
 
   * `wtime <x>`  
-    White has x ms left on the clock.
+    Tell the engine that White has x ms left on the clock.
 
   * `btime <x>`  
-    Black has x ms left on the clock.
+    Tell the engine that Black has x ms left on the clock.
 
   * `winc <x>`  
-    White increment per move in ms if x > 0.
+    Tell the engine that White's increment per move in ms if x > 0.
 
   * `binc <x>`  
-    Black increment per move in ms if x > 0.
+    Tell the engine that Black's increment per move in ms if x > 0.
 
   * `movestogo <x>`  
-    There are x moves to the next time control  
+    Tell the engine that there are x moves to the next time control  
     _Note: this will only be sent if x > 0, if you don't get this and get the wtime and btime it's sudden death._
 
   * `depth <x>`  
-    Search x plies only.
+    Stop the search when depth x has been reached.
 
   * `nodes <x>`  
-    Search x nodes only.
+    Stop the search when approximately x number of nodes have been reached.
 
   * `mate <x>`  
-    Search for a mate in x moves.
+    Stop the search when/if a mate in x or less moves is found.  
+    It will stop if the side to move is mating or getting mated.
 
   * `movetime <x>`  
-    Search exactly x ms.
+    Stop the search when approximately x ms have passed.
 
   * `infinite`  
-    Search until the `stop` command. Stockfish won't exit the search without being told so in this mode!
+    Search until the `stop` command is given. Stockfish won't exit the search without being told so in this mode!
 
   * `perft <x>`  
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
- 
+
 ### `stop`
 
 Stop calculating as soon as possible
