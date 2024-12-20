@@ -435,7 +435,7 @@ Parameters:
 
   * `mate <x>`  
     Stop the search when/if a mate in x or less moves is found.  
-    It will stop if the side to move is mating or getting mated.
+    It will stop if the side to move is mating and since Stockfish 17 when getting mated too.
 
   * `movetime <x>`  
     Stop the search when approximately x ms have passed.
