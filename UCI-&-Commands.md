@@ -348,9 +348,14 @@ There are a number of parameters that can follow this command and all will be se
   ```
   > position startpos moves g2g4 e7e5 f2f3
   > go mate 1
-  info string NNUE evaluation using nn-ad9b42354671.nnue enabled
   info depth 1 seldepth 1 multipv 1 score mate 1 nodes 31 nps 10333 hashfull 0 tbhits 0 time 3 pv d8h4
   bestmove d8h4
+  ```
+  ```
+  > position fen rn1q1r2/p4pk1/1p3R1p/2ppP2Q/3P4/2P4P/P1P3P1/1R4K1 w - - 0 1 moves h5h6
+  > go mate 2
+  info depth 1 seldepth 5 multipv 1 score mate -2 nodes 5 nps 1666 hashfull 0 tbhits 0 time 3 pv g7g8 h6g5 g8h8 f6h6
+  bestmove g7g8 ponder h6g5
   ```
 </details>
 
