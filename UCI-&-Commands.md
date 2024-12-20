@@ -22,29 +22,29 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
   ```
   > uci
-    id name Stockfish 16.1
-    id author the Stockfish developers (see AUTHORS file)
+  id name Stockfish 16.1
+  id author the Stockfish developers (see AUTHORS file)
 
-    option name Debug Log File type string default
-    option name Threads type spin default 1 min 1 max 1024
-    option name Hash type spin default 16 min 1 max 33554432
-    option name Clear Hash type button
-    option name Ponder type check default false
-    option name MultiPV type spin default 1 min 1 max 256
-    option name Skill Level type spin default 20 min 0 max 20
-    option name Move Overhead type spin default 10 min 0 max 5000
-    option name nodestime type spin default 0 min 0 max 10000
-    option name UCI_Chess960 type check default false
-    option name UCI_LimitStrength type check default false
-    option name UCI_Elo type spin default 1320 min 1320 max 3190
-    option name UCI_ShowWDL type check default false
-    option name SyzygyPath type string default <empty>
-    option name SyzygyProbeDepth type spin default 1 min 1 max 100
-    option name Syzygy50MoveRule type check default true
-    option name SyzygyProbeLimit type spin default 7 min 0 max 7
-    option name EvalFile type string default nn-b1a57edbea57.nnue
-    option name EvalFileSmall type string default nn-baff1ede1f90.nnue
-    uciok
+  option name Debug Log File type string default
+  option name Threads type spin default 1 min 1 max 1024
+  option name Hash type spin default 16 min 1 max 33554432
+  option name Clear Hash type button
+  option name Ponder type check default false
+  option name MultiPV type spin default 1 min 1 max 256
+  option name Skill Level type spin default 20 min 0 max 20
+  option name Move Overhead type spin default 10 min 0 max 5000
+  option name nodestime type spin default 0 min 0 max 10000
+  option name UCI_Chess960 type check default false
+  option name UCI_LimitStrength type check default false
+  option name UCI_Elo type spin default 1320 min 1320 max 3190
+  option name UCI_ShowWDL type check default false
+  option name SyzygyPath type string default <empty>
+  option name SyzygyProbeDepth type spin default 1 min 1 max 100
+  option name Syzygy50MoveRule type check default true
+  option name SyzygyProbeLimit type spin default 7 min 0 max 7
+  option name EvalFile type string default nn-b1a57edbea57.nnue
+  option name EvalFileSmall type string default nn-baff1ede1f90.nnue
+  uciok
   ```
 </details>
 
@@ -152,8 +152,9 @@ If the game was played from the start position the string `startpos` must be sen
 Examples:
 ```
 > position startpos
-> position fen rnbqkbnr/pppppppp/8/8/6P1/8/PPPPPP1P/RNBQKBNR b KQkq - 0 1
-> position fen rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 moves g2g4 d7d5 f1g2 c8g4 c2c4
+> position startpos moves e2e4 e7e5 g1f3 b8c6 f1b5
+> position fen 8/1B6/8/5p2/8/8/5Qrq/1K1R2bk w - - 0 1
+> position fen 8/3P3k/n2K3p/2p3n1/1b4N1/2p1p1P1/8/3B4 w - - 0 1 moves g4f6 h7g7 f6h5 g7g6 d1c2
 ```
 
 ### `ucinewgame`
