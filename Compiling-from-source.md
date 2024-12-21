@@ -134,10 +134,20 @@ Refer to the [MSYS2 homepage](https://www.msys2.org/) for more detailed informat
 
 ### Installing MSYS2
 
+### Install MSYS2 with WinGet
+[WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) is the Microsoft command line tool enabling users to discover, install, upgrade, remove and configure applications on Windows 10, Windows 11, and Windows Server 2025 computers. This tool is the client interface to the Windows Package Manager service.
+1. Open a powershell and run
+```cmd
+winget install MSYS2.MSYS2
+``` 
+
 ### Install MSYS2 with Chocolatey
-[Chocolatey](https://chocolatey.org/) is a command line package manager for Windows, always run Chocolatey commands in a powershell/cmd with administrator rights (right click on `Start` menu, select `Windows Powershell (Admin)` or `Command Prompt (Admin)`):
+[Chocolatey](https://chocolatey.org/) is a third-party command line package manager for Windows 8, Windows 10 and Windows 11, always run Chocolatey commands in a powershell/cmd with administrator rights (right click on `Start` menu, select `Windows Powershell (Admin)` or `Command Prompt (Admin)`):
 1. Open a powershell (admin) (not a cmd) and copy the official [Chocolatey install command](https://chocolatey.org/install) to install Chocolatey
-2. In a powershell/cmd (admin) execute the command `choco install msys2 -y`
+2. In a powershell/cmd (admin) execute the command:
+```cmd
+choco install msys2 -y
+```
 
 As alternative write this text file `install_choco_msys2.cmd`, right click and select `Run as administrator`:
 <details><summary>Click to view</summary>
