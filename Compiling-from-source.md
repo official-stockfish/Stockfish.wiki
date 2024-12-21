@@ -136,12 +136,12 @@ Refer to the [MSYS2 homepage](https://www.msys2.org/) for more detailed informat
 
 ### Install MSYS2 with WinGet
 [WinGet](https://learn.microsoft.com/en-us/windows/package-manager/winget/) is the Microsoft command line tool enabling users to discover, install, upgrade, remove and configure applications on Windows 10, Windows 11, and Windows Server 2025 computers. This tool is the client interface to the Windows Package Manager service.
-1. Open a powershell and run
+1. Open a powershell and run:
 ```cmd
 winget install MSYS2.MSYS2
 ``` 
 
-### Install MSYS2 with Chocolatey
+### Install MSYS2 with Chocolatey (for Windows 8)
 [Chocolatey](https://chocolatey.org/) is a third-party command line package manager for Windows 8, Windows 10 and Windows 11, always run Chocolatey commands in a powershell/cmd with administrator rights (right click on `Start` menu, select `Windows Powershell (Admin)` or `Command Prompt (Admin)`):
 1. Open a powershell (admin) (not a cmd) and copy the official [Chocolatey install command](https://chocolatey.org/install) to install Chocolatey
 2. In a powershell/cmd (admin) execute the command:
@@ -165,15 +165,15 @@ choco install msys2 -y
 </details>
 
 ### Install MSYS2 with the official installer
-1. Download and start the [one-click installer for MSYS2](https://www.msys2.org/). It's suggested to choose `C:\tools\msys64` as installation folder to be compatible with fishtest framework. MSYS2 no longer support an installer for Windows 32-bit, the [latest provided](https://github.com/msys2/msys2-installer/releases/tag/2020-05-17) is not able to install packages.
+1. Download and start the [one-click installer for MSYS2](https://www.msys2.org/). MSYS2 no longer support an installer for Windows 32-bit, the [latest provided](https://github.com/msys2/msys2-installer/releases/tag/2020-05-17) is not able to install packages.
 2. The installer runs a `MSYS2 MSYS` shell as a last step. Update the core packages by typing and executing `pacman -Syuu`. When finished, close the `MSYS2 MSYS` shell.
 
-With MSYS2 installed to `C:\tools\msys64` your home directory will be `C:\tools\msys64\home\<your_username>`. Note that within the MSYS2 shell, paths are written in Unix-like way:
+With MSYS2 installed to `C:\msys64` your home directory will be `C:\msys64\home\<your_username>`. Note that within the MSYS2 shell, paths are written in Unix-like way:
 
-* Windows path: `C:\tools\msys64`
-* Unix-like path: `/c/tools/msys64`
-* Windows path: `C:\tools\msys64\home`
-* Unix-like path: `/home` or `/c/tools/msys64/home`
+* Windows path: `C:\msys64`
+* Unix-like path: `/c/msys64`
+* Windows path: `C:\msys64\home`
+* Unix-like path: `/home` or `/c/msys64/home`
 
 > [!TIP]
 > You can also use `ls` to list the files and folders in a directory, similar to how you would use `dir` in Windows.
@@ -281,7 +281,7 @@ cd
 ```
 </details>
 
-2. Start a `MSYS2 MinGW x64` shell (not a `MSYS2 MSYS` one), `C:\tools\msys64\mingw64.exe`, or start a `MSYS2 MinGW x86` shell, `C:\tools\msys64\mingw32.exe`, to build a 32 bit application.
+2. Start a `MSYS2 MinGW x64` shell (not a `MSYS2 MSYS` one), `C:\msys64\mingw64.exe`, or start a `MSYS2 MinGW x86` shell, `C:\msys64\mingw32.exe`, to build a 32 bit application.
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
@@ -348,7 +348,7 @@ cd
 ```
 </details>
 
-2. Start a `MSYS2 MinGW Clang x64` shell, `C:\tools\msys64\clang64.exe`.
+2. Start a `MSYS2 MinGW Clang x64` shell, `C:\msys64\clang64.exe`.
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
