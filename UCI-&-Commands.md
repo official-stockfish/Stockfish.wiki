@@ -108,7 +108,7 @@ List of options:
 
   * `UCI_Elo` `type spin default 1320 min 1320 max 3190`  
     If `UCI_LimitStrength` is enabled, it aims for an engine strength of the given Elo.
-    This Elo rating has been calibrated at a time control of 60s+0.6s and anchored to CCRL 40/4.
+    This Elo rating has been calibrated at a time control of 120s+1s and anchored to CCRL 40/4.
 
   * `Skill Level` `type spin default 20 min 0 max 20`  
     Lower the `Skill Level` in order to make Stockfish play weaker (see also `UCI_LimitStrength`).
