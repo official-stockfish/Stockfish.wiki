@@ -29,17 +29,38 @@ The following settings are important as well:
 
 **Set it to the maximum minus 1 or 2 threads.**
 
-Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks. SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available. Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
+Set the number of threads to the maximum available, possibly leaving 1 or 2 threads free for other tasks.  
+SMT or Hyper-threading is beneficial, so normally the number of threads available is twice the number of cores available.  
+Consumer hardware typically has at least 4-8 threads, Stockfish supports hundreds of threads.
 
-[More detailed results](Useful-data#threading-efficiency-and-elo-gain) on the efficiency of threading are available.
+> [!NOTE]
+> [More detailed results](Useful-data#threading-efficiency-and-elo-gain) on the efficiency of threading are available.
 
 ### Hash
 
-**Set it to the maximum minus 1 or 2 GiB RAM.**
+> [!TIP]
+> The Hash can be any value, not just powers of two. The value is specified in MiB.
 
-Set the hash to nearly the maximum amount of memory (RAM) available, leaving some memory free for other tasks. The Hash can be any value, not just powers of two. The value is specified in MiB, and typical consumer hardware will have GiB of RAM. For a system with 8GiB of RAM, one could use 6000 as a reasonable value for the Hash.
+#### Gameplay
 
-[More detailed results](Useful-data#elo-cost-of-small-hash) on the cost of too little hash are available.
+Some general guidelines (for games played using 1 thread) are:
+
+- Ultra-bullet games (10s+0.1s) a value of 16 (default).
+- Bullet games (60s+0.6s, aprox. 1+0 or 1+1) a value of 64.
+- Blitz games (180s+1.8s, aprox. 3+2) a value of 192.
+
+Longer time controls or games played with more threads will require more hash.  
+60s+0.6s with 8 threads would require a hash of 64 * 8 = 512.
+
+> [!NOTE]
+> The data suggests that keeping hashfull below 30% is best to maintain strength.  
+> [More detailed results](Useful-data#elo-cost-of-small-hash) on the cost of too little hash are available.
+
+#### Analysis
+
+Depending on how long you want to leave Stockfish analyzing a position for the amount of hash needed will vary.  
+For shallow analysis (e.g. depth 24 or 1 million nodes), a hash of 64 or 128 should be enough.  
+For deep analysis set it to as much as you can afford given the **available** memory in your system, leaving some memory for the operating system and other applications.
 
 ### MultiPV
 
@@ -47,7 +68,8 @@ Set the hash to nearly the maximum amount of memory (RAM) available, leaving som
 
 A value higher than 1 weakens the quality of the best move computed, as resources are used to compute other moves.
 
-[More detailed results](Useful-data#elo-cost-of-using-multipv) on the cost of MultiPV are available.
+> [!NOTE]
+> [More detailed results](Useful-data#elo-cost-of-using-multipv) on the cost of MultiPV are available.
 
 ## The Elo rating of Stockfish
 
