@@ -123,9 +123,9 @@ No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its
 
 ## Executing Stockfish opens a CMD window
 
-<img src="https://github.com/official-stockfish/Stockfish/assets/63931154/505b3c0c-916e-49e9-ba86-0bdcca9ba856" width="300">
+![image](https://github.com/user-attachments/assets/08ad3bae-2fa5-4b77-a65e-ec272727a7d5)
 
-Stockfish is a command line program, when you execute it, you might notice that it simply opens a Command Prompt (CMD) window. **This behavior is intentional** and serves as the interface for interacting with the engine.
+Stockfish is a command line program, so **this behavior is intentional** and serves as the interface for interacting with the engine.
 
 ### User-friendly experience
 
