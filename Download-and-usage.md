@@ -75,8 +75,8 @@ A chess graphical user interface allows you to interact with the engine in a use
 | [![][chessx]][chessx] | [![][liground]][liground] |
 | **[Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)** ([source code](https://github.com/lukasmonk/lucaschessR2)) | **[Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)** ([source code](https://sourceforge.net/projects/scidvspc/)) |
 | [![][lucaschess]][lucaschess] | [![][scidvspc]][scidvspc] |
-| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) |  |
-| [![][xboard]][xboard] |  |
+| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) | **[jose](https://bitbucket.org/hrimfaxi/jose)** ([source code](https://bitbucket.org/hrimfaxi/jose/src/main))  |
+| [![][xboard]][xboard] | [![][jose]][jose] |
 
 #### Mobile
 
@@ -156,6 +156,15 @@ Engines tab > Add new > Install Stockfish
 4. Select the engine from the engine list
 
     ![lichesslocalengine_install_4](https://github.com/user-attachments/assets/9bcaccfb-9eb1-43a6-9379-c118f2ac77bf)
+
+### jose
+
+Stockfish is already bundled with jose. To enable it for play and analysis do:
+
+1. Edit > Options (F9)
+2. select the 'Engine' tab
+3. select Stockfish in the list of engines
+4. below, you can edit all the engine parameters
 
 ---
 
