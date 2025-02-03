@@ -391,7 +391,7 @@ Measured playing games of 5+0.05s, with SF 7 - 15, using the three different boo
 
 ## Branching factor of Stockfish
 
-The branching factor (bf) of Stockfish is defined here such that `nodes = bf ** rootDepth` or equivalently `bf = exp(log(nodes)/rootDepth)`. Here, this has been measured with a single search from the starting position.
+The branching factor ($`B_f`$) of Stockfish is defined such that $`\text{nodes} = B_f^{\text{rootDepth}}`$ or equivalently $`B_f = \exp\left(\frac{\log(\text{nodes})}{\text{rootDepth}}\right)`$. Here, this has been measured with a single search from the starting position.
 
 <img src="https://user-images.githubusercontent.com/4202567/209304926-ce6d0f9a-62be-4e3e-aa78-a93e4900027c.png" width="800">
 
