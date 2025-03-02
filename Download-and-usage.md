@@ -35,7 +35,7 @@ Binaries are also available on GitHub: https://github.com/official-stockfish/Sto
 
 > [!NOTE]
 > We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
-> Websites such as [Abrok](<https://abrok.eu/stockfish/>) are third parties, so we cannot guarantee the safety, reliability, and availability of those binaries because we are not responsible for them.
+> Websites such as Abrok are third parties, so we cannot guarantee the safety, reliability, and availability of those binaries because we are not responsible for them.
 
 ### Choose a binary
 
