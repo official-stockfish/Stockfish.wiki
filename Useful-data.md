@@ -15,7 +15,7 @@ Newer and older results showing the average depth for games at fishtest conditio
 
 We measure the influence of Hash on the playing strength, using games of SF15.1 at LTC (60+0.6s) and VLTC (240+2.4s) on the UHO book.
 Hash is varied between 1 and 64 MB and 256MB in powers of two, leading to as average hashfull between 100 and 950 per thousand.
-The data suggests that keeping hashfull below 30% is best to maintain strength.
+The data suggests that keeping the average hashfull below 30% is best to maintain strength.
 
 <img src="https://user-images.githubusercontent.com/4202567/207459494-5fe1c0c0-b06d-420b-8415-0ea8bfb1bac0.png" width="800">
 
