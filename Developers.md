@@ -28,7 +28,7 @@ _There's a much higher quality version of this available on our [Discord](https:
 
 https://github.com/official-stockfish/Stockfish/assets/45608332/d0323339-21f1-4d1d-aa86-183a7e10ed06
 
-_More in depth information about various compilers can be found [here](https://github.com/official-stockfish/Stockfish/wiki/Compiling-from-source#windows)._
+_More in depth information about various compilers can be found [here](Compiling-from-source#windows)._
 
 </details>
 
@@ -92,7 +92,7 @@ There are many ways to contribute to Stockfish:
 
 If you want to contribute to Stockfish directly, you can do so in a couple of ways.  
 Follow the steps described in our [Fishtest wiki](https://github.com/official-stockfish/fishtest/wiki/Creating-my-first-test) to create your first test.  
-__It is advised to first follow the [development setup](https://github.com/official-stockfish/Stockfish/wiki/Developers#stockfish-development-setup) steps for your platform__
+It is advised to first follow the [development setup](#stockfish-development-setup) steps for your platform.
 
 New commits to stockfish can mostly be categorised in 2 categories:
 
