@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > Stockfish is a [**command line program**](Stockfish-FAQ#executing-stockfish-opens-a-cmd-window). You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui).  
-> Developers should communicate with Stockfish via the [UCI protocol](https://github.com/official-stockfish/Stockfish/wiki/UCI-&-Commands#standard-commands).
+> Developers should communicate with Stockfish via the [UCI protocol](UCI-&-Commands#standard-commands).
 
 ### Get started
 
