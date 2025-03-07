@@ -16,22 +16,12 @@
 
 #### Latest release
 
-https://stockfishchess.org/download/
-
-* [Windows](https://stockfishchess.org/download/windows/)
-* [Linux](https://stockfishchess.org/download/linux/)
-* macOS
-  * [App Store](https://itunes.apple.com/us/app/stockfish/id801463932?ls=1&mt=12)
-  * `brew install stockfish`
-* [iOS](https://itunes.apple.com/us/app/smallfish-chess-for-iphone/id675049147?mt=8)
-
-Binaries are also available on GitHub: https://github.com/official-stockfish/Stockfish/releases/latest
+- https://stockfishchess.org/download/
+- https://github.com/official-stockfish/Stockfish/releases/latest
 
 #### Latest development build
 
-1. Navigate to our [releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue)
-2. Expand the Assets
-3. Download your preferred binary
+- https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue)
 
 > [!NOTE]
 > We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
@@ -43,16 +33,14 @@ In order of preference:
 1. x86-64-vnni512
 2. x86-64-vnni256
 3. x86-64-avx512
-   * AMD: Zen 4 and newer (e.g. Ryzen 9 7950X).
-4. x86-64-avxvnni
-5. x86-64-bmi2
-   * Intel: 4th Gen and newer (e.g. i7 4770K, i5 13600K).
-   * AMD: Zen 3 (e.g. Ryzen 5 5600X).
-6. x86-64-avx2
-   * AMD: Zen, Zen+, and Zen 2 (e.g. Ryzen 5 1600, Ryzen 5 3600).
-7. x86-64-sse41-popcnt
-8. x86-64
-9. x86-32
+   - AMD Zen 4+
+4. x86-64-bmi2
+   - Intel (2013+) and AMD Zen 3+
+5. x86-64-avx2
+   - Intel (2013+) and AMD (2015+)
+6. x86-64-sse41-popcnt
+   - Intel (2008+) and AMD (2011+)
+7. x86-64
 
 ---
 
