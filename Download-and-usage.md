@@ -21,7 +21,7 @@
 
 #### Latest development build
 
-- https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue)
+- https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue
 
 > [!NOTE]
 > We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
