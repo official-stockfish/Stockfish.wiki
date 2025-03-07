@@ -53,7 +53,7 @@ Longer time controls or games played with more threads will require more hash.
 60s+0.6s with 8 threads would require a hash of 64 * 8 = 512.
 
 > [!NOTE]
-> The data suggests that keeping hashfull below 30% is best to maintain strength.  
+> The data suggests that keeping the average hashfull below 30% is best to maintain strength.  
 > [More detailed results](Useful-data#elo-cost-of-small-hash) on the cost of too little hash are available.
 
 #### Analysis
