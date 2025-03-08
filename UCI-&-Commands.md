@@ -65,17 +65,29 @@ Examples:
 
 List of options:
 
-  * `Threads` `type spin default 1 min 1 max 1024`  
+  * #### `Threads`
+
+    `type spin default 1 min 1 max 1024`
+
     The number of CPU threads used for searching a position. For best performance, set this equal to the number of CPU cores available.
 
-  * `Hash` `type spin default 16 min 1 max 33554432`  
+  * #### `Hash`
+
+    `type spin default 16 min 1 max 33554432`
+
     The size of the hash table in MB. It is recommended to set Hash after setting Threads.
 
-  * `MultiPV` `type spin default 1 min 1 max 500`  
+  * #### `MultiPV`
+
+    `type spin default 1 min 1 max 500`
+
     Output the N best lines (principal variations, PVs) when searching.
     Leave at 1 for the best performance.
 
-  * `NumaPolicy` `type string default auto`  
+  * #### `NumaPolicy`
+
+    `type string default auto`
+
     Binds threads to a specific NUMA node to enhance performance on multi-CPU or multi-NUMA domain systems. Options:
        * `none` - assumes a single NUMA node, no thread binding
        * `system` - uses NUMA information available from the system and binds the threads accordingly
@@ -84,60 +96,108 @@ List of options:
        _Should be used if Stockfish doesn't utilize all threads, e.g. Windows 10 or certain GUI's like ChessBase._
        * `[[custom]]` - precisely specify the available CPUs per numa domain. ':' separates numa nodes; ',' separates cpu indices; supports "first-last" range syntax for cpu indices, for example `0-15,32-47:16-31,48-63`
 
-  * `Clear Hash` `type button`  
+  * #### `Clear Hash`
+
+    `type button`
+
     Clear the hash table.
 
-  * `Ponder` `type check default false`  
+  * #### `Ponder`
+
+    `type check default false`
+
     Let Stockfish ponder its next move while the opponent is thinking.
 
-  * `EvalFile` `type string default nn-[SHA256 first 12 digits].nnue`  
+  * #### `EvalFile`
+
+    `type string default nn-[SHA256 first 12 digits].nnue`
+
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
 
-  * `EvalFileSmall` `type string default nn-[SHA256 first 12 digits].nnue`  
+  * #### `EvalFileSmall`
+
+    `type string default nn-[SHA256 first 12 digits].nnue`
+
     Same as EvalFile.
 
-  * `UCI_Chess960` `type check default false`  
+  * #### `UCI_Chess960`
+
+    `type check default false`
+
     An option handled by your GUI. If true, Stockfish will play Chess960.
 
-  * `UCI_ShowWDL` `type check default false`  
+  * #### `UCI_ShowWDL`
+
+    `type check default false`
+
     If enabled, show approximate WDL statistics as part of the engine output.
     These WDL numbers model expected game outcomes for a given evaluation and game ply for engine self-play at fishtest LTC conditions (60+0.6s per game).
 
-  * `UCI_LimitStrength` `type check default false`  
+  * #### `UCI_LimitStrength`
+
+    `type check default false`
+
     Enable weaker play aiming for an Elo rating as set by `UCI_Elo`. This option overrides `Skill Level`.
 
-  * `UCI_Elo` `type spin default 1320 min 1320 max 3190`  
+  * #### `UCI_Elo`
+
+    `type spin default 1320 min 1320 max 3190`
+
     If `UCI_LimitStrength` is enabled, it aims for an engine strength of the given Elo.
     This Elo rating has been calibrated at a time control of 120s+1s and anchored to CCRL 40/4.
 
-  * `Skill Level` `type spin default 20 min 0 max 20`  
+  * #### `Skill Level`
+
+    `type spin default 20 min 0 max 20`
+
     Lower the `Skill Level` in order to make Stockfish play weaker (see also `UCI_LimitStrength`).
     Internally, MultiPV is enabled, and with a certain probability depending on the `Skill Level`, a weaker move will be played.
 
-  * `SyzygyPath` `type string default <empty>`  
+  * #### `SyzygyPath`
+
+    `type string default <empty>`
+
     Path to the folders/directories storing the Syzygy tablebase files. Multiple directories are to be separated by `;` on Windows and by `:` on Unix-based operating systems. Do not use spaces around the `;` or `:`.
 
     Example: `C:\tablebases\wdl345;C:\tablebases\wdl6;D:\tablebases\dtz345;D:\tablebases\dtz6`
 
     It is recommended to store .rtbw files on an SSD. There is no loss in storing the .rtbz files on a regular HDD. It is recommended to verify all md5 checksums of the downloaded tablebase files (`md5sum -c checksum.md5`) as corruption will lead to engine crashes.
 
-  * `SyzygyProbeDepth` `type spin default 1 min 1 max 100`  
+  * #### `SyzygyProbeDepth`
+
+    `type spin default 1 min 1 max 100`
+
     Minimum remaining search depth for which a position is probed. Set this option to a higher value to probe less aggressively if you experience too much slowdown (in terms of nps) due to tablebase probing.
 
-  * `Syzygy50MoveRule` `type check default true`  
+  * #### `Syzygy50MoveRule`
+
+    `type check default true`
+
     Disable to let fifty-move rule draws detected by Syzygy tablebase probes count as wins or losses. This is useful for ICCF correspondence games.
 
-  * `SyzygyProbeLimit` `type spin default 7 min 0 max 7`  
+  * #### `SyzygyProbeLimit`
+
+    `type spin default 7 min 0 max 7`
+
     Limit Syzygy tablebase probing to positions with at most this many pieces left (including kings and pawns).
 
-  * `Move Overhead` `type spin default 10 min 0 max 5000`  
+  * #### `Move Overhead`
+
+    `type spin default 10 min 0 max 5000`
+
     Assume a time delay of x ms due to network and GUI overheads. Specifying a value larger than the default is needed to avoid time losses or near instantaneous moves, in particular for time controls without increment (e.g. sudden death). The default is suitable for engine-engine matches played locally on dedicated hardware, while it needs to be increased on a loaded system, when playing over a network, or when using certain GUIs such as Arena or ChessGUI.
 
-  * `nodestime` `type spin default 0 min 0 max 10000`  
+  * #### `nodestime`
+
+    `type spin default 0 min 0 max 10000`
+
     Tells the engine to use nodes searched instead of wall time to account for elapsed time. Useful for engine testing. When this option is set, the engine is only limited by the total amount of nodes searched per game; this limit is calculated once per game. The initial time control values in milliseconds (time `time` and increment per move `inc`) are used as input values to calculate the total number of nodes per game (`totalnodes`). The increment per move `inc` is used as if it was just one move per game. The formula is `totalnodes = (time + inc * 1) * nodestime`. Suppose you specified `nodestime = 600`, and the time control per game is 300 seconds plus 3 seconds increment per move ("300+3s"), or 300000 milliseconds plus 3000 milliseconds increment per move. In that case, the maximum total number of nodes searched per game by the engine is `totalnodes = (300000 + 3000 * 1) * 600 = 181800000` (one hundred eighty-one million, eight hundred thousand) nodes, regardless of how much wall time it will actually take.
 
 
-  * `Debug Log File` `type string default`  
+  * #### `Debug Log File`
+
+    `type string default`
+
     Write all communication to and from the engine into a text file.
 
 ### `position`
@@ -406,50 +466,63 @@ There are a number of parameters that can follow this command and all will be se
 
 Parameters:
 
-  * `searchmoves <move1> .... <movei>`  
+  * #### `searchmoves <move1> .... <movei>`
+
     Restrict search to these moves only.  
     Example: After `position startpos` and `go infinite searchmoves e2e4 d2d4` the engine will only search the two moves e2e4 and d2d4 in the initial position.
 
-  * `ponder`  
+  * #### `ponder`
+
     Start searching in pondering mode. It won't exit the search in ponder mode, even if it's mate!  
     This means that the last move sent in in the position string is the ponder move.  
     The engine can do what it wants to do, but after a `ponderhit` command it will execute the suggested move to ponder on.  
     This means that the ponder move sent by the GUI can be interpreted as a recommendation about which move to ponder.  
     However, if the engine decides to ponder on a different move, it won't display any mainlines as they are likely to be misinterpreted by the GUI because the GUI expects the engine to ponder on the suggested move.
 
-  * `wtime <x>`  
+  * #### `wtime <x>`
+
     Tell the engine that White has x ms left on the clock.
 
-  * `btime <x>`  
+  * #### `btime <x>`
+
     Tell the engine that Black has x ms left on the clock.
 
-  * `winc <x>`  
+  * #### `winc <x>`
+
     Tell the engine that White's increment per move in ms if x > 0.
 
-  * `binc <x>`  
+  * #### `binc <x>`
+
     Tell the engine that Black's increment per move in ms if x > 0.
 
-  * `movestogo <x>`  
+  * #### `movestogo <x>`
+
     Tell the engine that there are x moves to the next time control  
     _Note: this will only be sent if x > 0, if you don't get this and get the wtime and btime it's sudden death._
 
-  * `depth <x>`  
+  * #### `depth <x>`
+
     Stop the search when depth x has been reached.
 
-  * `nodes <x>`  
+  * #### `nodes <x>`
+
     Stop the search when approximately x number of nodes have been reached.
 
-  * `mate <x>`  
+  * #### `mate <x>`
+
     Stop the search when/if a mate in x or less moves is found.  
     It will stop if the side to move is mating and since Stockfish 17 when getting mated too.
 
-  * `movetime <x>`  
+  * #### `movetime <x>`
+
     Stop the search when approximately x ms have passed.
 
-  * `infinite`  
+  * #### `infinite`
+
     Search until the `stop` command is given. Stockfish won't exit the search without being told so in this mode!
 
-  * `perft <x>`  
+  * #### `perft <x>`
+
     A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
 
 ### `stop`
