@@ -742,6 +742,11 @@ Nodes/second               : 13641410
 
 </details>
 
+| Parameter | Default       |
+|-----------|:-------------:|
+| `threads` | all           |
+| `hash`    | threads * 128 |
+| `runtime` | 150           |
 
 ### `d`
 
