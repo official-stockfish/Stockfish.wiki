@@ -701,7 +701,7 @@ The bench command may also be used in the command line when executing Stockfish.
 ### `speedtest`
 
 > [!NOTE]  
-> This command is currently not available in any major or minor release. It is only available in [pre-releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue) since [3ac75cd (2024-09-28)](https://github.com/official-stockfish/Stockfish/commit/3ac75cd27d914da29280163c9d391bbca414d766).
+> In official releases this command is only available since Stockfish 17.1.
 
 Measures the speed of the computer with a realistic and stable hardware benchmark. By default, Stockfish will run on all available threads, using a reasonable hash, on a number of positions that represent at typical game. The output is the achieved Nodes/second. 
 
