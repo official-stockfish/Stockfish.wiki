@@ -40,7 +40,7 @@ Different versions of Stockfish will play at different nps, for example, if the 
 
 To measure the speed of several builds of Stockfish, use one of these applications:
 * All OS:
-  * [hyperfine](https://github.com/sharkdp/hyperfine)
+  * [hyperfine](https://github.com/sharkdp/hyperfine)  
     `hyperfine --warmup 3 "./stockfish speedtest 1 128 10" "./stockfish speedtest 1 128 10"`
     ```
     Benchmark 1: ./stockfish speedtest 1 128 10
