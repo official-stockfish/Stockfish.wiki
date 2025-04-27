@@ -44,6 +44,7 @@ Current Testing Criteria
 | 2025&#8209;03&#8209;29 | [master][290325-master] vs [Stockfish 17]<br><sub>`Bench: 2030154`<br>Silence "may be used uninitialized" GCC warning<br>[\[differences\]][290325-dif] `225`</sub> | Elo: [20.35][290325-elo1] ±1.3<br><sub>Ptnml:&nbsp;30,&nbsp;4520,&nbsp;17407,&nbsp;7996,&nbsp;47<br>nElo: 44.68 ±2.8<br>PairsRatio: 1.77<br>[\[raw statistics\]][290325-raw1]</sub> | Elo: [18.74][290325-elo8] ±1.2<br><sub>Ptnml:&nbsp;2,&nbsp;3650,&nbsp;19472,&nbsp;6864,&nbsp;12<br>nElo: 45.37 ±2.8<br>PairsRatio: 1.88<br>[\[raw statistics\]][290325-raw8]</sub>
 | 2025&#8209;03&#8209;30 | [Stockfish 17.1] [[[https://stockfishchess.org/images/logo/icon_128x128.png\|width=20px]]][SF171RN]<br><sub>`Bench: 2030154`<br>[\[differences\]][300325-dif] `226`</sub> |  |  |  |
 | 2025&#8209;04&#8209;18 | [master][180425-master] vs [Stockfish 17]<br><sub>`Bench: 1715901`<br>Skip 5th continuation history<br>[\[differences\]][180425-dif] `251`</sub> | Elo: [23.32][180425-elo1] ±1.3<br><sub>Ptnml:&nbsp;22,&nbsp;4433,&nbsp;17100,&nbsp;8392,&nbsp;53<br>nElo: 50.84 ±2.8<br>PairsRatio: 1.90<br>[\[raw statistics\]][180425-raw1]</sub> | Elo: [19.67][180425-elo8] ±1.2<br><sub>Ptnml:&nbsp;3,&nbsp;3620,&nbsp;19363,&nbsp;7008,&nbsp;6<br>nElo: 47.48 ±2.8<br>PairsRatio: 1.94<br>[\[raw statistics\]][180425-raw8]</sub>
+| 2025&#8209;04&#8209;26 | [master][260425-master] vs [Stockfish 17]<br><sub>`Bench: 1585741`<br>Allow some nodes to spawn even deeper lmr searches<br>[\[differences\]][260425-dif] `268`</sub> | Elo: [20.35][260425-elo1] ±1.3<br><sub>Ptnml:&nbsp;19,&nbsp;4565,&nbsp;17344,&nbsp;8030,&nbsp;42<br>nElo: 44.67 ±2.8<br>PairsRatio: 1.76<br>[\[raw statistics\]][260425-raw1]</sub> | Elo: [20.06][260425-elo8] ±1.2<br><sub>Ptnml:&nbsp;2,&nbsp;3572,&nbsp;19398,&nbsp;7019,&nbsp;9<br>nElo: 48.52 ±2.8<br>PairsRatio: 1.97<br>[\[raw statistics\]][260425-raw8]</sub>
 </div>
 
 ---
@@ -2043,6 +2044,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [180425-master]:  https://github.com/official-stockfish/Stockfish/commit/3d18ad719b2e7103e27936561f8276fbed9a354b
 [180425-raw1]:    https://tests.stockfishchess.org/tests/stats/680246cbcd501869c669813e
 [180425-raw8]:    https://tests.stockfishchess.org/tests/stats/680246cfcd501869c6698140
+[260425-dif]:     https://github.com/official-stockfish/Stockfish/compare/e0bfc4b69b...27428a61c2
+[260425-elo1]:    https://tests.stockfishchess.org/tests/view/680d45ef3629b02d74b1570e
+[260425-elo8]:    https://tests.stockfishchess.org/tests/view/680d45fc3629b02d74b15710
+[260425-master]:  https://github.com/official-stockfish/Stockfish/commit/27428a61c2fb6fd1ff1f8f0e88746e0680771730
+[260425-raw1]:    https://tests.stockfishchess.org/tests/stats/680d45ef3629b02d74b1570e
+[260425-raw8]:    https://tests.stockfishchess.org/tests/stats/680d45fc3629b02d74b15710
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
