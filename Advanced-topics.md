@@ -40,21 +40,6 @@ Different versions of Stockfish will play at different nps, for example, if the 
 
 To measure the speed of several builds of Stockfish, use one of these applications:
 * All OS:
-  * [hyperfine](https://github.com/sharkdp/hyperfine)  
-    `hyperfine --warmup 3 "./stockfish speedtest 1 128 10" "./stockfish speedtest 1 128 10"`
-    ```
-    Benchmark 1: ./stockfish speedtest 1 128 10
-      Time (mean ± σ):     10.447 s ±  0.010 s    [User: 11.112 s, System: 0.054 s]
-      Range (min … max):   10.434 s … 10.470 s    10 runs
-
-    Benchmark 2: ./stockfish_patch speedtest 1 128 10
-      Time (mean ± σ):     10.446 s ±  0.007 s    [User: 11.106 s, System: 0.050 s]
-      Range (min … max):   10.437 s … 10.459 s    10 runs
-
-    Summary
-      './stockfish speedtest 1 128 10' ran
-        1.00 ± 0.00 times faster than './stockfish_patch speedtest 1 128 10'
-    ```
   * [pyshbench](https://github.com/hazzl/pyshbench): Latest release [pyshbench](https://github.com/hazzl/pyshbench/archive/master.zip)
   * bash script `bench_parallel.sh` (run `bash bench_parallel.sh` for the help)  
     it might be that you have to install gawk as well on your system to not get syntax errors.
