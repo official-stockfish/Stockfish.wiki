@@ -89,7 +89,7 @@ make -j profile-build
 make -j profile-build ARCH=x86-64-bmi2
 ```
 ```bash
-make -j profile-build ARCH=x86-64-bmi2 COMP=gcc COMPCXX=g++-9.0
+make -j profile-build ARCH=x86-64-bmi2 COMP=gcc COMPCXX=g++-14.0
 ```
 ```bash
 make -j build ARCH=x86-64-ssse3 COMP=clang
