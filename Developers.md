@@ -17,7 +17,7 @@ In the `URTC64` Shell run:
 
 #### clang-format
 
-Download [LLVM 18](https://github.com/llvm/llvm-project/releases/download/llvmorg-18.1.8/LLVM-18.1.8-win64.exe)
+Download [LLVM 20](https://github.com/llvm/llvm-project/releases/download/llvmorg-20.1.5/LLVM-20.1.5-win64.exe)
 
 Run the executable and in the installer choose:
 `Add LLVM to the system PATH for current user`
@@ -48,8 +48,9 @@ sudo apt install build-essential git
 
 #### clang-format
 
+From your normal package manager or through the install script found at https://apt.llvm.org/.
 ```bash
-sudo apt install clang-format-18
+sudo apt install clang-format-20
 ```
 
 </details>
@@ -71,7 +72,7 @@ sudo xcode-select --install
 #### clang-format
 
 ```bash
-brew install clang-format@17
+brew install clang-format@20
 ```
 
 </details>
