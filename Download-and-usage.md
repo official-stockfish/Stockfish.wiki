@@ -63,7 +63,7 @@ A chess graphical user interface allows you to interact with the engine in a use
 | [![][chessx]][chessx] | [![][liground]][liground] |
 | **[Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)** ([source code](https://github.com/lukasmonk/lucaschessR2)) | **[Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)** ([source code](https://sourceforge.net/projects/scidvspc/)) |
 | [![][lucaschess]][lucaschess] | [![][scidvspc]][scidvspc] |
-| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) | **[jose](https://bitbucket.org/hrimfaxi/jose)** ([source code](https://bitbucket.org/hrimfaxi/jose/src/main)) <br>[How to install Stockfish](#jose)  |
+| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) | **[jose](https://peteschaefer.github.io/jose/)** ([source code](https://github.com/peteschaefer/jose)) <br>[How to install Stockfish](#jose)  |
 | [![][xboard]][xboard] | ![jose](https://hrimfaxi.bitbucket.io/jose/images/shots/shot01.png) |
 
 
