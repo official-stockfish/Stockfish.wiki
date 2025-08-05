@@ -164,3 +164,17 @@ But then there is also a thing called "**extensions**" which is more or less the
 With all of this, instead of a search tree that is strictly cut off at this "depth", you have **most of the branches ending really early and a lot of branches searched deeper** than the given "depth". Stockfish is the most aggressive engine in both pruning and extensions, so its search tree looks nothing like what you usually see on [Wikipedia](https://en.wikipedia.org/wiki/Minimax).
 
 Coming back to how much Stockfish prunes, there is some data [here](Useful-data#branching-factor-of-stockfish). The branching factor indicates how many moves you calculate on average per depth increase, calculated as $nodes^{\frac{1}{depth}}$. Stockfish 15.1 with higher depths goes all the way down to 1.5, so at depth 50 considers approximately 1.5 moves per ply from the full 20-30-40 moves we usually have. And this is why it [misses some short mates up to high depths](https://www.reddit.com/r/chess/comments/1028i0e/stockfishs_search_tree_trying_to_find_a_mate_in_2/) while vanilla minimax would have found them at lower ones. It just throws away 90%+ of the moves.
+
+## Stockfish is slower than expected
+
+Modern PCs (especially with Intel 12th Gen+ CPUs) have a mix of fast "Performance-cores" and slower "Efficiency-cores". Sometimes, your operating system can mistakenly run Stockfish on the slower E-cores, which significantly reduces the engine speed.
+
+You can often resolve this with a **temporary** fix by manually telling the Operating System to prioritize Stockfish.  
+You may need to do this each time you start a new Stockfish session, as the setting is not permanent.
+
+On Windows:
+1.  Start Stockfish (e.g., run the executable or begin analysis in your chess GUI).
+2.  Open **Task Manager** (press `Ctrl` + `Shift` + `Esc`).
+3.  Click on the **"Details"** tab.
+4.  Find Stockfish in the list, right-click on it.
+5.  Go to **Set priority** and choose **"Above Normal"**.
