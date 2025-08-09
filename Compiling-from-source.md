@@ -18,6 +18,7 @@ clean                   > Clean up
 
 ```
 native                  > select the best architecture for the host processor (default)
+x86-64-avx512icl        > x86 64-bit with minimum avx512 support of Intel Ice Lake or AMD Zen 4
 x86-64-vnni512          > x86 64-bit with vnni 512bit support
 x86-64-vnni256          > x86 64-bit with vnni 512bit support, limit operands to 256bit wide
 x86-64-avx512           > x86 64-bit with avx512 support
