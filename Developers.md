@@ -213,7 +213,7 @@ That is not possible. You will have to write your own logic to create such a fea
 
 > I want to get an evaluation of the current position.
 
-In order to get an accurate evaluation of the current position, you need to use the UCI [`go`](UCI-&-Commands#go) command with a specified limit (e.g., time, depth, nodes).
+In order to get an accurate evaluation of the current position, you need to use the UCI [`go`](UCI-&-Commands#go) command with a specified limit (e.g., time, depth, nodes).  
 An [`eval`](UCI-&-Commands#eval) command is available, but it only provides a static and very rough evaluation of the position without any search involved and is not recommended for most use cases.
 
 ### Terms of use
