@@ -83,7 +83,7 @@ _More in depth information about various compilers can be found [here](Compiling
 ##### Installing a compiler
 
 On Unix-like systems you will most likely have all the tools installed,  
-which are required to build Stockfish. Expect `clang-format` which we use to format our codebase.
+which are required to build Stockfish.  Except `clang-format` which we use to format our codebase.
 
 ```bash
 sudo apt install build-essential git
