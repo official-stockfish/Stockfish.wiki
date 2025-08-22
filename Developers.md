@@ -6,7 +6,6 @@ Nowadays most development talk takes place on [Discord](https://discord.gg/GWDRS
 There are many ways to contribute to Stockfish:
 
 - [Stockfish](#stockfish) (C++)
-- [Fishtest](#fishtest) (Python)
 - [nnue-pytorch](#nnue-pytorch) (C++ and Python)
 - [Donating hardware](#donating-hardware)
 
@@ -18,16 +17,8 @@ It is advised to first follow the [development setup](#stockfish-development-set
 
 New commits to stockfish can mostly be categorised in 2 categories:
 
-#### Non functional changes
-
-These are changes that don't change the search behaviour and can be directly
-submitted as pull requests.
-
-#### Functional changes
-
-These change the search behaviour and lead to a different search tree.  
-Every functional patch (commit) has to be verified by
-[Fishtest](https://tests.stockfishchess.org/tests), our testing framework.
+- **Non functional** changes: These are changes that **don't change the search behaviour** and can be directly submitted as pull requests.
+- **Functional** changes: These **change the search behaviour** and lead to a different search tree. Every functional patch **has to be verified by [Fishtest](https://tests.stockfishchess.org/tests)**, our testing framework.
 
 ### NNUE Pytorch
 
