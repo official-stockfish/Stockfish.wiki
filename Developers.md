@@ -41,6 +41,8 @@ You can donate your hardware resources by installing the [Fishtest Worker](https
 
 ### Stockfish Development Setup
 
+This section provides instructions for setting up your environment to develop and compile Stockfish on different operating systems.
+
 #### Windows
 
 <details>
