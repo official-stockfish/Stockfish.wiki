@@ -190,18 +190,20 @@ exit 0
 
 ## Using Stockfish in your own project
 
-First of all, you should **read our [Terms of Use](#terms-of-use)** and follow them carefully.
-
-Stockfish is a UCI chess engine, but what does that mean? It means that Stockfish follows the UCI protocol, which you find explained [here](https://backscattering.de/chess/uci/) in great detail. This is the usual way of communicating with Stockfish, so you do not need to write any C++!
-
-Your next step is probably gonna be researching how you can open an executable in your programming language. You will need to write to `stdin` and listen to `stdout`, that is where Stockfish's output will end up.
+1. **Review the Terms of Use:** First and foremost, you should **read our [Terms of Use](#terms-of-use)** and adhere to them carefully.
+2. **Understand the UCI Protocol:** Stockfish is a UCI chess engine, meaning it communicates via the Universal Chess Interface (UCI) protocol. You can find a detailed explanation of this protocol [here](https://backscattering.de/chess/uci/). Basic demonstrations the available commands are also available in [UCI & Commands](UCI-&-Commands).
+3. **Implement Process Communication:** Your application will need to interact with the Stockfish executable. This typically involves:
+   - Opening the Stockfish executable.
+   - Writing commands to its `stdin`.
+   - Listening for Stockfish's output, which will appear on its `stdout`.
 
 ### Examples
 
-- Python: https://python-chess.readthedocs.io/en/latest/engine.html
-- NodeJS: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program.
-- C++: [Boost.Process](https://www.boost.org/doc/libs/1_64_0/doc/html/process.html) can be used for easy process communication.
-- Rust: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
+- **NodeJS**: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program.
+  - Basic example of using Stockfish on the web: https://github.com/Disservin/html-js-stockfish
+- **Python**: https://python-chess.readthedocs.io/en/latest/engine.html
+- **C++**: [Boost.Process](https://www.boost.org/doc/libs/1_64_0/doc/html/process.html) can be used for easy process communication.
+- **Rust**: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
 
 ### Limitations
 
@@ -211,13 +213,8 @@ That is not possible. You will have to write your own logic to create such a fea
 
 > I want to get an evaluation of the current position.
 
-While Stockfish has an [`eval`](UCI-&-Commands#eval) command, it only statically evaluates positions without performing any search. A more precise evaluation is available after you use the [`go`](UCI-&-Commands#go) command together with a specified limit.
-
-### Other resources
-
-- [UCI & Commands](UCI-&-Commands)
-- [Advanced topics](Advanced-topics)
-- [Useful data](Useful-data)
+In order to get an accurate evaluation of the current position, you need to use the UCI [`go`](UCI-&-Commands#go) command with a specified limit (e.g., time, depth, nodes).
+An [`eval`](UCI-&-Commands#eval) command is available, but it only provides a static and very rough evaluation of the position without any search involved and is not recommended for most use cases.
 
 ### Terms of use
 
