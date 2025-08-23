@@ -182,7 +182,7 @@ exit 0
 ## Using Stockfish in your own project
 
 1. **Review the Terms of Use:** First and foremost, you should **read our [Terms of Use](#terms-of-use)** and adhere to them carefully.
-2. **Understand the UCI Protocol:** Stockfish is a UCI chess engine, meaning it communicates via the Universal Chess Interface (UCI) protocol. You can find a detailed explanation of this protocol [here](https://backscattering.de/chess/uci/). Basic demonstrations the available commands are also available in [UCI & Commands](UCI-&-Commands).
+2. **Understand the UCI Protocol:** Stockfish is a UCI chess engine, meaning it communicates via the Universal Chess Interface (UCI) protocol. You can find a detailed explanation of this protocol [here](https://backscattering.de/chess/uci/). Basic demonstrations of the available commands are available in [UCI & Commands](UCI-&-Commands).
 3. **Implement Process Communication:** Your application will need to interact with the Stockfish executable. This typically involves:
    - Opening the Stockfish executable.
    - Writing commands to its `stdin`.
