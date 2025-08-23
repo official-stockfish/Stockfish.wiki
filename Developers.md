@@ -192,7 +192,7 @@ exit 0
 
 - **NodeJS**: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program.
   - Basic example of using Stockfish on the web: https://github.com/Disservin/html-js-stockfish
-- **Python**: https://python-chess.readthedocs.io/en/latest/engine.html
+- **Python**: Use python-chess (`pip install chess`): https://python-chess.readthedocs.io/en/latest/engine.html
 - **C++**: [Boost.Process](https://www.boost.org/doc/libs/1_64_0/doc/html/process.html) can be used for easy process communication.
 - **Rust**: Examine the documentation on [how to spawn a Command](https://doc.rust-lang.org/std/process/struct.Command.html).
 
