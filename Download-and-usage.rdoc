@@ -1,9 +1,4 @@
-##12467
-
-((*Jo
-<img width="1536" height="1024" alt="file_00000000e34861f6835ec698f64bf08c" src="https://github.com/user-attachments/assets/1d487c54-0b19-4548-832c-bd00e4826b35" />
-Jo&PiLta
-*))## Download Stockfish
+## Download Stockfish
 
 > [!NOTE]
 > Stockfish is a [**command line program**](Stockfish-FAQ#executing-stockfish-opens-a-cmd-window). You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui).  
