@@ -105,7 +105,9 @@ Stockfish does not provide move annotations such as blunders or brilliants, it o
 
 ## Why is Stockfish regressing?
 
-Sometimes, Elo gain may seem to be decreasing over time in [regression tests](Regression-Tests), but this does not necessarily mean that Stockfish is regressing. Regression tests don't provide an exact number for Elo gain, instead, they return a range dictated by an error bound (usually displayed next to the Elo) where the true Elo likely lies on. As long as the error bounds overlap, there is a substantial likelihood that Stockfish did not regress, even if the amount of Elo gain decreased between regression tests.
+Sometimes Elo gain in [regression tests](Regression-Tests) appears to decrease over time, but that does not necessarily mean Stockfish has regressed. Regression tests report an estimated Elo plus an error bound (shown next to the Elo); the true Elo is likely somewhere within that range. If successive tests' error bounds overlap, the difference in reported Elo is not statistically significant and a real regression is unlikely.
+
+If a reported decrease lies outside those error bounds, meaning the ranges do not overlap and the drop is statistically significant, maintainers will investigate to identify possible causes such recent code changes. If a real regression is confirmed, they may revert the change or apply a fix and rerun the tests.
 
 ## Stockfish crashed
 
