@@ -35,7 +35,7 @@ In order of preference:
    - AMD: Ryzen 7000 series (Zen 4) and newer.
 2. `x86-64-vnni512`
 3. `x86-64-avx512`
-   - Intel: Skylake-X and Cascade Lake-X (Core i9 X-series).
+   - Intel: Core i9 X-series (Skylake-X and Cascade Lake-X).
 4. `x86-64-avxvnni`
    - Intel: 12th Gen Core (Alder Lake) and newer.
 5. `x86-64-bmi2`
