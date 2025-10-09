@@ -119,33 +119,11 @@ The CMD window allows you to input various commands and receive corresponding ou
 
 ## What is depth?
 
-First, we need to understand how minimax search works. We will go with the vanilla one because explaining what Alpha-beta is does not do much.
+In technical terms, 'depth' is the counter of the [iterative deepening](Terminology#iterative-deepening) loop at the root of the game tree. In practical terms, 'depth' is how far a chess engine searches in half-moves, or 'plies'. In a pure minimax search (a search method where the engine assumes the opponent always makes the best move), you fully explore every line up to that depth, so a mate-in-5 requires depth 10. However, real chess engines don't do pure minimax searches; they prune, reduce, and extend branches to manage the huge branching factor (the number of possible moves from a given position).
 
-### Minimax
+Pruning cuts away branches that look unpromising so they aren't searched at all. Reductions shrink the search depth of low-priority branches (still searched, but more shallow). Extensions do the opposite: they search important branches (checks, captures, tactical lines) deeper than the current iteration. Because of these techniques, an engine's tree is not uniformly cut off at a single depth; most lines end earlier, some go deeper.
 
-**Each player tries to maximize the score in their favor**. White wants the evaluation to be as positive as it can, and Black as negative as it can - we do this all the time when we play chess. Search works in a similar way - you explore your moves, explore the opponent's replies, assign a value called evaluation to each resulting board position (which is not precise but tries to be), and find a sequence where White plays some move that has the maximum evaluation for the best opponent's reply.
-
-Then you search one ply (half-move) deeper - exploring your reply to the last opponent's replies. This process is called iterative deepening - you explore a position up to depth 1, then to depth 2, then to depth 3, and so on - you deepen your search with each iteration and this is why it is called this way.
-
-So, for now, "depth" is a perfect thing - it means you fully calculated the search tree up to this "depth" and you know everything that can happen within it. For a mate in 5, you will need depth 9 to see it (because depth is written in half-moves). But chess has a lot of possible moves, 20 from the starting position and usually many more from any middlegame position. Even if you can evaluate millions of positions per second as engines like Stockfish do, you will still hit a wall in what depths you can realistically reach, and it would not be that high - depth 8, maybe 10.
-
-### Pruning
-
-How to combat this? With a thing called pruning. Pruning splits into quite a lot of different heuristics, but they mostly serve one purpose - **remove branches in search that do not look too desirable**, to re-explore them later when iterative deepening depth goes higher. So this is where "depth" starts to mean less - because you do not search the entire game tree and modern engines prune large percentages of branches.
-
-### Reductions
-
-Another way we combat this is with reductions, techniques to reduce the depth of a certain position. While pruning results in the complete elimination of a branch, a reduction merely reduces its size. We often use these on positions that are not too desirable, but we give them the benefit of the doubt and search them at a shallow depth to confirm whether they were desirable or not. An advantage over pruning is that it allows us to double-check positions to avoid missing winning tactics while reducing the game tree. 
-
-### Extensions
-
-But then there is also a thing called "**extensions**" which is more or less the opposite of reductions. With extensions, you start by **searching "important" branches deeper** (for example, checks) than what is needed to complete the iterative deepening iteration.
-
-### Conclusion
-
-With all of this, instead of a search tree that is strictly cut off at this "depth", you have **most of the branches ending really early and a lot of branches searched deeper** than the given "depth". Stockfish is the most aggressive engine in both pruning and extensions, so its search tree looks nothing like what you usually see on [Wikipedia](https://en.wikipedia.org/wiki/Minimax).
-
-Coming back to how much Stockfish prunes, there is some data [here](Useful-data#branching-factor-of-stockfish). The branching factor indicates how many moves you calculate on average per depth increase, calculated as $nodes^{\frac{1}{depth}}$. Stockfish 15.1 with higher depths goes all the way down to 1.5, so at depth 50 considers approximately 1.5 moves per ply from the full 20-30-40 moves we usually have. And this is why it [misses some short mates up to high depths](https://www.reddit.com/r/chess/comments/1028i0e/stockfishs_search_tree_trying_to_find_a_mate_in_2/) while vanilla minimax would have found them at lower ones. It just throws away 90%+ of the moves.
+In practice, a reported 'depth' is a useful guide but not a strict guarantee that you've examined every move to that ply. Aggressive pruning (as in Stockfish) can drastically reduce the effective branching factor, allowing deeper searches in less time, significantly improving strength but at the cost of potentially missing moves that would have been found in a full minimax search to that depth.
 
 ## Stockfish is slower than expected
 
