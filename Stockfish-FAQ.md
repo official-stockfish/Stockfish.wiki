@@ -91,9 +91,9 @@ If a reported decrease lies outside those error bounds, meaning the ranges do no
 
 ## Stockfish crashed
 
-Stockfish may crash if fed incorrect fens, or fens with illegal positions. Full validation code is complex to write, and within the UCI protocol, there is no established mechanism to communicate such an error back to the GUI. Therefore Stockfish is written with the expectation that the input fen is correct.
+Stockfish may crash if fed incorrect FENs, or FENs with illegal positions. Full validation code is complex to write, and within the UCI protocol, there is no established mechanism to communicate such an error back to the GUI. Therefore, Stockfish is written with the expectation that the input FEN is correct.
 
-On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish or any other engine, then by all means report it to that GUI's developers.
+On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish, or any other engine, then by all means, report it to that GUI's developers.
 
 ## Does Stockfish support chess variants?
 
