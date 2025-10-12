@@ -125,6 +125,22 @@ Pruning cuts away branches that look unpromising so they aren't searched at all.
 
 In practice, a reported 'depth' is a useful guide but not a strict guarantee that you've examined every move to that ply. Aggressive pruning (as in Stockfish) can drastically reduce the effective branching factor, allowing deeper searches in less time, significantly improving strength but at the cost of potentially missing moves that would have been found in a full minimax search to that depth.
 
+## How do Skill Level and UCI_Elo work
+
+`Skill Level` and `UCI_Elo` make Stockfish play weaker by intentionally choosing suboptimal moves.
+
+`UCI_Elo` only applies when `UCI_LimitStrength` is enabled (`true`).  
+`UCI_Elo` takes precedence over `Skill Level` if both are set.  
+If `UCI_Elo` is set, the engine converts internally into a `Skill Level`.  
+
+### How does Stockfish choose a weak move?
+
+Stockfish first identifies at least 4 candidate moves, which can be increased using the `MultiPV` UCI option. To play weakly, it uses a statistical rule that applies a randomized bias to the scores of the slightly worse moves among these candidates. The lower the set `Skill Level`, the bigger this random boost is, making it highly probable that the engine bypasses the truly best move and selects a suboptimal choice instead.
+
+### When is the weak move selected?
+
+The engine picks the suboptimal move during search at `depth = 1 + int(Skill Level)` (so level 0 => depth 1, level 10 => depth 11, etc.).
+
 ## Stockfish is slower than expected
 
 Modern PCs (especially with Intel 12th Gen+ CPUs) have a mix of fast "Performance-cores" and slower "Efficiency-cores". Sometimes, your operating system can mistakenly run Stockfish on the slower E-cores, which significantly reduces the engine speed.
