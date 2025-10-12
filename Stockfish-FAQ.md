@@ -131,7 +131,7 @@ In practice, a reported 'depth' is a useful guide but not a strict guarantee tha
 
 `UCI_Elo` only applies when `UCI_LimitStrength` is enabled (`true`).  
 `UCI_Elo` takes precedence over `Skill Level` if both are set.  
-If `UCI_Elo` is set, the engine converts internally into a `Skill Level`.  
+If `UCI_Elo` is set, the engine converts the given value internally into a `Skill Level`.  
 
 ### How does Stockfish choose a weak move?
 
