@@ -634,22 +634,32 @@ The engine will continue searching but switch from pondering to normal search.
 
 ### `bench`
 
-This runs a standard search benchmark on a pre-selected assortment of positions. It prints the total combined nodes searched, as well as time taken. This command serves two primary purposes:
+> [!NOTE]
+> * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
+> * The `[file path]` may contain **one or more positions**, each on a separate line.
 
-* it can be used as a basic nodes-per-second speed benchmark
+This runs a standard search benchmark on a pre-selected assortment of positions. It prints the total combined nodes searched, as well as time taken.
 
-* the total number of nodes searched can be used as a "signature" or "fingerprint" of the exact search algorithm version in the binary
+This command serves two primary purposes:
 
-The main utility of the nodecount signature is to ensure that, when testing possible new patches on Fishtest, the author and workers are working on the exact same code. It also can be used to verify which version or release you have locally. Each functional commit in the Stockfish commit history includes a standardized nodecount signature. (For example, the nodecount signature of [Stockfish 15](https://github.com/official-stockfish/Stockfish/commit/e6e324eb28fd49c1fc44b3b65784f85a773ec61c) is 8129754.)
-
-There are several parameters which can be used to tweak exactly what sort of benchmark is run:
+* The total number of nodes searched with default parameters can be used as a "signature" or "fingerprint" of the exact search algorithm version in the binary being used. The main utility of the nodecount signature is to ensure that, when testing possible new patches on Fishtest, the author and workers are working on the exact same code. It also can be used to verify which version or release you have locally although the commit hash is a more direct way to do this.
+* It can be used as a basic nodes-per-second speed benchmark, although we recommend using the [`speedtest` command](#speedtest) instead.
 
 Usage: `bench [ttSize] [threads] [limit] [fenFile] [limitType]`
 
 The standardized nodecount signature of a version is obtained using all default parameters.
+Each functional commit in the Stockfish commit history includes a standardized nodecount signature. For example, the nodecount signature of [Stockfish 15](https://github.com/official-stockfish/Stockfish/commit/e6e324eb28fd49c1fc44b3b65784f85a773ec61c) is `8129754`.
+
+| Parameter   |  Default  | Values                                                    | Meaning                          |
+|-------------|:---------:|-----------------------------------------------------------|----------------------------------|
+| `ttSize`    |    `16`   |                                                           | Hash value                       |
+| `threads`   |    `1`    |                                                           | Number of threads                |
+| `limit`     |    `13`   |                                                           | The limit of `limitType`         |
+| `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
+| `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
 
 <details>
-  <summary>Example</summary>
+  <summary>Basic example of usage</summary>
 
   ```
   > position startpos
@@ -667,10 +677,8 @@ The standardized nodecount signature of a version is obtained using all default 
   ```
 </details>
 
-The bench command may also be used in the command line when executing Stockfish.
-
 <details>
-  <summary>Examples</summary>
+  <summary>The bench command may also be used in the command line when executing Stockfish.</summary>
 
   ```
   ./stockfish bench
@@ -686,17 +694,44 @@ The bench command may also be used in the command line when executing Stockfish.
   ```
 </details>
 
-| Parameter   |  Default  | Values                                                    | Meaning                          |
-|-------------|:---------:|-----------------------------------------------------------|----------------------------------|
-| `ttSize`    |    `16`   |                                                           | Hash value                       |
-| `threads`   |    `1`    |                                                           | Number of threads                |
-| `limit`     |    `13`   |                                                           | The limit of `limitType`         |
-| `fenFile`   | `default` | `default`, `current` or `[file path]`                     | The positions used for the bench |
-| `limitType` |  `depth`  | A [go parameter](#go) (e.g. `depth` or `nodes`) or `eval` | The type of limit                |
+<details>
+  <summary>You can use the bench command to measure the speed of perft</summary>
 
-> [!NOTE]
-> * **String parameters are case-sensitive**. In case of invalid values of string parameters, the error is not given, and the behavior is undefined (the program does not fall back to a default value).
-> * The `[file path]` may contain **one or more positions**, each on a separate line.
+  ```
+  > position startpos
+  > bench 16 1 5 current perft
+
+  Position: 1/1 (rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1)
+  a2a3: 181046
+  b2b3: 215255
+  c2c3: 222861
+  d2d3: 328511
+  e2e3: 402988
+  f2f3: 178889
+  g2g3: 217210
+  h2h3: 181044
+  a2a4: 217832
+  b2b4: 216145
+  c2c4: 240082
+  d2d4: 361790
+  e2e4: 405385
+  f2f4: 198473
+  g2g4: 214048
+  h2h4: 218829
+  b1a3: 198572
+  b1c3: 234656
+  g1f3: 233491
+  g1h3: 198502
+
+  Nodes searched: 4865609
+
+
+  ===========================
+  Total time (ms) : 40
+  Nodes searched  : 4865609
+  Nodes/second    : 121640225
+  ```
+</details>
 
 ### `speedtest`
 
@@ -705,10 +740,9 @@ The bench command may also be used in the command line when executing Stockfish.
 
 Measures the speed of the computer with a realistic and stable hardware benchmark. By default, Stockfish will run on all available threads, using a reasonable hash, on a number of positions that represent at typical game. The output is the achieved Nodes/second. 
 
-The simplest and intended usage is:
-`./stockfish speedtest`
+The simplest and intended usage is: `./stockfish speedtest`
 
-The advanced usage is `speedtest [threads] [hash (MiB)] [runtime (s)]`
+Usage: `speedtest [threads] [hash (MiB)] [runtime (s)]`
 
 <details>
  <summary>Example with output</summary>
