@@ -1,3 +1,18 @@
+# Frequently Asked Questions
+
+- [Interpretation of the Stockfish evaluation](#interpretation-of-the-stockfish-evaluation)
+- [Optimal settings](#optimal-settings)
+- [The Elo rating of Stockfish](#the-elo-rating-of-stockfish)
+- [Move annotations](#move-annotations)
+- [Why is Stockfish regressing?](#why-is-stockfish-regressing)
+- [Stockfish crashed](#stockfish-crashed)
+- [Does Stockfish support chess variants?](#does-stockfish-support-chess-variants)
+- [Can Stockfish use my GPU?](#can-stockfish-use-my-gpu)
+- [Executing Stockfish opens a CMD window](#executing-stockfish-opens-a-cmd-window)
+- [What is depth?](#what-is-depth)
+- [How do Skill Level and UCI\_Elo work](#how-do-skill-level-and-uci_elo-work)
+- [Stockfish is slower than expected](#stockfish-is-slower-than-expected)
+
 ## Interpretation of the Stockfish evaluation
 
 ### Centipawns
