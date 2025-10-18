@@ -374,33 +374,31 @@ cd
 ### Microsoft Visual Studio
 
 > [!CAUTION]
-> Building Stockfish with Visual Studio is **not officially supported**.
+> **Building Stockfish with Visual Studio is not officially supported.**
 
-It is required to explicitly set the stack reserve to avoid crashes. See point 5. below.
+To create an optimized MSVC build, configure the following settings in the IDE.
 
-If you want to use MSVC to get a "optimized" build, you can change these settings in the IDE:
+#### General Build Settings
 
-1. Add "NDEBUG;USE_POPCNT;USE_PEXT" to preprocessor definitions. Optionally, depending on your processor's support, add one of the following definitions: USE_AVX512 / USE_AVX2 / USE_SSSE3 / USE_SSE2 / USE_MMX. Also, if your processor supports VNNI instructions, add the USE_AVXVNNI definition. For a 64-bit target, if your CPU supports AVX or later extensions set one of the following: /arch:AVX or /arch:AVX2 or /arch:AVX512.
-2. Optimization flags: /O2, /Oi, /Ot, /Oy, /GL
-3. Static link with runtime: /MT.
-4. Disable stack cookies: /GS-.
-5. Set stack reserve to 8388608 in under Linker -> System or use the linker option /STACK:reserve=8388608. 
-6. Disable debugging information in compiler/linker.
-7. (VS 2017 only): Make a PGO instrument build(set under General), it should depend on "pgort140.dll" and it probably won't start.
-8. (VS 2017 only): Copy pgort140.dll from "C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx64\x64" to the output folder.
-9. Run bench with the instrument build(very slow) and quit, it should generate "Stockfish.pgd" and "Stockfish!1.pgc".
-10. Make a PGO optimized build(set under General), should show something like:
+1. **Preprocessor Definitions:** Add `NDEBUG;USE_POPCNT;USE_PEXT`.
+    - **Optional:** Based on your processor's support, add *one* of the following: `USE_AVX512`, `USE_AVX2`, `USE_SSSE3`, `USE_SSE2`, or `USE_MMX`.
+    - **Optional:** If your processor supports VNNI, also add `USE_AVXVNNI`.
+2. **Architecture (64-bit):** For CPUs supporting AVX or later, set the compiler flag `/arch:AVX`, `/arch:AVX2`, or `/arch:AVX512`.
+3. **Optimization Flags:** Set `/O2`, `/Oi`, `/Ot`, `/Oy`, `/GL`.
+4. **Runtime Library:** Set to static link (`/MT`).
+5. **Stack Cookies:** Disable (`/GS-`).
+6. **Debug Info:** Disable debugging information in both the compiler and linker.
+7. **Stack Reserve (Critical):** Set the stack reserve to `8388608`. This is **required to avoid crashes**.
+    - Find this setting under `Linker -> System` or use the linker option `/STACK:reserve=8388608`.
 
-```
-1>0 of 0 ( 0.0%) original invalid call sites were matched.
-1>0 new call sites were added.
-1>54 of 4076 (  1.32%) profiled functions will be compiled for speed, and the rest of the functions will be compiled for size
-1>18615 of 46620 inline instances were from dead/cold paths
-1>4076 of 4076 functions (100.0%) were optimized using profile data
-1>14499840744 of 14499840744 instructions (100.0%) were optimized using profile data
-```
+#### Profile-Guided Optimization (PGO) (VS 2017 Only)
 
-11. Enjoy, local tests show comparable speed to GCC builds.
+1. **Make PGO Instrument Build:** Set this option under the project's `General` settings. The build will likely depend on `pgort140.dll` and probably won't start.
+2. **Copy PGO DLL:** Find `pgort140.dll` in your Visual Studio installation path (e.g., `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community\VC\Tools\MSVC\14.16.27023\bin\Hostx64\x64`) and copy it to your build's output folder.
+3. **Generate Profile Data:** Run `bench` with the instrumented build. This will be very slow. After you quit, it should generate `Stockfish.pgd` and `Stockfish!1.pgc` files.
+4. **Make PGO Optimized Build:** Change the setting under `General` to "PGO Optimized". The build log will show that it is using the profile data.
+
+Local tests show builds with these settings have comparable speed to GCC builds.
 
 ### Troubleshooting
 
