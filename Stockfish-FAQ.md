@@ -145,6 +145,16 @@ The engine picks the suboptimal move during search at `depth = 1 + int(Skill Lev
 
 ## Stockfish is slower than expected
 
+### NNUE vs. Hand-Crafted Evaluation
+
+Modern Stockfish builds use NNUE (neural-network-based evaluation). **NNUE gives stronger play but is significantly slower** than the old hand-crafted evaluation used in releases like Stockfish 11. Practically speaking, NNUE can run at under half the speed of earlier non‑NNUE Stockfish on the same hardware. Newer releases also ship larger NNUE networks than earlier NNUE builds like Stockfish 12, so expect lower nodes-per-second compared to them.
+
+### Choose the correct binary for your CPU
+
+Pick a Stockfish binary optimized for your processor architecture and instruction set. Using an unoptimized or mismatched binary (for example a generic 64-bit build when you have a CPU that supports AVX2 or other optimizations) can make the engine much slower.
+
+### Operating system core scheduling (temporary fix)
+
 Modern PCs (especially with Intel 12th Gen+ CPUs) have a mix of fast "Performance-cores" and slower "Efficiency-cores". Sometimes, your operating system can mistakenly run Stockfish on the slower E-cores, which significantly reduces the engine speed.
 
 You can often resolve this with a **temporary** fix by manually telling the Operating System to prioritize Stockfish.  
@@ -156,3 +166,6 @@ On Windows:
 3.  Click on the **"Details"** tab.
 4.  Find Stockfish in the list, right-click on it.
 5.  Go to **Set priority** and choose **"Above Normal"**.
+
+> [!NOTE]
+> If you prefer to limit Stockfish to run on specific cores instead of having a higher general priority, in the same right-click menu, choose "Set affinity" and enable only the faster performance cores. This is also temporary and must be repeated each session.
