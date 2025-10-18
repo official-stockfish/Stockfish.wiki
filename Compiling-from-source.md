@@ -127,7 +127,7 @@ make -j profile-build
 
 ## Windows
 
-### About MSYS2 & MinGW-w64
+<details><summary>About MSYS2 & MinGW-w64</summary>
 
 MSYS2 is a software distribution and building platform for Windows. It provides a Unix-like environment, a command line interface, and a software repository, making it easy to install software on Windows or build software on Windows with either the GCC compiler or the Clang/LLVM compiler and using the Microsoft Visual C++ Runtime (mvscrt, shipped with all Windows versions) or the newer Microsoft Universal C Runtime (ucrt, shipped by default starting with Windows 10).
 
@@ -143,6 +143,8 @@ Each subsystem has an associated "terminal/shell", which is essentially a set of
 * `MSYS2 MinGW Clang x64`, to build Windows-native 64-bit applications with Clang/LLVM compiler using ucrt.
 
 Refer to the [MSYS2 homepage](https://www.msys2.org/) for more detailed information on the MSYS2 subsystems and terminals/shells.
+
+</details>
 
 ### Installing MSYS2
 
