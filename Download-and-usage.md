@@ -1,3 +1,5 @@
+# Download and get started with Stockfish
+
 ## Download Stockfish
 
 > [!NOTE]
