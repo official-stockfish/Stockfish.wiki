@@ -1,3 +1,8 @@
+# Instructions for Developers
+
+- [Participating in the project](#participating-in-the-project)
+- [Using Stockfish in your own project](#using-stockfish-in-your-own-project)
+
 ## Participating in the project
 
 Stockfish's improvement over the last decade has been a great community effort.  
