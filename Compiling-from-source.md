@@ -1,3 +1,14 @@
+# How to compile Stockfish from source code
+
+- [General](#general)
+- [Linux](#linux)
+- [Windows](#windows)
+- [macOS](#macos)
+- [For Android](#for-android)
+- [Cross compilation](#cross-compilation)
+- [Lower compilation time](#lower-compilation-time)
+- [Optimize for your CPU](#optimize-for-your-cpu)
+
 ## General
 
 `make target [ARCH=arch] [COMP=compiler] [COMPCXX=cxx]`
