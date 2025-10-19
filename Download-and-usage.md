@@ -2,16 +2,16 @@
 
 ## Download Stockfish
 
-> [!NOTE]
-> Stockfish is a [**command line program**](Stockfish-FAQ#executing-stockfish-opens-a-cmd-window). You may want to use it in your own UCI-compatible [chess GUI](#download-a-chess-gui).  
-> Developers should communicate with Stockfish via the [UCI protocol](UCI-&-Commands#standard-commands).
-
 ### Get started
 
-1. First [download](#official-downloads) Stockfish. Stockfish itself is *completely free* with all its options.
-2. Next, [download a GUI](#download-a-chess-gui) (Graphical User Interface) as it is needed to conveniently use Stockfish. There are multiple free and commercial GUIs available. Different GUI's have more or less advanced features, for example, an opening explorer or automatic game analysis.
-3. Now Stockfish must be made available to the GUI. [Install in a Chess GUI](#install-in-a-chess-gui) explains how this can be done for some of them. If a different GUI is used, please read the GUI's manual.
-4. Ultimately, change the default [settings](#change-settings) of Stockfish to get the [best possible analysis](Stockfish-FAQ#optimal-settings).
+1. [**Download Stockfish**](#official-downloads) from the official page.  
+    Stockfish is completely free.
+2. [**Download a GUI**](#download-a-chess-gui).  
+    A GUI (Graphical User Interface) is is needed to conveniently use Stockfish; both free and commercial GUIs exist. Some GUIs provide an opening explorer or automatic game analysis.
+3. [**Install Stockfish into the GUI**](#install-in-a-chess-gui).  
+   See that guide for several GUIs; if your GUI isn't listed, follow its manual.
+4. [**Configure Stockfish**](#change-settings) settings  
+    Check out our [FAQ](Stockfish-FAQ#optimal-settings) for recommended settings.
 
 ---
 ### Official downloads
