@@ -1,6 +1,29 @@
+# UCI & Commands
+
 The [Universal Chess Interface](https://backscattering.de/chess/uci/) (UCI) is a standard text-based protocol used to communicate with a chess engine and is the recommended way to do so for typical graphical user interfaces (GUI) or chess tools. Stockfish implements the majority of its options.
 
 Developers can see the default values for the UCI options available in Stockfish by typing `./stockfish uci` in a terminal, but most users should typically use a chess GUI to interact with Stockfish.
+
+- [Standard commands](#standard-commands)
+  - [`quit`](#quit)
+  - [`uci`](#uci)
+  - [`setoption`](#setoption)
+  - [`position`](#position)
+  - [`ucinewgame`](#ucinewgame)
+  - [`isready`](#isready)
+  - [`go`](#go)
+  - [`stop`](#stop)
+  - [`ponderhit`](#ponderhit)
+- [Non-standard commands](#non-standard-commands)
+  - [`bench`](#bench)
+  - [`speedtest`](#speedtest)
+  - [`d`](#d)
+  - [`eval`](#eval)
+  - [`compiler`](#compiler)
+  - [`export_net [filenameBigNet] [filenameSmallNet]`](#export_net-filenamebignet-filenamesmallnet)
+  - [`flip`](#flip)
+  - [`help`](#help)
+  - [`license`](#license)
 
 ## Standard commands
 
