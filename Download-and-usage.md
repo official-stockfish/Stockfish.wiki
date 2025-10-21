@@ -1,8 +1,6 @@
 # Download and get started with Stockfish
 
-## Download Stockfish
-
-### Get started
+## Get started
 
 1. [**Download Stockfish**](#official-downloads) from the official page.  
     Stockfish is completely free.
@@ -13,7 +11,8 @@
 4. [**Configure Stockfish**](#change-settings) settings  
     Check out our [FAQ](Stockfish-FAQ#optimal-settings) for recommended settings.
 
----
+## Download Stockfish
+
 ### Official downloads
 
 #### Latest release
