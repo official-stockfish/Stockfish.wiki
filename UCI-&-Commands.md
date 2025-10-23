@@ -845,6 +845,10 @@ Display the current position, with ASCII art and FEN.
 
 ### `eval`
 
+> [!NOTE]
+> The `eval` command only provides a very rough evaluation of the position without any search involved and **is not recommended for most use cases**.  
+> In order to get an accurate evaluation of the current position, you need to use the [`go`](#go) command.
+
 Display the static evaluation of the current position.
 
 <details>
