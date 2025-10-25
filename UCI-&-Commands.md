@@ -232,8 +232,10 @@ Usage: `position [fen <fenstring> | startpos ]  moves <move1> .... <movei>`
 
 Set up the position described in `fenstring`.  
 If the game was played from the start position the string `startpos` must be sent.  
+
 > [!NOTE]
-> If this position is from a different game than the last position sent to the engine, the GUI should have sent a `ucinewgame` in between.
+> - If this position is from a different game than the last position sent to the engine, the GUI should have sent a `ucinewgame` in between.
+> - Using `moves` is the recommended way to set up game positions because the move history allows the engine to correctly handle threefold repetition detection.
 
 Examples:
 ```
