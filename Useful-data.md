@@ -110,6 +110,18 @@ TB are in RAM (so fast access), TC is 10+0.1s (STC), book UHO_XXL_+0.90_+1.19.ep
 
 </details>
 
+### TB6 on SSD
+
+Tested at 10+0.1, 6men TB on very fast M2 SSD, Stockfish 17.1:
+
+```
+Results of Stockfish vs StockfishSyzygy (10+0.1, 1t, 16MB, UHO_XXL_+0.90_+1.19.pgn):
+Elo: -1.26 +/- 1.46, nElo: -2.64 +/- 3.05
+LOS: 4.46 %, DrawRatio: 57.40 %, PairsRatio: 0.96
+Games: 50000, Wins: 13671, Losses: 13853, Draws: 22476, Points: 24909.0 (49.82 %)
+Ptnml(0-2): [130, 5293, 14349, 5085, 143], WL/DD Ratio: 1.37
+```
+
 ### Testing depending on number of pieces and TC
 
 Tested at 10+0.1, with all syzygy WDL files on tmpfs (i.e. RAM), testing using none(0), 4, 5, and 6 man TB in a round-robin tournament (SF10dev).
