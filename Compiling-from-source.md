@@ -72,39 +72,28 @@ icx                     > Intel oneAPI DPC++/C++ Compiler
 ndk                     > Google NDK to cross-compile for Android
 ```
 
-### Simple examples
+### Examples
 
-If you don't know what to do, you likely want to run:
-
-Fast compile for most common modern CPUs
 ```bash
+# Basic usage
+make build
+
+# Build using multiple jobs to speed up the process
 make -j build
-```
-Slow compile for 64-bit systems
-```bash
-make -j build ARCH=x86-64
-```
-Slow compile for 32-bit systems
-```bash
-make -j build ARCH=x86-32
-```
 
-### Advanced examples
-
-For experienced users looking for performance:
-
-```bash
-# Providing no ARCH so it will try to find the best ARCH for you
+# Build with profile-guided optimizations for better performance
 make -j profile-build
-```
-```bash
-make -j profile-build ARCH=x86-64-bmi2
-```
-```bash
-make -j profile-build ARCH=x86-64-bmi2 COMP=gcc COMPCXX=g++-14.0
-```
-```bash
-make -j build ARCH=x86-64-ssse3 COMP=clang
+
+# Build for a specific architecture (e.g., x86-64 with BMI2 support)
+make -j build ARCH=x86-64-bmi2
+
+# Build with a specific compiler (e.g., GCC and G++ version 14.0)
+make -j build COMP=gcc COMPCXX=g++-14.0
+
+# Build with NNUE embedding disabled
+# You will have to load them at runtime.
+# Stockfish will try to load the default NNUE files from the current working directory.
+make -j build CXXFLAGS="-DNNUE_EMBEDDING_OFF"
 ```
 
 _See also: [How to lower compilation time](#lower-compilation-time) and [How to optimize for your CPU](#optimize-for-your-cpu)._
