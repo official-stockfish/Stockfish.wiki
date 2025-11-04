@@ -343,6 +343,37 @@ We see that at STC the equivalent time odds is about 6x for SF14 vs SF17, while 
 
 See also: https://github.com/official-stockfish/Stockfish/discussions/3402
 
+comparing 20% time odds across versions
+
+<img width="800" height="600" alt="Elo_gain_from_time_odds" src="https://github.com/user-attachments/assets/05f994f1-38bb-4384-8840-525c022c8fa8" />
+
+<details>
+  <summary><code>Raw data for the above graph</code></summary><br>
+
+```
+sf17.1 Elo: 28.95 +/- 3.95, nElo: 56.12 +/- 7.61 LOS: 100.00 %, DrawRatio: 48.77 %, PairsRatio: 1.88 Games: 8000, Wins: 2396, Losses: 1731, Draws: 3873, Points: 4332.5 (54.16 %) Ptnml(0-2): [10, 702, 1951, 1287, 50], WL/DD Ratio: 1.07
+sf17 Elo: 30.78 +/- 3.85, nElo: 61.16 +/- 7.61 LOS: 100.00 %, DrawRatio: 50.60 %, PairsRatio: 2.04 Games: 8000, Wins: 2410, Losses: 1703, Draws: 3887, Points: 4353.5 (54.42 %) Ptnml(0-2): [13, 636, 2024, 1285, 42], WL/DD Ratio: 1.06
+sf16.1 Elo: 31.35 +/- 3.81, nElo: 63.07 +/- 7.61 LOS: 100.00 %, DrawRatio: 50.98 %, PairsRatio: 2.12 Games: 8000, Wins: 2438, Losses: 1718, Draws: 3844, Points: 4360.0 (54.50 %) Ptnml(0-2): [15, 613, 2039, 1303, 30], WL/DD Ratio: 1.12
+sf16 Elo: 28.03 +/- 3.81, nElo: 56.30 +/- 7.61 LOS: 100.00 %, DrawRatio: 51.12 %, PairsRatio: 1.94 Games: 8000, Wins: 2357, Losses: 1713, Draws: 3930, Points: 4322.0 (54.02 %) Ptnml(0-2): [11, 654, 2045, 1260, 30], WL/DD Ratio: 1.03
+sf15.1 Elo: 27.85 +/- 7.56, nElo: 56.36 +/- 15.23 LOS: 100.00 %, DrawRatio: 52.40 %, PairsRatio: 1.99 Games: 2000, Wins: 583, Losses: 423, Draws: 994, Points: 1080.0 (54.00 %) Ptnml(0-2): [5, 154, 524, 310, 7], WL/DD Ratio: 0.98
+sf15 Elo: 31.88 +/- 7.60, nElo: 64.26 +/- 15.23 LOS: 100.00 %, DrawRatio: 51.30 %, PairsRatio: 2.10 Games: 2000, Wins: 590, Losses: 407, Draws: 1003, Points: 1091.5 (54.57 %) Ptnml(0-2): [1, 156, 513, 319, 11], WL/DD Ratio: 0.94
+sf14.1 Elo: 34.68 +/- 7.76, nElo: 68.50 +/- 15.23 LOS: 100.00 %, DrawRatio: 49.00 %, PairsRatio: 2.17 Games: 2000, Wins: 591, Losses: 392, Draws: 1017, Points: 1099.5 (54.97 %) Ptnml(0-2): [1, 160, 490, 337, 12], WL/DD Ratio: 0.88
+sf14 Elo: 30.48 +/- 8.12, nElo: 57.43 +/- 15.23 LOS: 100.00 %, DrawRatio: 48.10 %, PairsRatio: 1.93 Games: 2000, Wins: 597, Losses: 422, Draws: 981, Points: 1087.5 (54.37 %) Ptnml(0-2): [7, 170, 481, 325, 17], WL/DD Ratio: 0.98
+sf13 Elo: 28.73 +/- 7.76, nElo: 56.66 +/- 15.23 LOS: 100.00 %, DrawRatio: 51.80 %, PairsRatio: 1.92 Games: 2000, Wins: 576, Losses: 411, Draws: 1013, Points: 1082.5 (54.12 %) Ptnml(0-2): [3, 162, 518, 301, 16], WL/DD Ratio: 0.88
+sf12 Elo: 30.13 +/- 7.66, nElo: 60.16 +/- 15.23 LOS: 100.00 %, DrawRatio: 51.60 %, PairsRatio: 2.01 Games: 2000, Wins: 584, Losses: 411, Draws: 1005, Points: 1086.5 (54.33 %) Ptnml(0-2): [2, 159, 516, 310, 13], WL/DD Ratio: 0.93
+sf11 Elo: 34.16 +/- 8.99, nElo: 58.24 +/- 15.23 LOS: 100.00 %, DrawRatio: 44.30 %, PairsRatio: 1.89 Games: 2000, Wins: 631, Losses: 435, Draws: 934, Points: 1098.0 (54.90 %) Ptnml(0-2): [15, 178, 443, 324, 40], WL/DD Ratio: 1.05
+sf10 Elo: 39.25 +/- 9.00, nElo: 67.01 +/- 15.23 LOS: 100.00 %, DrawRatio: 44.30 %, PairsRatio: 2.04 Games: 2000, Wins: 639, Losses: 414, Draws: 947, Points: 1112.5 (55.62 %) Ptnml(0-2): [12, 171, 443, 328, 46], WL/DD Ratio: 0.98
+sf9 Elo: 33.63 +/- 9.03, nElo: 57.09 +/- 15.23 LOS: 100.00 %, DrawRatio: 45.30 %, PairsRatio: 1.82 Games: 2000, Wins: 637, Losses: 444, Draws: 919, Points: 1096.5 (54.83 %) Ptnml(0-2): [13, 181, 453, 306, 47], WL/DD Ratio: 1.10
+sf8 Elo: 29.95 +/- 8.25, nElo: 55.56 +/- 15.23 LOS: 100.00 %, DrawRatio: 50.00 %, PairsRatio: 1.94 Games: 2000, Wins: 573, Losses: 401, Draws: 1026, Points: 1086.0 (54.30 %) Ptnml(0-2): [12, 158, 500, 306, 24], WL/DD Ratio: 0.78
+sf7 Elo: 32.93 +/- 8.14, nElo: 61.98 +/- 15.23 LOS: 100.00 %, DrawRatio: 50.80 %, PairsRatio: 2.00 Games: 2000, Wins: 565, Losses: 376, Draws: 1059, Points: 1094.5 (54.73 %) Ptnml(0-2): [5, 159, 508, 298, 30], WL/DD Ratio: 0.69
+sf6 Elo: 35.39 +/- 8.89, nElo: 61.03 +/- 15.23 LOS: 100.00 %, DrawRatio: 46.80 %, PairsRatio: 1.94 Games: 2000, Wins: 596, Losses: 393, Draws: 1011, Points: 1101.5 (55.07 %) Ptnml(0-2): [13, 168, 468, 305, 46], WL/DD Ratio: 0.74
+sf5 Elo: 31.00 +/- 9.89, nElo: 47.99 +/- 15.23 LOS: 100.00 %, DrawRatio: 40.80 %, PairsRatio: 1.67 Games: 2000, Wins: 622, Losses: 444, Draws: 934, Points: 1089.0 (54.45 %) Ptnml(0-2): [30, 192, 408, 310, 60], WL/DD Ratio: 0.89
+```
+
+</details>
+
+larger time odds
+
 |                                                              New                                                              |                                                              Old                                                             |
 |:-----------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------:|
 | <img src="https://user-images.githubusercontent.com/98367568/178650687-10cf2d3b-9e5d-4385-b622-b33aaf8a163d.png" width="400"> | <img src="https://user-images.githubusercontent.com/4202567/111422950-d5f76c80-86ef-11eb-8aed-29b4a0e842b2.png" width="400"> |
