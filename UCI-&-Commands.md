@@ -476,7 +476,8 @@ Parameters:
 
   * #### `perft <x>`
 
-    A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.
+    A debugging function to walk the move generation tree of strictly legal moves to count all the leaf nodes of a certain depth.  
+    The [`bench`](#bench) command can be used to measure the speed of perft.
 
 ### `stop`
 
