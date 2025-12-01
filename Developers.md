@@ -51,7 +51,7 @@ This section provides instructions for setting up your environment to develop an
 In the MSYS2 Installer change the installation folder to:
 `C:\tools\msys64`
 
-In the `URTC64` Shell run:
+In the `UCRT64` Shell run:
 `pacman -S --needed base-devel mingw-w64-ucrt-x86_64-toolchain`
 
 ##### clang-format
