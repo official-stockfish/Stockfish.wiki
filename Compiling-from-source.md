@@ -171,8 +171,9 @@ This works with all the Windows versions.
 ```bash
 #!/bin/bash
 # makefish.sh
+set -euo pipefail
 
-# install packages if not already installed
+# install missing packages
 pacman -S --noconfirm --needed unzip make mingw-w64-x86_64-gcc
 
 branch='master'
@@ -181,46 +182,23 @@ github_user='official-stockfish'
 # download the Stockfish source code
 wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
 unzip -o ${branch}.zip
-cd Stockfish-${branch}/src
+pushd Stockfish-${branch}/src
+
+# remove old nets
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
-ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
+shopt -s nullglob
+for f in *.nnue; do
+    [[ "$f" != "$file_nnue" ]] && rm -f -- "$f"
+done
+shopt -u nullglob
 
-# check all given flags
-check_flags () {
-    for flag; do
-        printf '%s\n' "$flags" | grep -q -w "$flag" || return 1
-    done
-}
-
-# find the CPU architecture
-output=$(g++ -Q -march=native --help=target)
-flags=$(printf '%s\n' "$output" | awk '/\[enabled\]/ {print substr($1, 3)}' | tr '\n' ' ')
-arch=$(printf '%s\n' "$output" | awk '/march/ {print $NF; exit}' | tr -d '[:space:]')
-
-if check_flags 'avx512vnni' 'avx512dq' 'avx512f' 'avx512bw' 'avx512vl'; then
-  arch_cpu='x86-64-vnni256'
-elif check_flags 'avx512f' 'avx512bw'; then
-  arch_cpu='x86-64-avx512'
-elif check_flags 'bmi2' && [ $arch != 'znver1' ] && [ $arch != 'znver2' ]; then
-  arch_cpu='x86-64-bmi2'
-elif check_flags 'avx2'; then
-  arch_cpu='x86-64-avx2'
-elif check_flags 'sse4.1' 'popcnt'; then
-  arch_cpu='x86-64-sse41-popcnt'
-elif check_flags 'ssse3'; then
-  arch_cpu='x86-64-ssse3'
-elif check_flags 'sse3' 'popcnt'; then
-  arch_cpu='x86-64-sse3-popcnt'
-else
-  arch_cpu='x86-64'
-fi
-
-# build the fastest Stockfish executable
-make -j profile-build ARCH=${arch_cpu} COMP=mingw
-make strip
+# build the fastest Stockfish executable for the CPU
+read -r arch_cpu _ < <(../scripts/get_native_properties.sh)
+make -j profile-build COMP=mingw
+make strip COMP=mingw
 mv stockfish.exe ../../stockfish_${arch_cpu}.exe
-make clean
-cd
+make clean COMP=mingw
+popd
 ```
 </details>
 
@@ -229,8 +207,9 @@ cd
 ```bash
 #!/bin/bash
 # makefish.sh
+set -euo pipefail
 
-# install packages if not already installed
+# install missing packages
 pacman -S --noconfirm --needed unzip make mingw-w64-i686-gcc
 
 branch='master'
@@ -239,32 +218,27 @@ github_user='official-stockfish'
 # download the Stockfish source code
 wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
 unzip -o ${branch}.zip
-cd Stockfish-${branch}/src
+pushd Stockfish-${branch}/src
+
+# remove old nets
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
-ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
+shopt -s nullglob
+for f in *.nnue; do
+    [[ "$f" != "$file_nnue" ]] && rm -f -- "$f"
+done
+shopt -u nullglob
 
-# find the CPU architecture
-gcc_enabled=$(g++ -Q -march=native --help=target | grep "\[enabled\]")
-gcc_arch=$(g++ -Q -march=native --help=target | grep "march")
-
-if [[ "${gcc_enabled}" =~ "-mpopcnt " && "${gcc_enabled}" =~ "-msse4.1 " ]] ; then
-  arch_cpu="x86-32-sse41-popcnt"
-elif [[ "${gcc_enabled}" =~ "--msse2 " ]] ; then
-  arch_cpu="x86-32-sse2"
-else
-  arch_cpu="x86-32"
-fi
-
-# build the fastest Stockfish executable
-make -j profile-build ARCH=${arch_cpu} COMP=mingw
-make strip
+# build the fastest Stockfish executable for the CPU
+read -r arch_cpu _ < <(../scripts/get_native_properties.sh)
+make -j profile-build COMP=mingw
+make strip COMP=mingw
 mv stockfish.exe ../../stockfish_${arch_cpu}.exe
-make clean
-cd
+make clean COMP=mingw
+popd
 ```
 </details>
 
-2. Start a `MSYS2 MinGW x64` shell (not a `MSYS2 MSYS` one), `C:\msys64\mingw64.exe`, or start a `MSYS2 MinGW x86` shell, `C:\msys64\mingw32.exe`, to build a 32 bit application.
+2. Start a `MSYS2 MinGW64` shell (not a `MSYS2 MSYS` one), `C:\msys64\mingw64.exe`, or start a `MSYS2 MinGW x86` shell, `C:\msys64\mingw32.exe`, to build a 32 bit application.
 3. Navigate to wherever you saved the script (e.g. type and execute `cd '/d/Program Files/Stockfish'` to navigate to `D:\Program Files\Stockfish`).
 4. Run the script by typing and executing `bash makefish.sh`.
 
@@ -278,8 +252,9 @@ With Windows version older than Windows 10 you could need to install the Microso
 ```bash
 #!/bin/bash
 # makefish.sh
+set -euo pipefail
 
-# install packages if not already installed
+# install missing packages
 pacman -S --noconfirm --needed unzip make mingw-w64-clang-x86_64-clang
 
 branch='master'
@@ -288,46 +263,23 @@ github_user='official-stockfish'
 # download the Stockfish source code
 wget -O ${branch}.zip https://github.com/${github_user}/Stockfish/archive/refs/heads/${branch}.zip
 unzip -o ${branch}.zip
-cd Stockfish-${branch}/src
+pushd Stockfish-${branch}/src
+
+# remove old nets
 file_nnue=$(grep 'define.*EvalFileDefaultName' evaluate.h | grep -Ewo 'nn-[a-z0-9]{12}.nnue')
-ls *.nnue | grep -v ${file_nnue} | xargs -d '\n' -r rm --
+shopt -s nullglob
+for f in *.nnue; do
+    [[ "$f" != "$file_nnue" ]] && rm -f -- "$f"
+done
+shopt -u nullglob
 
-# check all given flags
-check_flags () {
-    for flag; do
-        printf '%s\n' "$flags" | grep -q -w "$flag" || return 1
-    done
-}
-
-# find the CPU architecture
-output=$(clang++ -E - -march=native -### 2>&1)
-flags=$(printf '%s\n' "$output" | grep -o '"-target-feature" "[^"]*"' | cut -d '"' -f 4 | grep '^\+' | cut -c 2- | tr '\n' ' ')
-arch=$(printf '%s\n' "$output" | grep -o '"-target-cpu" "[^"]*"' | cut -d '"' -f 4)
-
-if check_flags 'avx512vnni' 'avx512dq' 'avx512f' 'avx512bw' 'avx512vl'; then
-  arch_cpu='x86-64-vnni256'
-elif check_flags 'avx512f' 'avx512bw'; then
-  arch_cpu='x86-64-avx512'
-elif check_flags 'bmi2' && [ $arch != 'znver1' ] && [ $arch != 'znver2' ]; then
-  arch_cpu='x86-64-bmi2'
-elif check_flags 'avx2'; then
-  arch_cpu='x86-64-avx2'
-elif check_flags 'sse4.1' 'popcnt'; then
-  arch_cpu='x86-64-sse41-popcnt'
-elif check_flags 'ssse3'; then
-  arch_cpu='x86-64-ssse3'
-elif check_flags 'sse3' 'popcnt'; then
-  arch_cpu='x86-64-sse3-popcnt'
-else
-  arch_cpu='x86-64'
-fi
-
-# build the fastest Stockfish executable
-make -j profile-build ARCH=${arch_cpu} COMP=clang
+# build the fastest Stockfish executable for the CPU
+read -r arch_cpu _ < <(../scripts/get_native_properties.sh)
+make -j profile-build COMP=clang
 make strip COMP=clang
 mv stockfish.exe ../../stockfish_${arch_cpu}.exe
 make clean COMP=clang
-cd
+popd
 ```
 </details>
 
