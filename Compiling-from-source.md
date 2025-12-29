@@ -151,33 +151,6 @@ winget install MSYS2.MSYS2
 2. The installer runs a `MSYS2 MSYS` shell as a last step. Update the core packages by typing and executing `pacman -Syuu`. When finished, close the `MSYS2 MSYS` shell.
 </details>
 
-<details><summary>Alternative: Install MSYS2 manually with <strong>Chocolatey (for Windows 8)</strong></summary>
-
-[Chocolatey](https://chocolatey.org/) is a third-party command line package manager for Windows 8, Windows 10 and Windows 11, always run Chocolatey commands in a powershell/cmd with administrator rights (right click on `Start` menu, select `Windows Powershell (Admin)` or `Command Prompt (Admin)`):
-1. Open a powershell (admin) (not a cmd) and copy the official [Chocolatey install command](https://chocolatey.org/install) to install Chocolatey
-2. In a powershell/cmd (admin) execute the command:
-
-    ```cmd
-    choco install msys2 -y
-    ```
-
-As alternative write this text file `install_choco_msys2.cmd`, right click and select `Run as administrator`:
-<details><summary>Click to view</summary>
-
-```cmd
-@echo off
-::https://chocolatey.org/install
-::https://chocolatey.org/courses/installation/installing?method=installing-chocolatey?quiz=true
-
-::download and run install.ps1
-"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "[System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
-::install msys2
-choco install msys2 -y
-```
-</details>
-</details>
-<br>
-
 With MSYS2 installed to `C:\msys64` your home directory will be `C:\msys64\home\<your_username>`. Note that within the MSYS2 shell, paths are written in Unix-like way:
 
 * Windows path: `C:\msys64`
