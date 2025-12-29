@@ -195,7 +195,7 @@ exit 0
 
 ### Examples
 
-- **NodeJS**: You can follow [this guide](https://blog.logrocket.com/using-stdout-stdin-stderr-node-js/) on how to communicate with a program.
+- **NodeJS**: Use `@se-oss/stockfish`, a community-maintained Node.js wrapper that bundles Stockfish and manages UCI communication: https://github.com/shahradelahi/node-stockfish
   - Basic example of using Stockfish on the web: https://github.com/Disservin/html-js-stockfish
 - **Python**: Use python-chess (`pip install chess`): https://python-chess.readthedocs.io/en/latest/engine.html
 - **C++**: [Boost.Process](https://www.boost.org/doc/libs/1_64_0/doc/html/process.html) can be used for easy process communication.
