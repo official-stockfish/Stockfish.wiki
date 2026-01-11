@@ -7,7 +7,11 @@ Newer and older results showing the average depth for games at fishtest conditio
 |:----------------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|
 | <img src="https://user-images.githubusercontent.com/4202567/168158280-898935eb-8213-4ef5-9474-3cc590af23bf.png" width="400"> | <img src="https://user-images.githubusercontent.com/4202567/47263897-1d6f7380-d50b-11e8-871a-ff21d83e3f6c.png" width="400"> |
 
+### Depth at LTC book exit
 
+An analysis of the single threaded tests within the [Fishtest LTC collection](https://huggingface.co/datasets/official-stockfish/fishtest_pgns). Data and plot produced with the code at [depthanalysis](https://github.com/robertnurnberg/depthanalysis).
+
+<img width="800" src="https://github.com/user-attachments/assets/e67b8483-c8cc-4552-9ccf-f54b0b303ce6" />
 
 ---
 
