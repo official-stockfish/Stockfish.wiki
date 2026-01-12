@@ -11,7 +11,7 @@ Newer and older results showing the average depth for games at fishtest conditio
 
 An analysis of the single threaded tests within the [Fishtest LTC collection](https://huggingface.co/datasets/official-stockfish/fishtest_pgns). Data and plot produced with the code at [depthanalysis](https://github.com/robertnurnberg/depthanalysis).
 
-<img width="800" src="https://github.com/user-attachments/assets/e67b8483-c8cc-4552-9ccf-f54b0b303ce6" />
+<img width="800" src="https://github.com/user-attachments/assets/1a14b2f2-e6c5-4078-a275-d9318f75a4b0" />
 
 ---
 
