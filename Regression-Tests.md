@@ -36,7 +36,7 @@ Current Testing Criteria
 
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
-| 2026&#8209;02&#8209;18 | [master][180226-master] vs [Stockfish 17]<br><sub>`Bench: 2396996`<br>Update NNUE architecture to SFNNv13 and net nn-5227780996d3.nnue<br>[\[differences\]][180226-dif] `35`</sub> | Elo: [3.72][180226-elo1] ±1.3<br><sub>Ptnml:&nbsp;46,&nbsp;6340,&nbsp;16586,&nbsp;6981,&nbsp;47<br>nElo: 7.80 ±2.8<br>PairsRatio: 1.10<br>[\[raw statistics\]][180226-raw1]</sub> | Elo: [6.28][180226-elo8] ±1.2<br><sub>Ptnml:&nbsp;8,&nbsp;5214,&nbsp;18476,&nbsp;6289,&nbsp;13<br>nElo: 14.32 ±2.8<br>PairsRatio: 1.21<br>[\[raw statistics\]][180226-raw8]</sub>
+| 2026&#8209;02&#8209;18 | [master][180226-master] vs [Stockfish 18]<br><sub>`Bench: 2396996`<br>Update NNUE architecture to SFNNv13 and net nn-5227780996d3.nnue<br>[\[differences\]][180226-dif] `35`</sub> | Elo: [3.72][180226-elo1] ±1.3<br><sub>Ptnml:&nbsp;46,&nbsp;6340,&nbsp;16586,&nbsp;6981,&nbsp;47<br>nElo: 7.80 ±2.8<br>PairsRatio: 1.10<br>[\[raw statistics\]][180226-raw1]</sub> | Elo: [6.28][180226-elo8] ±1.2<br><sub>Ptnml:&nbsp;8,&nbsp;5214,&nbsp;18476,&nbsp;6289,&nbsp;13<br>nElo: 14.32 ±2.8<br>PairsRatio: 1.21<br>[\[raw statistics\]][180226-raw8]</sub>
 </div>
 
 ---
