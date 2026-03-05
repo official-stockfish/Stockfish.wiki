@@ -26,7 +26,7 @@ Collaborators have "Write" permission level on the repo.
 #### NN trainer repository
 
 **Link**: https://github.com/official-stockfish/nnue-pytorch  
-**Maintainers**: [Sopel97] [vondele] [glinscott]
+**Maintainers**: [Sopel97] [vondele] [glinscott] [xu-shawn]
 
 #### Website repository
 
@@ -127,3 +127,4 @@ Collaborators have "Write" permission level on the repo.
 [locutus2]: https://github.com/locutus2
 [noobpwnftw]: https://github.com/noobpwnftw
 [dav1312]: https://github.com/dav1312
+[xu-shawn]: https://github.com/xu-shawn
