@@ -48,11 +48,6 @@ Collaborators have "Write" permission level on the repo.
 **Owner**: [glinscott]  
 **Maintainers**: [ppigazzini] [zungur]
 
-### Networks Server repository
-
-**Link**: https://github.com/ppigazzini/net-server  
-**Maintainers**: [ppigazzini]  
-
 ### Networks
 
 **Server**: data.stockfishchess.org see also https://tests.stockfishchess.org/nns  
