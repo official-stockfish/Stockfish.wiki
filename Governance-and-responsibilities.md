@@ -82,20 +82,23 @@ Collaborators have "Write" permission level on the repo.
 ### Twitter
 
 **Link**: https://twitter.com/stockfishchess  
-**Owner**: [daylen]  
-**Maintainer**: [daylen]
+**Owner**: [daylen]
 
-### Facebook
+### Bluesky
 
-**Link**: https://www.facebook.com/stockfishchess  
-**Owner**: [daylen]  
-**Maintainer**: [daylen]
+**Link**: https://bsky.app/profile/stockfishchess.org  
+**Owner**: [dav1312]
 
 ### Discord server
 
 **Link**: https://discord.gg/GWDRS3kU6R  
 **Owner**: [disservin]  
 **Admins**: [Sopel97] [vondele]
+
+### Facebook
+
+**Link**: https://www.facebook.com/stockfishchess  
+**Owner**: [daylen]
 
 [glinscott]: https://github.com/glinscott
 [mcostalba]: https://github.com/mcostalba
