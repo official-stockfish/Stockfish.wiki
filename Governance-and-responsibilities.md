@@ -97,16 +97,6 @@ Collaborators have "Write" permission level on the repo.
 **Owner**: [disservin]  
 **Admins**: [Sopel97] [vondele]
 
-### Forum (deprecated, use discord)
-
-**Link**: https://groups.google.com/g/fishcooking  
-**Owner**: [mcostalba]
-
-### Abrok (unofficial development versions)
-
-**Link**: http://abrok.eu/stockfish/  
-**Owner**: Roman Korba ([roman.korba@t-online.de](mailto:roman.korba@t-online.de), [korba.roman@gmail.com](mailto:korba.roman@gmail.com))
-
 [glinscott]: https://github.com/glinscott
 [mcostalba]: https://github.com/mcostalba
 [zamar]: https://github.com/zamar
