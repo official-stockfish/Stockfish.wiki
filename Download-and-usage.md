@@ -26,7 +26,7 @@
 
 > [!NOTE]
 > We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
-> Websites such as Abrok are third parties, so we cannot guarantee the safety, reliability, and availability of those binaries because we are not responsible for them.
+> We cannot guarantee the safety, reliability, and availability of binaries downloaded from third parties.
 
 ### Choose a binary
 
