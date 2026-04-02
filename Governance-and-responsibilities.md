@@ -58,7 +58,14 @@ Collaborators have "Write" permission level on the repo.
 
 **Owner**: [glinscott]
 
-### History of past tests
+### Historical data
+
+#### Hugging Face
+**Link**: https://huggingface.co/official-stockfish  
+**Admins**: [vondele] [disservin]  
+**Contributor**: [robertnurnberg]
+
+#### Fishcooking results
 
 **Link**: https://groups.google.com/g/fishcooking-results  
 **Owners**: [ppigazzini] [vondele] [zungur]  
@@ -116,3 +123,4 @@ Collaborators have "Write" permission level on the repo.
 [noobpwnftw]: https://github.com/noobpwnftw
 [dav1312]: https://github.com/dav1312
 [xu-shawn]: https://github.com/xu-shawn
+[robertnurnberg]: https://github.com/robertnurnberg
