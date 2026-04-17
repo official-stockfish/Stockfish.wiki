@@ -1,111 +1,65 @@
-## Stockfish
+## Stockfish Organization
 
-### Stockfish organization
+| Role | Access Level | Description |
+| :--- | :--- | :--- |
+| **Owners** | Admin (Org-wide) | Full access to all repos; can manage members and roles. |
+| **Maintainers** | Admin (Repo) | Administrative permissions for specific repositories. |
+| **Collaborators** | Write | Permission to push changes to specific repositories. |
 
-**Link**: https://github.com/official-stockfish  
-**Type**: Organization, GitHub Team for Open Source  
-**Owners**: [glinscott] [mcostalba] [zamar] [snicolet] [vondele] [disservin]
+| Link | Type | Owners |
+| :--- | :--- | :--- |
+| [official-stockfish](https://github.com/official-stockfish) | Organization, GitHub Team for Open Source | [glinscott], [mcostalba], [zamar], [snicolet], [vondele], [disservin] |
 
-The Owners of the organization have Admin access to all repositories and can add new owners and maintainers.  
-Maintainers have "Admin" permission level on the repo.
-Collaborators have "Write" permission level on the repo.
+-----
 
-#### Stockfish repository
+### Repository Management
 
-**Link**: https://github.com/official-stockfish/Stockfish  
-**Active Maintainers**: [disservin] [snicolet] [vondele]  
-**Inactive Maintainers**: [glinscott] [mcostalba] [zamar] [locutus2]
+| Repository | Link | Maintainers | Collaborators |
+| :--- | :--- | :--- | :--- |
+| **Stockfish** | [Stockfish](https://github.com/official-stockfish/Stockfish) | [disservin], [snicolet], [vondele]<br>***Inactive:** [glinscott], [mcostalba], [zamar][zamar], [locutus2]* | - |
+| **Fishtest** | [fishtest](https://github.com/official-stockfish/fishtest) | [ppigazzini]<br>***Inactive:** [tomtor][tomtor], [stefano80][stefano80], [glinscott]* | [zungur] |
+| **NN Trainer** | [nnue-pytorch](https://github.com/official-stockfish/nnue-pytorch) | [Sopel97], [vondele], [glinscott], [xu-shawn][xu-shawn] | - |
+| **Website** | [stockfish-web](https://github.com/official-stockfish/stockfish-web) | [daylen], [dav1312] | - |
+| **Books** | [books](https://github.com/official-stockfish/books) | [vondele], [snicolet], [disservin] | - |
 
-#### Fishtest repository
+-----
 
-**Link**: https://github.com/official-stockfish/fishtest  
-**Maintainers**: [ppigazzini]  
-**Collaborators**: [zungur]  
-**Inactive Maintainers**: [tomtor] [stefano80] [glinscott]
+## Infrastructure & Hosting
 
-#### NN trainer repository
+### Fishtest
 
-**Link**: https://github.com/official-stockfish/nnue-pytorch  
-**Maintainers**: [Sopel97] [vondele] [glinscott] [xu-shawn]
-
-#### Website repository
-
-**Link**: https://github.com/official-stockfish/stockfish-web  
-**Maintainer**: [daylen] [dav1312]
-
-#### Books repository
-
-**Link**: https://github.com/official-stockfish/books  
-**Maintainers**: [vondele] [snicolet] [disservin]
-
----
-
-## Fishtest
-
-### VPS
-
-**Link**: https://tests.stockfishchess.org  
-**Owner**: [glinscott]  
-**Maintainers**: [ppigazzini] [zungur]
-
-### Networks
-
-**Server**: data.stockfishchess.org see also https://tests.stockfishchess.org/nns  
-**Owner**: [glinscott]  
-**Maintainers**: [ppigazzini] [zungur]
-
-### S3 Mongodb & Nets backups
-
-**Owner**: [glinscott]
+| Service | Link | Owner | Maintainers | Contributors |
+| :--- | :--- | :--- | :--- | :--- |
+| **VPS** | [tests.stockfishchess.org](https://tests.stockfishchess.org) | [glinscott] | [ppigazzini], [zungur] | [vondele], [disservin] |
+| **Networks** | data.stockfishchess.org / [tests.stockfishchess.org/nns](https://tests.stockfishchess.org/nns) | [glinscott] | [ppigazzini], [zungur] | [vondele], [disservin] |
+| **AWS S3 Backups** | Mongodb & Nets | [glinscott] | - | [ppigazzini], [vondele], [disservin] |
 
 ### Historical data
 
-#### Hugging Face
-**Link**: https://huggingface.co/official-stockfish  
-**Admins**: [vondele] [disservin]  
-**Contributor**: [robertnurnberg]
+| Resource | Link / Resource | Owner / Admin | Contributor |
+| :--- | :--- | :--- | :--- |
+| **Hugging Face** | [official-stockfish](https://huggingface.co/official-stockfish) | [vondele], [disservin]| [robertnurnberg] |
+| **Archived Releases** | [drive.google.com](https://drive.google.com/drive/folders/1nzrHOyZMFm4LATjF5ToRttCU0rHXGkXI) | [daylen] | - |
+| **Past Tests (a)** | [fishcooking-results](https://groups.google.com/g/fishcooking-results) | [ppigazzini], [vondele], [zungur] | - |
+| **Past Tests (b)** | [fishcooking\_results](https://groups.google.com/g/fishcooking_results) | [mcostalba] | - |
 
-#### Fishcooking results
+### Main Website
 
-**Link**: https://groups.google.com/g/fishcooking-results  
-**Owners**: [ppigazzini] [vondele] [zungur]  
-**Link**: https://groups.google.com/g/fishcooking_results  
-**Owner**: [mcostalba]
+| Component | Resource | Owner |
+| :--- | :--- | :--- |
+| **Domain** | [stockfishchess.org](https://stockfishchess.org/) | [daylen] |
+| **CDN** | Content Delivery | [daylen] |
 
----
+-----
 
-## Website
+## Social Media & Community
 
-### Hosting
-
-**Link**: https://stockfishchess.org/  
-**Domain**: [daylen] (stockfishchess.org)  
-**CDN**: [daylen]
-
----
-
-## Social
-
-### Twitter
-
-**Link**: https://twitter.com/stockfishchess  
-**Owner**: [daylen]
-
-### Bluesky
-
-**Link**: https://bsky.app/profile/stockfishchess.org  
-**Owner**: [dav1312]
-
-### Discord server
-
-**Link**: https://discord.gg/GWDRS3kU6R  
-**Owner**: [disservin]  
-**Admins**: [Sopel97] [vondele]
-
-### Facebook
-
-**Link**: https://www.facebook.com/stockfishchess  
-**Owner**: [daylen]
+| Platform | Link | Owner | Admin |
+| :--- | :--- | :--- | :--- |
+| **Discord** | [Join Server](https://discord.gg/GWDRS3kU6R) | [disservin]| [Sopel97], [vondele]
+| **Twitter** | [@stockfishchess](https://twitter.com/stockfishchess) | [daylen] | - |
+| **Bluesky** | [@stockfishchess.org](https://bsky.app/profile/stockfishchess.org) | [dav1312] | - |
+| **Facebook** | [stockfishchess](https://www.facebook.com/stockfishchess) | [daylen] | - |
 
 [glinscott]: https://github.com/glinscott
 [mcostalba]: https://github.com/mcostalba
