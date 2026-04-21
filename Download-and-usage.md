@@ -4,9 +4,10 @@
 
 1. [**Download Stockfish**](#official-downloads) from the official page.  
     Stockfish is completely free.
-2. [**Download a GUI**](#download-a-chess-gui).  
-    A GUI (Graphical User Interface) is needed to conveniently use Stockfish; both free and commercial GUIs exist. Some GUIs provide an opening explorer or automatic game analysis.
-3. [**Install Stockfish into the GUI**](#install-in-a-chess-gui).  
+2. [**Download a GUI**](#download-a-chess-gui)  
+    A GUI (Graphical User Interface) is needed to conveniently use Stockfish; both free and commercial GUIs exist.  
+    Some GUIs provide an opening explorer or automatic game analysis.
+3. [**Install Stockfish into the GUI**](#install-in-a-chess-gui)  
    See that guide for several GUIs; if your GUI isn't listed, follow its manual.
 4. [**Configure Stockfish**](#change-settings) settings  
     Check out our [FAQ](Stockfish-FAQ#optimal-settings) for recommended settings.
