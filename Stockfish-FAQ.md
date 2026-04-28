@@ -111,7 +111,7 @@ Stockfish may crash if fed incorrect FENs, or FENs with illegal positions. Full 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish, or any other engine, then by all means, report it to that GUI's developers.
 
 > [!NOTE]
-> As of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434), Stockfish has implemented strict validation for FEN strings and UCI move sequences. The engine will now output an `info string CRITICAL ERROR` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.  
+> As of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434), Stockfish has implemented strict validation for FEN strings and UCI move sequences. The engine will now output an `info string CRITICAL ERROR: Command <full UCI command> failed. Reason: <Error Message>` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.  
 > This behavior is currently only available in development builds.
 
 ## Does Stockfish support chess variants?
