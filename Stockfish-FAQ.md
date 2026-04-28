@@ -110,6 +110,9 @@ Stockfish may crash if fed incorrect FENs, or FENs with illegal positions. Full 
 
 On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish, or any other engine, then by all means, report it to that GUI's developers.
 
+> [!NOTE]
+> As of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434), Stockfish has implemented strict validation for FEN strings and UCI move sequences. Instead of crashing or entering an undefined state, the engine will now output an `info string CRITICAL ERROR` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.
+
 ## Does Stockfish support chess variants?
 
 The official Stockfish engine only supports standard chess and Chess960 or Fischer Random Chess (FRC) as well as Double Fischer Random Chess (DFRC). However, various forks based on Stockfish support more variants, most notably the [Fairy-Stockfish project](https://github.com/ianfab/Fairy-Stockfish).
