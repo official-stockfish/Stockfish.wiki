@@ -106,13 +106,11 @@ If a reported decrease lies outside those error bounds, meaning the ranges do no
 
 ## Stockfish crashed
 
-Stockfish may crash if fed incorrect FENs, or FENs with illegal positions. Full validation code is complex to write, and within the UCI protocol, there is no established mechanism to communicate such an error back to the GUI. Therefore, Stockfish is written with the expectation that the input FEN is correct.
-
-On the other hand, the GUI must carefully check fens. If you find a GUI through which you can crash Stockfish, or any other engine, then by all means, report it to that GUI's developers.
+Stockfish may crash if fed incorrect FENs, or FENs with illegal positions.
 
 > [!NOTE]
-> As of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434), Stockfish has implemented strict validation for FEN strings and UCI move sequences. The engine will now output an `info string CRITICAL ERROR: Command <full UCI command> failed. Reason: <Error Message>` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.  
-> This behavior is currently only available in development builds.
+> _This behavior is currently only available in development builds as of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434)._  
+> Stockfish has implemented strict validation for FEN strings and UCI move sequences. The engine will now output an `info string CRITICAL ERROR: Command <full UCI command> failed. Reason: <Error Message>` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.
 
 ## Does Stockfish support chess variants?
 
@@ -154,7 +152,7 @@ If `UCI_Elo` is set, the engine converts the given value internally into a `Skil
 
 ### How does Stockfish choose a weak move?
 
-Stockfish first identifies at least 4 candidate moves, which can be increased using the `MultiPV` UCI option. To play weakly, it uses a statistical rule that applies a randomized bias to the scores of the slightly worse moves among these candidates. The lower the set `Skill Level`, the bigger this random boost is, making it highly probable that the engine bypasses the truly best move and selects a suboptimal choice instead.
+Stockfish first identifies at least 4 candidate moves, which can be increased (but not decreased) using the `MultiPV` UCI option. To play weakly, it uses a statistical rule that applies a randomized bias to the scores of the slightly worse moves among these candidates. The lower the set `Skill Level`, the bigger this random boost is, making it highly probable that the engine bypasses the truly best move and selects a suboptimal choice instead.
 
 ### When is the weak move selected?
 
