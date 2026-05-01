@@ -77,6 +77,8 @@ A chess graphical user interface allows you to interact with the engine in a use
 | [![][lucaschess]][lucaschess] | [![][scidvspc]][scidvspc] |
 | **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) | **[jose](https://peteschaefer.github.io/jose/)** ([source code](https://github.com/peteschaefer/jose)) <br>[How to install Stockfish](#jose)  |
 | [![][xboard]][xboard] | ![jose](https://hrimfaxi.bitbucket.io/jose/images/shots/shot01.png) |
+| **[JFXChess](https://github.com/asdfjkl/jfxchess/releases)** ([source code](https://github.com/asdfjkl/jfxchess)) <br>[How to install Stockfish](#jfxchess)|  |
+| ![jfxchess](https://raw.githubusercontent.com/asdfjkl/jerry/master/jfxchess.png) |  |
 
 
 
@@ -167,6 +169,15 @@ Stockfish is already bundled with jose. To enable it for play and analysis do:
 2. select the 'Engine' tab
 3. select Stockfish in the list of engines
 4. below, you can edit all the engine parameters
+
+### jfxchess
+
+Stockfish is already bundled with jfxchess. To add another version of Stockfish select
+
+1. Menu `Engine` > `Engine Settings`
+2. clock on `Add`
+3. select the `stockfish.exe` of your choice
+4. on `Edit Parameters` you can modify all uci engine parameters
 
 ---
 
