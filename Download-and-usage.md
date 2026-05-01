@@ -175,7 +175,7 @@ Stockfish is already bundled with jose. To enable it for play and analysis do:
 Stockfish is already bundled with jfxchess. To add another version of Stockfish select
 
 1. Menu `Engine` > `Engine Settings`
-2. clock on `Add`
+2. click on `Add`
 3. select the `stockfish.exe` of your choice
 4. on `Edit Parameters` you can modify all uci engine parameters
 
