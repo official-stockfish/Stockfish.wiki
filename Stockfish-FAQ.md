@@ -122,7 +122,7 @@ No, Stockfish is a chess engine that uses the CPU only for chess evaluation. Its
 
 ## Executing Stockfish opens a CMD window
 
-![image](https://github.com/user-attachments/assets/08ad3bae-2fa5-4b77-a65e-ec272727a7d5)
+![A screenshot of a command prompt window on Windows. Inside the terminal area, a single line at the very top reads: "Stockfish 17 by the Stockfish developers (see AUTHORS file)".](https://github.com/user-attachments/assets/08ad3bae-2fa5-4b77-a65e-ec272727a7d5)
 
 Stockfish is a command line program, so **this behavior is intentional** and serves as the interface for interacting with the engine.
 
@@ -158,7 +158,7 @@ Stockfish first identifies at least 4 candidate moves, which can be increased (b
 
 The engine picks the suboptimal move during search at `depth = 1 + int(Skill Level)` (so level 0 => depth 1, level 10 => depth 11, etc.).
 
-![Stockfish_Skill_Level_UCI_Elo](https://github.com/user-attachments/assets/601bb786-dc57-46aa-b9ca-7da7e0f282a6)
+![A line graph plotting "Internal Skill Level" on the y-axis (numbered 0 to 19) against "UCI_Elo Rating" on the x-axis (ranging from roughly 1300 to 3200). A curve labeled "Skill Level vs. UCI_Elo" curves upward from left to right, with specific integer points marked by dots. To the right of the graph, a text column explicitly lists the approximate Elo ratings for each level, starting from Level 0 at ~1347 Elo, up to Level 18 at ~3176 Elo, illustrating that as the internal skill level increases linearly, the corresponding Elo rating increases at an decelerating rate.](https://github.com/user-attachments/assets/601bb786-dc57-46aa-b9ca-7da7e0f282a6)
 
 ## Stockfish is slower than expected
 
