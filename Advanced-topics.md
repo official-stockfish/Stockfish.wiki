@@ -109,13 +109,13 @@ To measure the speed of several builds of Stockfish, use one of these applicatio
     done
     
     printf "\rrun   sf_base   sf_test      diff\n"
-    paste sf_temp0.txt sf_base1.txt sf_test1.txt | awk '{printf "%3d  %8d  %8d  %8+d\n", $1, $2, $3, $3-$2}'
-    #paste sf_temp0.txt sf_base1.txt sf_test1.txt | awk '{printf "%3d\t%8d\t%8d\t%7+d\n", $1, $2, $3, $3-$2}'
+    paste sf_temp0.txt sf_base1.txt sf_test1.txt | awk '{printf "%3d  %8d  %8d  %+8d\n", $1, $2, $3, $3-$2}'
+    #paste sf_temp0.txt sf_base1.txt sf_test1.txt | awk '{printf "%3d\t%8d\t%8d\t%+7d\n", $1, $2, $3, $3-$2}'
     paste sf_base1.txt sf_test1.txt | awk '{printf "%d\t%d\t%d\n", $1, $2, $2-$1}' > sf_temp0.txt
     
     # compute: sample mean, 1.96 * std of sample mean (95% of samples), speedup
     # std of sample mean = sqrt(NR/(NR-1)) * (std population) / sqrt(NR)
-    cat sf_temp0.txt | awk '{sum1 += $1 ; sumq1 += $1**2 ;sum2 += $2 ; sumq2 += $2**2 ;sum3 += $3 ; sumq3 += $3**2 } END {printf "\nsf_base = %8d +/- %6d (95%)\nsf_test = %8d +/- %6d (95%)\ndiff    = %8d +/- %6d (95%)\nspeedup = %.5f% +/- %.3f% (95%)\n\n", sum1/NR , 1.96 * sqrt(sumq1/NR - (sum1/NR)**2)/sqrt(NR-1) , sum2/NR , 1.96 * sqrt(sumq2/NR - (sum2/NR)**2)/sqrt(NR-1) , sum3/NR  , 1.96 * sqrt(sumq3/NR - (sum3/NR)**2)/sqrt(NR-1) , 100*(sum2 - sum1)/sum1 , 100 * (1.96 * sqrt(sumq3/NR - (sum3/NR)**2)/sqrt(NR-1)) / (sum1/NR) }'
+    cat sf_temp0.txt | awk '{sum1 += $1 ; sumq1 += $1*$1 ;sum2 += $2 ; sumq2 += $2*$2 ;sum3 += $3 ; sumq3 += $3*$3 } END {printf "\nsf_base = %8d +/- %6d (95%%)\nsf_test = %8d +/- %6d (95%%)\ndiff    = %8d +/- %6d (95%%)\nspeedup = %.5f%% +/- %.3f%% (95%%)\n\n", sum1/NR , 1.96 * sqrt(sumq1/NR - (sum1/NR)*(sum1/NR))/sqrt(NR-1) , sum2/NR , 1.96 * sqrt(sumq2/NR - (sum2/NR)*(sum2/NR))/sqrt(NR-1) , sum3/NR  , 1.96 * sqrt(sumq3/NR - (sum3/NR)*(sum3/NR))/sqrt(NR-1) , 100*(sum2 - sum1)/sum1 , 100 * (1.96 * sqrt(sumq3/NR - (sum3/NR)*(sum3/NR))/sqrt(NR-1)) / (sum1/NR) }'
     
     # remove temporary files
     rm -f sf_base0.txt sf_test0.txt sf_temp0.txt sf_base1.txt sf_test1.txt
