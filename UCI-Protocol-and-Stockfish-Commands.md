@@ -1,4 +1,4 @@
-# UCI & Commands
+# UCI Protocol and Stockfish Commands
 
 The [Universal Chess Interface](https://backscattering.de/chess/uci/) (UCI) is a standard text-based protocol used to communicate with a chess engine and is the recommended way to do so for typical graphical user interfaces (GUI) or chess tools. Stockfish implements the majority of its options.
 
