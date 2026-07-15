@@ -1,3 +1,13 @@
+# Advanced Topics
+
+- [Syzygy tablebases](#syzygy-tablebases)
+- [Large Pages](#large-pages)
+  - [Linux](#linux)
+  - [Windows](#windows)
+- [Measure the speed of Stockfish](#measure-the-speed-of-stockfish)
+- [Cluster version](#cluster-version)
+- [Classical versus NNUE evaluation](#classical-versus-nnue-evaluation)
+
 ## Syzygy tablebases
 
 If the engine is searching a position that is not in the tablebases (e.g. a position with 8 pieces), it will access the tablebases (TB) during the search. If the engine reports a very large score (near 200.00), it means that it has found a winning line into a tablebase position. For general play, tablebases bring only a limited increase in strength (see [our Elo measurements](Useful-data#elo-gain-using-syzygy)).
