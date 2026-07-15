@@ -1,3 +1,8 @@
+# Useful Data
+
+A comprehensive repository of empirical data, statistical benchmarks, and testing records for Stockfish.
+
+---
 
 ## Depth vs. TC
 
