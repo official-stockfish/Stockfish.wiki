@@ -1,5 +1,7 @@
 # Instructions for Developers
 
+A guide for developers looking to contribute to Stockfish or integrate the engine into their own applications.
+
 - [Participating in the project](#participating-in-the-project)
 - [Using Stockfish in your own project](#using-stockfish-in-your-own-project)
 
