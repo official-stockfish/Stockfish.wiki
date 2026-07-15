@@ -1,5 +1,9 @@
 # Progression / Regression Tests
 
+A historical record of the progression and regression test results for each Stockfish version, tracking the engine's strength, Elo milestones, and version-by-version performance.
+
+---
+
 All of the information below has been generated from the results of tests performed on the [Fishtest] framework.
 
 Current Testing Criteria
