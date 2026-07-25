@@ -132,7 +132,7 @@ If you prefer a **more user-friendly experience** with a **chessboard and additi
 
 ### Available commands
 
-The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](UCI-&-Commands) page but this is **only recommended for advanced users and developers**.
+The CMD window allows you to input various commands and receive corresponding outputs from Stockfish. If you want to explore the available commands and their explanations, you can refer to the [Commands](UCI-Protocol-and-Stockfish-Commands) page but this is **only recommended for advanced users and developers**.
 
 ## What is depth?
 
@@ -178,11 +178,12 @@ You can often resolve this with a **temporary** fix by manually telling the Oper
 You may need to do this each time you start a new Stockfish session, as the setting is not permanent.
 
 On Windows:
-1.  Start Stockfish (e.g., run the executable or begin analysis in your chess GUI).
-2.  Open **Task Manager** (press `Ctrl` + `Shift` + `Esc`).
-3.  Click on the **"Details"** tab.
-4.  Find Stockfish in the list, right-click on it.
-5.  Go to **Set priority** and choose **"Above Normal"**.
+
+1. Start Stockfish (e.g., run the executable or begin analysis in your chess GUI).
+2. Open **Task Manager** (press `Ctrl` + `Shift` + `Esc`).
+3. Click on the **"Details"** tab.
+4. Find Stockfish in the list, right-click on it.
+5. Go to **Set priority** and choose **"Above Normal"**.
 
 > [!NOTE]
 > If you prefer to limit Stockfish to run on specific cores instead of having a higher general priority, in the same right-click menu, choose "Set affinity" and enable only the faster performance cores. This is also temporary and must be repeated each session.
