@@ -109,8 +109,9 @@ If a reported decrease lies outside those error bounds, meaning the ranges do no
 Stockfish may crash if fed incorrect FENs, or FENs with illegal positions.
 
 > [!NOTE]
-> _This behavior is currently only available in development builds as of commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434)._  
-> Stockfish has implemented strict validation for FEN strings and UCI move sequences. The engine will now output an `info string CRITICAL ERROR: Command <full UCI command> failed. Reason: <Error Message>` identifying the specific issue (e.g., "Invalid FEN", "Unsupported position", or "Illegal move") and then terminate the process using `std::exit(1)`.
+> Stockfish has implemented strict validation for FEN strings and UCI move sequences.  
+> The engine will now output `info string CRITICAL ERROR: Command <full UCI command> failed. Reason: <Error Message>` identifying the specific issue (e.g., `Invalid FEN`, `Unsupported position`, or `Illegal move`) and then terminate the process using `std::exit(1)`.  
+> _This behavior is available only in development builds for now, starting with commit [e38f5b2](https://github.com/official-stockfish/Stockfish/commit/e38f5b2f53efef035e6396bbd9888d91c05db434)._  
 
 ## Does Stockfish support chess variants?
 
