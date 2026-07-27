@@ -1,3 +1,7 @@
+# Governance and responsibilities
+
+A detailed breakdown of the team members responsible for Stockfish repositories, Fishtest infrastructure, domain hosting, and official communication channels.
+
 ## Stockfish Organization
 
 | Role | Access Level | Description |
