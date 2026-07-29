@@ -2251,6 +2251,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [160726-master]:  https://github.com/official-stockfish/Stockfish/commit/ebcea3efe9c1b8748e080111c727c33c544d7e06
 [160726-raw1]:    https://tests.stockfishchess.org/tests/stats/6a59016c5529b8472df80fae
 [160726-raw8]:    https://tests.stockfishchess.org/tests/stats/6a5901775529b8472df80fb0
+[260726-dif]:     https://github.com/official-stockfish/Stockfish/compare/43a2be0186...23cf5d8273
+[260726-elo1]:    https://tests.stockfishchess.org/tests/view/6a65e918c054e285ae028cb8
+[260726-elo8]:    https://tests.stockfishchess.org/tests/view/6a65e926c054e285ae028cba
+[260726-master]:  https://github.com/official-stockfish/Stockfish/commit/23cf5d827388e84d4389b40025ef401db4925f25
+[260726-raw1]:    https://tests.stockfishchess.org/tests/stats/6a65e918c054e285ae028cb8
+[260726-raw8]:    https://tests.stockfishchess.org/tests/stats/6a65e926c054e285ae028cba
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
