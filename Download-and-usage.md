@@ -58,7 +58,7 @@ In order of preference:
 
 ## Download a Chess GUI
 
-A chess graphical user interface allows you to interact with the engine in a user-friendly way. Popular GUIs are:
+A chess graphical user interface allows you to interact with Stockfish in a user-friendly way. Popular GUIs, which can use Stockfish as an engine, are:
 
 ### Free
 
