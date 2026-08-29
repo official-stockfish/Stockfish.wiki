@@ -29,31 +29,6 @@
 > We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
 > We cannot guarantee the safety, reliability, and availability of binaries downloaded from third parties.
 
-### Choose a binary
-
-In order of preference:
-1. `x86-64-universal`
-   - **Recommended for most users**. Automatically detects your CPU's capabilities at startup and runs the fastest available version for your hardware.
-1. `x86-64-avx512icl`
-   - Intel: 10th Gen Mobile Core (Ice Lake) and 11th Gen Core (Rocket Lake).
-   - AMD: Ryzen 7000 series (Zen 4) and newer.
-1. `x86-64-vnni512`
-1. `x86-64-avx512`
-   - Intel: Core i9 X-series (Skylake-X and Cascade Lake-X).
-1. `x86-64-avxvnni`
-   - Intel: 12th Gen Core (Alder Lake) and newer.
-1. `x86-64-bmi2`
-   - Intel: 4th Gen Core (Haswell) and newer.
-   - AMD: Ryzen 5000 series (Zen 3).
-1. `x86-64-avx2`
-   - Intel: 4th Gen Core (Haswell) and newer.
-   - AMD: Excavator, Ryzen 1000 (Zen), 2000 (Zen+), and 3000 (Zen 2) series.
-1. `x86-64-sse41-popcnt`
-   - Intel: (2008+). 1st to 3rd Gen Core.
-   - AMD: (2011+). Bulldozer, Piledriver, and Steamroller (FX series).
-1. `x86-64`
-   - Any 64-bit capable processor but offers the least performance.
-
 ---
 
 ## Download a Chess GUI
