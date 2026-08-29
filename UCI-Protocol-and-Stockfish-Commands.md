@@ -20,7 +20,7 @@ Developers can see the default values for the UCI options available in Stockfish
   - [`d`](#d)
   - [`eval`](#eval)
   - [`compiler`](#compiler)
-  - [`export_net [filenameBigNet] [filenameSmallNet]`](#export_net-filenamebignet-filenamesmallnet)
+  - [`export_net [filename]`](#export_net-filename)
   - [`flip`](#flip)
   - [`help`](#help)
   - [`license`](#license)
@@ -45,10 +45,11 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
 
   ```
   > uci
-  id name Stockfish 16.1
+  id name Stockfish 19
   id author the Stockfish developers (see AUTHORS file)
 
-  option name Debug Log File type string default
+  option name Debug Log File type string default <empty>
+  option name NumaPolicy type string default auto
   option name Threads type spin default 1 min 1 max 1024
   option name Hash type spin default 16 min 1 max 33554432
   option name Clear Hash type button
@@ -65,8 +66,7 @@ If no `uciok` is sent within a certain time period, the engine task will be kill
   option name SyzygyProbeDepth type spin default 1 min 1 max 100
   option name Syzygy50MoveRule type check default true
   option name SyzygyProbeLimit type spin default 7 min 0 max 7
-  option name EvalFile type string default nn-b1a57edbea57.nnue
-  option name EvalFileSmall type string default nn-baff1ede1f90.nnue
+  option name EvalFile type string default nn-1a298aa575a0.nnue
   uciok
   ```
 </details>
@@ -136,12 +136,6 @@ List of options:
     `type string default nn-[SHA256 first 12 digits].nnue`
 
     The name of the file of the NNUE evaluation parameters. Depending on the GUI the filename might have to include the full path to the folder/directory that contains the file. Other locations, such as the directory that contains the binary and the working directory, are also searched.
-
-  * #### `EvalFileSmall`
-
-    `type string default nn-[SHA256 first 12 digits].nnue`
-
-    Same as EvalFile.
 
   * #### `UCI_Chess960`
 
@@ -846,7 +840,7 @@ Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT
 __VERSION__ macro expands to: 13.1.0
 ```
 
-### `export_net [filenameBigNet] [filenameSmallNet]`
+### `export_net [filename]`
 
 Exports the currently loaded network to a file.
 If the currently loaded network is the embedded network and the filename is not specified then the network is saved to the file matching the name of the embedded network, as defined in `evaluate.h`.
