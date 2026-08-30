@@ -25,10 +25,6 @@
 
 - https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue
 
-> [!NOTE]
-> We **only** recommend downloading from the [official GitHub releases](https://github.com/official-stockfish/Stockfish/releases?q=prerelease%3Atrue).  
-> We cannot guarantee the safety, reliability, and availability of binaries downloaded from third parties.
-
 ---
 
 ## Download a Chess GUI
