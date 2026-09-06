@@ -835,9 +835,10 @@ Example:
 ```
 > compiler
 
-Compiled by g++ (GNUC) 13.1.0 on MinGW64
-Compilation settings include:  64bit AVX2 SSE41 SSSE3 SSE2 POPCNT
-__VERSION__ macro expands to: 13.1.0
+Compiled by                : g++ (GNUC) 14.2.0 on Apple
+Compilation architecture   : x86-64-bmi2
+Compilation settings       : 64bit BMI2 AVX2 SSE41 SSSE3 SSE2 POPCNT
+Compiler __VERSION__ macro : 14.2.0
 ```
 
 ### `export_net [filename]`
