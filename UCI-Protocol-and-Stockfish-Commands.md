@@ -239,6 +239,43 @@ Examples:
 > position fen 8/3P3k/n2K3p/2p3n1/1b4N1/2p1p1P1/8/3B4 w - - 0 1 moves g4f6 h7g7 f6h5 g7g6 d1c2
 ```
 
+> [!IMPORTANT]
+> Since Stockfish 19, the engine has a stricter position validation. If the position is invalid, Stockfish will output an `info string CRITICAL ERROR` followed by the exact command and the reason it failed, and then immediately terminate the process.  
+> The most common reasons for this are:
+> - More than 32 pieces on the board
+> - Too many pieces (promoted-pawn budget exceeded) for a color
+> - More than 8 pawns for a color
+> - Attempting to play an illegal move
+> 
+> <details>
+>   <summary>Expand to see the complete list of reasons</summary>
+>   <ul>
+>     <li>Empty or missing piece placement field. e.g. <code>position fen</code></li>
+>     <li>Empty square count not in 1–8. e.g. <code>position fen k7/9/8/8/8/8/8/K7 w - - 0 1</code></li>
+>     <li>Rank exceeds 8 squares after empty square count. e.g. <code>position fen k8/8/8/8/8/8/8/K7 w - - 0 1</code></li>
+>     <li>Rank ended early before reaching 8 squares. e.g. <code>position fen k6/8/8/8/8/8/8/K7 w - - 0 1</code></li>
+>     <li>Rank index goes below <code>RANK_1</code>. e.g. <code>position fen k7/8/8/8/8/8/8/K7/8 w - - 0 1</code></li>
+>     <li>Rank exceeds 8 squares when placing a piece. e.g. <code>position fen k7p/8/8/8/8/8/8/K7 w - - 0 1</code></li>
+>     <li>Invalid piece character. e.g. <code>position fen k7/8/8/8/8/8/8/K6X w - - 0 1</code></li>
+>     <li>More than 32 pieces total. e.g. <code>position fen 8/8/pppppppp/pppppppp/PPPPPPPP/PPPPPPPP/K6k/8 w - - 0 1</code></li>
+>     <li>Incomplete board description (did not fill an 8×8 board). e.g. <code>position fen 8/8/8/8/8/8/8 w - - 0 1</code></li>
+>     <li>Pawns on rank 1 or rank 8. e.g. <code>position fen p7/8/8/8/8/8/8/4K2k w - - 0 1</code></li>
+>     <li>Not exactly 1 king per side. e.g. <code>position fen 8/8/8/8/8/8/8/4K3 w - - 0 1</code></li>
+>     <li>More than 8 pawns for a color. e.g. <code>position fen 4k3/8/8/8/8/P7/PPPPPPPP/4K3 w - - 0 1</code></li>
+>     <li>Too many pieces (promoted-pawn budget exceeded) for a color. e.g. <code>position fen 4k3/8/8/8/8/QQ6/PPPPPPPP/4K3 w - - 0 1</code></li>
+>     <li>Missing side to move. e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3</code></li>
+>     <li>Invalid side to move (must be w or b). e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 x - - 0 1</code></li>
+>     <li>Missing whitespace after side to move. e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w-</code></li>
+>     <li>More than 4 castling rights specified. e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w KQkqK - 0 1</code></li>
+>     <li>Unrecognized castling character. e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w ? - 0 1</code></li>
+>     <li>Invalid en-passant square (illegal rank or coordinates). e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w - e5 0 1</code></li>
+>     <li><code>rule50</code> out of range (0–32767). e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w - - 40000 1</code></li>
+>     <li><code>gamePly</code> out of range (0–100000). e.g. <code>position fen 4k3/8/8/8/8/8/8/4K3 w - - 0 100001</code></li>
+>     <li>King of the side not to move is under attack. e.g. <code>position fen 4k3/8/8/8/8/8/4R3/4K3 w - - 0 1</code></li>
+>     <li>Illegal move in moves list. e.g. <code>position startpos moves e2e5</code></li>
+>   </ul>
+> </details>
+
 ### `ucinewgame`
 
 This is sent to the engine when the next search (started with `position` and `go`) will be from a different game. This can be a new game the engine should play or a new game it should analyze but also the next position from a test suite with positions only.  
