@@ -254,7 +254,7 @@ Examples:
 >     <li>Empty square count not in 1–8. e.g. <code>position fen k7/9/8/8/8/8/8/K7 w - - 0 1</code></li>
 >     <li>Rank exceeds 8 squares after empty square count. e.g. <code>position fen k8/8/8/8/8/8/8/K7 w - - 0 1</code></li>
 >     <li>Rank ended early before reaching 8 squares. e.g. <code>position fen k6/8/8/8/8/8/8/K7 w - - 0 1</code></li>
->     <li>Rank index goes below <code>RANK_1</code>. e.g. <code>position fen k7/8/8/8/8/8/8/K7/8 w - - 0 1</code></li>
+>     <li>More than 8 ranks specified. e.g. <code>position fen k7/8/8/8/8/8/8/K7/8 w - - 0 1</code></li>
 >     <li>Rank exceeds 8 squares when placing a piece. e.g. <code>position fen k7p/8/8/8/8/8/8/K7 w - - 0 1</code></li>
 >     <li>Invalid piece character. e.g. <code>position fen k7/8/8/8/8/8/8/K6X w - - 0 1</code></li>
 >     <li>More than 32 pieces total. e.g. <code>position fen 8/8/pppppppp/pppppppp/PPPPPPPP/PPPPPPPP/K6k/8 w - - 0 1</code></li>
