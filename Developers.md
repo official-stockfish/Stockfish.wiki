@@ -24,7 +24,7 @@ It is advised to first follow the [development setup](#stockfish-development-set
 
 New commits to stockfish can mostly be categorised in 2 categories:
 
-- **Non functional** changes: These are changes that **don't change the search behaviour** and can be directly submitted as pull requests.
+- **Non functional** changes: These are changes that **don't change the search behaviour**.
 - **Functional** changes: These **change the search behaviour** and lead to a different search tree. Every functional patch **has to be verified by [Fishtest](https://tests.stockfishchess.org/tests)**, our testing framework.
 
 ### NNUE Pytorch
