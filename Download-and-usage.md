@@ -79,8 +79,8 @@ A chess graphical user interface allows you to interact with Stockfish in a user
 | [![][lichess]][lichess] | [![][chesscom]][chesscom] |
 | **[ChessMonitor](https://www.chessmonitor.com/explorer)** | **[Chessify](https://chessify.me/analysis)** |
 | [![][chessmonitor]][chessmonitor] | [![][chessify]][chessify] |
-| **[DecodeChess](https://app.decodechess.com/)** |  |
-| [![][decodechess]][decodechess] |  |
+| **[DecodeChess](https://app.decodechess.com/)** | **[Meier Chess](https://meierchess.com/)** |
+| [![][decodechess]][decodechess] | [![][meierchess]][meierchess] |
 
 ---
 
@@ -224,3 +224,4 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 [chessmonitor]: https://github.com/official-stockfish/Stockfish/assets/63931154/d4f6d61b-3492-4c1f-998d-99d82252fd89
 [chessify]: https://github.com/official-stockfish/Stockfish/assets/63931154/36cee80d-f63c-4ff9-97e9-5d51539589a8
 [decodechess]: https://github.com/official-stockfish/Stockfish/assets/63931154/20042d29-b50b-4d37-b8f7-e6fb65c18e6a
+[meierchess]: https://github.com/user-attachments/assets/132ce0ac-5872-4640-b47e-9fa291437536
