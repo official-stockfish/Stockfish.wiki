@@ -41,6 +41,7 @@ Current Testing Criteria
 | `Date` | `Version` | `1 Thread` | `8 Threads` |
 |:---:|:---:|:---:|:---:|
 | 2026&#8209;09&#8209;18 | [master][180926-master] vs [Stockfish 19]<br><sub>`Bench: 1687572`<br>Simplify TT cutoff and penalize condition checks<br>[\[differences\]][180926-dif] `25`</sub> | Elo: [5.45][180926-elo1] ±1.30<br><sub>Ptnml:&nbsp;13,&nbsp;6016,&nbsp;17007,&nbsp;6945,&nbsp;19<br>nElo: 11.68 ±2.78<br>PairsRatio: 1.16<br>[\[raw statistics\]][180926-raw1]</sub> | Elo: [3.02][180926-elo8] ±1.18<br><sub>Ptnml:&nbsp;7,&nbsp;5084,&nbsp;19296,&nbsp;5607,&nbsp;6<br>nElo: 7.13 ±2.78<br>PairsRatio: 1.10<br>[\[raw statistics\]][180926-raw8]</sub>
+| 2026&#8209;09&#8209;30 | [master][300926-master] vs [Stockfish 19]<br><sub>`Bench: 1714434`<br>Simplify singularDepth from the bonus formula<br>[\[differences\]][300926-dif] `41`</sub> | Elo: [7.14][300926-elo1] ±1.30<br><sub>Ptnml:&nbsp;14,&nbsp;5895,&nbsp;16954,&nbsp;7119,&nbsp;18<br>nElo: 15.27 ±2.78<br>PairsRatio: 1.21<br>[\[raw statistics\]][300926-raw1]</sub> | Elo: [2.63][300926-elo8] ±1.17<br><sub>Ptnml:&nbsp;8,&nbsp;5066,&nbsp;19394,&nbsp;5527,&nbsp;5<br>nElo: 6.26 ±2.78<br>PairsRatio: 1.09<br>[\[raw statistics\]][300926-raw8]</sub>
 
 </div>
 
@@ -2288,6 +2289,12 @@ chess engines. Here is a collection of some useful links in that regard.
 [180926-master]:  https://github.com/official-stockfish/Stockfish/commit/e7b67b9b13d05bced9b7976fe17cab21634c86e4
 [180926-raw1]:    https://tests.stockfishchess.org/tests/stats/6aad8ae1dbd128aac8fd56dc
 [180926-raw8]:    https://tests.stockfishchess.org/tests/stats/6aad8aecdbd128aac8fd56de
+[300926-dif]:     https://github.com/official-stockfish/Stockfish/compare/edb0d9db67...49ea5ded38
+[300926-elo1]:    https://tests.stockfishchess.org/tests/view/6abd598fc109910452a9abed
+[300926-elo8]:    https://tests.stockfishchess.org/tests/view/6abd5999c109910452a9abef
+[300926-master]:  https://github.com/official-stockfish/Stockfish/commit/49ea5ded38315cff8e67f4a677a9e7811612fbf6
+[300926-raw1]:    https://tests.stockfishchess.org/tests/stats/6abd598fc109910452a9abed
+[300926-raw8]:    https://tests.stockfishchess.org/tests/stats/6abd5999c109910452a9abef
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
