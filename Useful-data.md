@@ -480,7 +480,7 @@ The branching factor ($`B_f`$) of Stockfish is defined such that $`\text{nodes} 
 
 The trend is the deeper one searches the lower the branching factor, and newer versions of SF have a lower branching factor. A small difference in branching factor leads to very large differences in number of nodes searched. For example, Stockfish 10 needs about 338x more nodes than Stockfish 17 to reach depth 49.
 
-<img src="https://github.com/user-attachments/assets/f459d4f2-233f-4386-8530-282cec93f0fd" width="800">
+<img src="https://github.com/user-attachments/assets/d4ec8f4b-0961-47e1-a642-e45e7a38898f" width="800">
 
 <details>
   <summary><code>Raw data for the above graph</code></summary><br>
