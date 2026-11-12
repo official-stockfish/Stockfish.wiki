@@ -2,6 +2,8 @@
 
 A historical record of the progression and regression test results for each Stockfish version, tracking the engine's strength, Elo milestones, and version-by-version performance.
 
+Users may download PGN games from recent tests [via](https://official-stockfish.github.io/docs/fishtest-wiki/PGN-Files.html#long-term-archive-hugging-face) the Hugging Face [archive](https://huggingface.co/datasets/official-stockfish/fishtest_pgns/tree/main).
+
 ---
 
 All of the information below has been generated from the results of tests performed on the [Fishtest] framework.
