@@ -229,4 +229,3 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 [meierchess]: https://github.com/user-attachments/assets/132ce0ac-5872-4640-b47e-9fa291437536
 [chessigma]: https://github.com/user-attachments/assets/35f30f01-42a1-4e1d-a294-41a66025ece5
 [chesspivot]: https://github.com/user-attachments/assets/c21b27d3-c28b-4da8-8a05-ef821f5b54d0
-[chesspivot]: https://github.com/user-attachments/assets/c21b27d3-c28b-4da8-8a05-ef821f5b54d0
