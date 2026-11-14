@@ -81,8 +81,8 @@ A chess graphical user interface allows you to interact with Stockfish in a user
 | [![][chessmonitor]][chessmonitor] | [![][chessify]][chessify] |
 | **[DecodeChess](https://app.decodechess.com/)** | **[Meier Chess](https://meierchess.com/)** |
 | [![][decodechess]][decodechess] | [![][meierchess]][meierchess] |
-| **[Chessigma](https://www.chessigma.com/tools/analysis)** |  |
-| [![][chessigma]][chessigma] |  |
+| **[Chessigma](https://www.chessigma.com/tools/analysis)** | **[ChessPivot](https://www.chesspivot.com/en/analyzer)** |
+| [![][chessigma]][chessigma] | [![][chesspivot]][chesspivot] |
 
 ---
 
@@ -228,3 +228,5 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 [decodechess]: https://github.com/official-stockfish/Stockfish/assets/63931154/20042d29-b50b-4d37-b8f7-e6fb65c18e6a
 [meierchess]: https://github.com/user-attachments/assets/132ce0ac-5872-4640-b47e-9fa291437536
 [chessigma]: https://github.com/user-attachments/assets/35f30f01-42a1-4e1d-a294-41a66025ece5
+[chesspivot]: https://github.com/user-attachments/assets/c21b27d3-c28b-4da8-8a05-ef821f5b54d0
+[chesspivot]: https://github.com/user-attachments/assets/c21b27d3-c28b-4da8-8a05-ef821f5b54d0
