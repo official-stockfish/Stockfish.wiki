@@ -155,7 +155,7 @@ winget install MSYS2.MSYS2
 
 <details><summary>Alternative: Install MSYS2 with the <strong>official installer</strong></summary>
 
-1. Download and start the [one-click installer for MSYS2](https://www.msys2.org/). MSYS2 no longer support an installer for Windows 32-bit, the [latest provided](https://github.com/msys2/msys2-installer/releases/tag/2020-05-17) is not able to install packages.
+1. Download and start the [one-click installer for MSYS2](https://www.msys2.org/). MSYS2 no longer support an installer for Windows 32-bit, the [latest provided](github.com/msys2/msys2-installer/releases/latest/) is not able to install packages.
 2. The installer runs a `MSYS2 MSYS` shell as a last step. Update the core packages by typing and executing `pacman -Syuu`. When finished, close the `MSYS2 MSYS` shell.
 </details>
 
