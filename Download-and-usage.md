@@ -83,7 +83,7 @@ A chess graphical user interface allows you to interact with Stockfish in a user
 | [![][decodechess]][decodechess] | [![][meierchess]][meierchess] |
 | **[Chessigma](https://www.chessigma.com/tools/analysis)** | **[ChessPivot](https://www.chesspivot.com/en/analyzer)** |
 | [![][chessigma]][chessigma] | [![][chesspivot]][chesspivot] |
-
+| **[Chessonomy](https://www.chessonomy.com/tools/analysis)** | |
 ---
 
 ## Install in a Chess GUI
