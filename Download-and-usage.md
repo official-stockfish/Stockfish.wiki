@@ -83,7 +83,8 @@ A chess graphical user interface allows you to interact with Stockfish in a user
 | [![][decodechess]][decodechess] | [![][meierchess]][meierchess] |
 | **[Chessigma](https://www.chessigma.com/tools/analysis)** | **[ChessPivot](https://www.chesspivot.com/en/analyzer)** |
 | [![][chessigma]][chessigma] | [![][chesspivot]][chesspivot] |
-| **[Chessonomy](https://www.chessonomy.com/tools/analysis)** | |
+| **[Chessonomy](https://www.chessonomy.com/tools/analysis)** | **[Chessa](https://chessa.io)** |
+| | [![][chessa]][chessa] |
 ---
 
 ## Install in a Chess GUI
@@ -152,6 +153,15 @@ Stockfish is already bundled with jfxchess. To add another version of Stockfish 
 3. select the `stockfish.exe` of your choice
 4. on `Edit Parameters` you can modify all uci engine parameters
 
+### Chessa
+
+Chessa runs Stockfish in the browser by default. To use the native Stockfish on your computer instead:
+
+1. Follow the [setup guide](https://chessa.io/docs/external-engine) to connect Stockfish to the browser.
+2. Start the engine as the guide shows.
+3. In the Engine panel, open Analysis settings and set `Engine source` to **External (on this computer)**.
+4. Enable analysis, and allow the browser's prompt to access apps on this device if it appears.
+
 ---
 
 ## Change settings
@@ -201,6 +211,17 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 ![chesscom_settings_1](https://github.com/user-attachments/assets/c2be2d17-9be4-4e32-a17c-9bdb8e456944)
 ![chesscom_settings_2](https://github.com/user-attachments/assets/3ee3ce21-fb11-4443-84fc-20c2d7e41166)
 
+### Chessa
+
+Click the settings button in the Engine panel
+
+![chessa_settings_1](https://github.com/user-attachments/assets/37ad02da-2ca2-4a14-9bce-8d9674553c7b)
+
+and set `Engine source` to **External (on this computer)**
+
+![chessa_settings_2](https://github.com/user-attachments/assets/d6a2334f-1bcc-4414-b9a8-07c2760318e4)
+
+
 [encroissant]: https://github.com/official-stockfish/Stockfish/assets/63931154/e7b46c8a-6d96-49c7-b3a3-885a7a450037
 [nibbler]: https://github.com/official-stockfish/Stockfish/assets/63931154/06d67bf8-4ed8-466f-a79d-c185c6103d51
 [arena]: https://github.com/official-stockfish/Stockfish/assets/63931154/c166fda2-2fd2-45e2-9239-d24222e5fb71
@@ -229,3 +250,4 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 [meierchess]: https://github.com/user-attachments/assets/132ce0ac-5872-4640-b47e-9fa291437536
 [chessigma]: https://github.com/user-attachments/assets/35f30f01-42a1-4e1d-a294-41a66025ece5
 [chesspivot]: https://github.com/user-attachments/assets/c21b27d3-c28b-4da8-8a05-ef821f5b54d0
+[chessa]: https://github.com/user-attachments/assets/5e22e9c6-f0c5-4630-99c0-0ad2934b26f0
