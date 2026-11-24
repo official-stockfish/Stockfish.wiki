@@ -46,6 +46,7 @@ Current Testing Criteria
 | 2026&#8209;09&#8209;30 | [master][300926-master] vs [Stockfish 19]<br><sub>`Bench: 1714434`<br>Simplify singularDepth from the bonus formula<br>[\[differences\]][300926-dif] `41`</sub> | Elo: [7.14][300926-elo1] ±1.30<br><sub>Ptnml:&nbsp;14,&nbsp;5895,&nbsp;16954,&nbsp;7119,&nbsp;18<br>nElo: 15.27 ±2.78<br>PairsRatio: 1.21<br>[\[Download pgn\]][300926-hf1]&nbsp;[\[raw statistics\]][300926-raw1]</sub> | Elo: [2.63][300926-elo8] ±1.17<br><sub>Ptnml:&nbsp;8,&nbsp;5066,&nbsp;19394,&nbsp;5527,&nbsp;5<br>nElo: 6.26 ±2.78<br>PairsRatio: 1.09<br>[\[Download pgn\]][300926-hf8]&nbsp;[\[raw statistics\]][300926-raw8]</sub>
 | 2026&#8209;10&#8209;13 | [master][131026-master] vs [Stockfish 19]<br><sub>`Bench: 1559611`<br>Update NNUE architecture to SFNNv18 and net nn-c9e480e92425.nnue<br>[\[differences\]][131026-dif] `51`</sub> | Elo: [10.96][131026-elo1] ±1.29<br><sub>Ptnml:&nbsp;19,&nbsp;5512,&nbsp;17041,&nbsp;7414,&nbsp;14<br>nElo: 23.59 ±2.78<br>PairsRatio: 1.34<br>[\[Download pgn\]][131026-hf1]&nbsp;[\[raw statistics\]][131026-raw1]</sub> | Elo: [7.80][131026-elo8] ±1.18<br><sub>Ptnml:&nbsp;10,&nbsp;4754,&nbsp;19125,&nbsp;6101,&nbsp;10<br>nElo: 18.32 ±2.78<br>PairsRatio: 1.28<br>[\[Download pgn\]][131026-hf8]&nbsp;[\[raw statistics\]][131026-raw8]</sub>
 | 2026&#8209;11&#8209;09 | [master][091126-master] vs [Stockfish 19]<br><sub>`Bench: 3464885`<br>Clean up redundant curly brackets - Rebased<br>[\[differences\]][091126-dif] `88`</sub> | Elo: [20.92][091126-elo1] ±1.29<br><sub>Ptnml:&nbsp;19,&nbsp;4786,&nbsp;16789,&nbsp;8379,&nbsp;27<br>nElo: 45.04 ±2.78<br>PairsRatio: 1.75<br>[\[Download pgn\]][091126-hf1]&nbsp;[\[raw statistics\]][091126-raw1]</sub> | Elo: [13.08][091126-elo8] ±1.16<br><sub>Ptnml:&nbsp;8,&nbsp;4174,&nbsp;19379,&nbsp;6431,&nbsp;8<br>nElo: 31.24 ±2.78<br>PairsRatio: 1.54<br>[\[Download pgn\]][091126-hf8]&nbsp;[\[raw statistics\]][091126-raw8]</sub>
+| 2026&#8209;11&#8209;20 | [master][201126-master] vs [Stockfish 19]<br><sub>`Bench: 1488683`<br>Quote $(SHELL) in Makefile<br>[\[differences\]][201126-dif] `104`</sub> | Elo: [30.86][201126-elo1] ±1.29<br><sub>Ptnml:&nbsp;7,&nbsp;4113,&nbsp;16474,&nbsp;9369,&nbsp;37<br>nElo: 66.87 ±2.78<br>PairsRatio: 2.28<br>[\[Download pgn\]][201126-hf1]&nbsp;[\[raw statistics\]][201126-raw1]</sub> | Elo: [22.62][201126-elo8] ±1.16<br><sub>Ptnml:&nbsp;1,&nbsp;3496,&nbsp;19112,&nbsp;7383,&nbsp;8<br>nElo: 54.24 ±2.78<br>PairsRatio: 2.11<br>[\[Download pgn\]][201126-hf8]&nbsp;[\[raw statistics\]][201126-raw8]</sub>
 
 </div>
 
@@ -2575,6 +2576,14 @@ chess engines. Here is a collection of some useful links in that regard.
 [091126-master]:  https://github.com/official-stockfish/Stockfish/commit/43e01e07210948e1130dc687c065d7a3742b2793
 [091126-raw1]:    https://tests.stockfishchess.org/tests/stats/6af233188e7fb2e78bc1cc09
 [091126-raw8]:    https://tests.stockfishchess.org/tests/stats/6af233258e7fb2e78bc1cc0b
+[201126-dif]:     https://github.com/official-stockfish/Stockfish/compare/edb0d9db67...1819b9ea37
+[201126-elo1]:    https://tests.stockfishchess.org/tests/view/6b005cd52ff81bd6a63445cd
+[201126-elo8]:    https://tests.stockfishchess.org/tests/view/6b005ce02ff81bd6a63445cf
+[201126-hf1]:     https://huggingface.co/datasets/official-stockfish/fishtest_pgns/resolve/main/26-11-20/6b005cd52ff81bd6a63445cd/6b005cd52ff81bd6a63445cd.pgn.gz
+[201126-hf8]:     https://huggingface.co/datasets/official-stockfish/fishtest_pgns/resolve/main/26-11-20/6b005ce02ff81bd6a63445cf/6b005ce02ff81bd6a63445cf.pgn.gz
+[201126-master]:  https://github.com/official-stockfish/Stockfish/commit/1819b9ea37588be8adb044179fb54512f87c8249
+[201126-raw1]:    https://tests.stockfishchess.org/tests/stats/6b005cd52ff81bd6a63445cd
+[201126-raw8]:    https://tests.stockfishchess.org/tests/stats/6b005ce02ff81bd6a63445cf
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
