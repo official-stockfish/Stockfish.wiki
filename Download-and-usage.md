@@ -155,14 +155,6 @@ Stockfish is already bundled with jfxchess. To add another version of Stockfish 
 3. select the `stockfish.exe` of your choice
 4. on `Edit Parameters` you can modify all uci engine parameters
 
-### Chessa
-
-Chessa runs Stockfish in the browser by default. To use the native Stockfish on your computer instead:
-
-1. Follow the [setup guide](https://chessa.io/docs/external-engine) to connect Stockfish to the browser.
-2. Start the engine as the guide shows.
-3. In the Engine panel, open Analysis settings and set `Engine source` to **External (on this computer)**.
-4. Enable analysis, and allow the browser's prompt to access apps on this device if it appears.
 
 ---
 
