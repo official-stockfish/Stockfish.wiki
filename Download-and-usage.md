@@ -86,6 +86,8 @@ A chess graphical user interface allows you to interact with Stockfish in a user
 | **[Chessonomy](https://www.chessonomy.com/tools/analysis)** | **[Chessa](https://chessa.io)** |
 | | [![][chessa]][chessa] |
 | **[PGNBase](https://www.pgnbase.com/chess-workspace)** | |
+| <img width="1600" height="1000" alt="pgnbase" src="https://github.com/user-attachments/assets/4618879b-997d-4ff2-97e9-53fcef805924" /> | |
+
 ---
 
 ## Install in a Chess GUI
