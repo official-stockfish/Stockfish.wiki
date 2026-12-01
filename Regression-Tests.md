@@ -47,6 +47,7 @@ Current Testing Criteria
 | 2026&#8209;10&#8209;13 | [master][131026-master] vs [Stockfish 19]<br><sub>`Bench: 1559611`<br>Update NNUE architecture to SFNNv18 and net nn-c9e480e92425.nnue<br>[\[differences\]][131026-dif] `51`</sub> | Elo: [10.96][131026-elo1] ±1.29<br><sub>Ptnml:&nbsp;19,&nbsp;5512,&nbsp;17041,&nbsp;7414,&nbsp;14<br>nElo: 23.59 ±2.78<br>PairsRatio: 1.34<br>[\[Download pgn\]][131026-hf1]&nbsp;[\[raw statistics\]][131026-raw1]</sub> | Elo: [7.80][131026-elo8] ±1.18<br><sub>Ptnml:&nbsp;10,&nbsp;4754,&nbsp;19125,&nbsp;6101,&nbsp;10<br>nElo: 18.32 ±2.78<br>PairsRatio: 1.28<br>[\[Download pgn\]][131026-hf8]&nbsp;[\[raw statistics\]][131026-raw8]</sub> |
 | 2026&#8209;11&#8209;09 | [master][091126-master] vs [Stockfish 19]<br><sub>`Bench: 3464885`<br>Clean up redundant curly brackets - Rebased<br>[\[differences\]][091126-dif] `88`</sub> | Elo: [20.92][091126-elo1] ±1.29<br><sub>Ptnml:&nbsp;19,&nbsp;4786,&nbsp;16789,&nbsp;8379,&nbsp;27<br>nElo: 45.04 ±2.78<br>PairsRatio: 1.75<br>[\[Download pgn\]][091126-hf1]&nbsp;[\[raw statistics\]][091126-raw1]</sub> | Elo: [13.08][091126-elo8] ±1.16<br><sub>Ptnml:&nbsp;8,&nbsp;4174,&nbsp;19379,&nbsp;6431,&nbsp;8<br>nElo: 31.24 ±2.78<br>PairsRatio: 1.54<br>[\[Download pgn\]][091126-hf8]&nbsp;[\[raw statistics\]][091126-raw8]</sub> |
 | 2026&#8209;11&#8209;20 | [master][201126-master] vs [Stockfish 19]<br><sub>`Bench: 1488683`<br>Quote $(SHELL) in Makefile<br>[\[differences\]][201126-dif] `104`</sub> | Elo: [30.86][201126-elo1] ±1.29<br><sub>Ptnml:&nbsp;7,&nbsp;4113,&nbsp;16474,&nbsp;9369,&nbsp;37<br>nElo: 66.87 ±2.78<br>PairsRatio: 2.28<br>[\[Download pgn\]][201126-hf1]&nbsp;[\[raw statistics\]][201126-raw1]</sub> | Elo: [22.62][201126-elo8] ±1.16<br><sub>Ptnml:&nbsp;1,&nbsp;3496,&nbsp;19112,&nbsp;7383,&nbsp;8<br>nElo: 54.24 ±2.78<br>PairsRatio: 2.11<br>[\[Download pgn\]][201126-hf8]&nbsp;[\[raw statistics\]][201126-raw8]</sub> |
+| 2026&#8209;11&#8209;29 | [master][291126-master] vs [Stockfish 19]<br><sub>`Bench: 1537832`<br>Bump history update depth when static eval did not foresee the best value<br>[\[differences\]][291126-dif] `141`</sub> | Elo: [32.91][291126-elo1] ±1.29<br><sub>Ptnml:&nbsp;5,&nbsp;3935,&nbsp;16495,&nbsp;9519,&nbsp;46<br>nElo: 71.63 ±2.78<br>PairsRatio: 2.43<br>[\[Download pgn\]][291126-hf1]&nbsp;[\[raw statistics\]][291126-raw1]</sub> | Elo: [24.97][291126-elo8] ±1.16<br><sub>Ptnml:&nbsp;3,&nbsp;3310,&nbsp;19079,&nbsp;7596,&nbsp;12<br>nElo: 60.01 ±2.78<br>PairsRatio: 2.30<br>[\[Download pgn\]][291126-hf8]&nbsp;[\[raw statistics\]][291126-raw8]</sub> |
 
 </div>
 
@@ -2584,6 +2585,14 @@ chess engines. Here is a collection of some useful links in that regard.
 [201126-master]:  https://github.com/official-stockfish/Stockfish/commit/1819b9ea37588be8adb044179fb54512f87c8249
 [201126-raw1]:    https://tests.stockfishchess.org/tests/stats/6b005cd52ff81bd6a63445cd
 [201126-raw8]:    https://tests.stockfishchess.org/tests/stats/6b005ce02ff81bd6a63445cf
+[291126-dif]:     https://github.com/official-stockfish/Stockfish/compare/edb0d9db67...cc5e425ce9
+[291126-elo1]:    https://tests.stockfishchess.org/tests/view/6b0c57589f65cf9079e275df
+[291126-elo8]:    https://tests.stockfishchess.org/tests/view/6b0c57649f65cf9079e275e1
+[291126-hf1]:     https://huggingface.co/datasets/official-stockfish/fishtest_pgns/resolve/main/26-11-29/6b0c57589f65cf9079e275df/6b0c57589f65cf9079e275df.pgn.gz
+[291126-hf8]:     https://huggingface.co/datasets/official-stockfish/fishtest_pgns/resolve/main/26-11-29/6b0c57649f65cf9079e275e1/6b0c57649f65cf9079e275e1.pgn.gz
+[291126-master]:  https://github.com/official-stockfish/Stockfish/commit/cc5e425ce9a2ef7b19b7a57d5394b4f5779c5a72
+[291126-raw1]:    https://tests.stockfishchess.org/tests/stats/6b0c57589f65cf9079e275df
+[291126-raw8]:    https://tests.stockfishchess.org/tests/stats/6b0c57649f65cf9079e275e1
 
 [graph-current]:  https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=429149495&format=image
 [graph-elo1]:     https://docs.google.com/spreadsheets/d/e/2PACX-1vQqw86SXD_-zzP39DzfjBQ1eLBGyZMPyVLPuZDTY7zSNxBvxxj9CUXpd_AHRKy1aCpCCXGsznolmMVs/pubchart?oid=1631702142&format=image
