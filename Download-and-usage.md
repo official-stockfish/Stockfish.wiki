@@ -49,20 +49,20 @@ The Stockfish team does not audit or verify the security, privacy practices, or 
 | [![][chessx]][chessx] | [![][liground]][liground] |
 | **[Lucas Chess](https://lucaschess.pythonanywhere.com/downloads)** ([source code](https://github.com/lukasmonk/lucaschessR2)) | **[Scid vs. PC](https://scidvspc.sourceforge.net/#toc3)** ([source code](https://sourceforge.net/projects/scidvspc/)) |
 | [![][lucaschess]][lucaschess] | [![][scidvspc]][scidvspc] |
-| **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) | **[jose](https://peteschaefer.github.io/jose/)** ([source code](https://github.com/peteschaefer/jose)) <br>[How to install Stockfish](#jose)  |
-| [![][xboard]][xboard] | ![jose](https://hrimfaxi.bitbucket.io/jose/images/shots/shot01.png) |
-| **[JFXChess](https://github.com/asdfjkl/jfxchess/releases)** ([source code](https://github.com/asdfjkl/jfxchess)) <br>[How to install Stockfish](#jfxchess)|  |
-| ![jfxchess](https://raw.githubusercontent.com/asdfjkl/jerry/master/jfxchess.png) |  |
+| **[Fast](https://disservin.github.io/fast/)** ([source code](https://github.com/Disservin/fast)) | **[XBoard](https://www.gnu.org/software/xboard/#download)** ([source code](https://ftp.gnu.org/gnu/xboard/)) |
+| [![][fast]][fast] | [![][xboard]][xboard] |
+| **[jose](https://peteschaefer.github.io/jose/)** ([source code](https://github.com/peteschaefer/jose)) <br>[How to install Stockfish](#jose) | **[JFXChess](https://github.com/asdfjkl/jfxchess/releases)** ([source code](https://github.com/asdfjkl/jfxchess)) <br>[How to install Stockfish](#jfxchess) |
+| ![jose](https://hrimfaxi.bitbucket.io/jose/images/shots/shot01.png) | ![jfxchess](https://raw.githubusercontent.com/asdfjkl/jerry/master/jfxchess.png) |
 
 
 
 #### Mobile
 
-| **[DroidFish](https://f-droid.org/packages/org.petero.droidfish/)** ([source code](https://github.com/peterosterlund2/droidfish)) | **[SmallFish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147)** |
+| **Lichess** ([Google Play](https://play.google.com/store/apps/details?id=org.lichess.mobileV2), [F-Droid](https://f-droid.org/packages/org.lichess.mobileV2), [App Store](https://apps.apple.com/app/lichess/id1662361230)) | **[DroidFish](https://f-droid.org/packages/org.petero.droidfish/)** ([source code](https://github.com/peterosterlund2/droidfish)) |
 |:---|:---|
-| [![][droidfish]][droidfish] | [![][smallfish]][smallfish] |
-| **[Chessis](https://play.google.com/store/apps/details?id=com.chessimprovement.chessis)** |  |
-| [![][chessis]][chessis] |  |
+| [![][lichessmobile]][lichessmobile] | [![][droidfish]][droidfish] |
+| **[SmallFish](https://apps.apple.com/us/app/smallfish-chess-for-stockfish/id675049147)** | **[Chessis](https://play.google.com/store/apps/details?id=com.chessimprovement.chessis)** |
+| [![][smallfish]][smallfish] | [![][chessis]][chessis] |
 
 ### Paid
 
@@ -216,8 +216,10 @@ Click the settings button in the [analysis page](https://www.chess.com/analysis?
 [lucaschess]: https://github.com/official-stockfish/Stockfish/assets/63931154/f4cf7eed-b74f-4e04-b962-fa44a3f2cba5
 [liground]: https://github.com/official-stockfish/Stockfish/assets/63931154/75692235-227a-415f-8e39-1d8f21c36d92
 [scidvspc]: https://github.com/official-stockfish/Stockfish/assets/63931154/d3d9ad5d-29f7-4675-be68-306195e53ca3
+[fast]: https://github.com/user-attachments/assets/7d806ac8-3b41-40c0-8203-c859cd399f79
 [xboard]: https://github.com/official-stockfish/Stockfish/assets/63931154/e336adf5-b5d7-47b4-81d2-5c276d174648
 
+[lichessmobile]: https://github.com/user-attachments/assets/7c1911c3-33e1-470d-98dd-d9dba84d6af4
 [droidfish]: https://github.com/official-stockfish/Stockfish/assets/63931154/f575a217-2153-45e3-be1d-223d4344fd44
 [smallfish]: https://github.com/official-stockfish/Stockfish/assets/63931154/0ec44c5b-82de-4fb4-a662-63615a4a971a
 [chessis]: https://github.com/official-stockfish/Stockfish/assets/63931154/fdcc0c02-5fe7-4b67-8fdf-ab3be4e7b4cd
