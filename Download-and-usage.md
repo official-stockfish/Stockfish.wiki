@@ -31,8 +31,9 @@
 
 A chess graphical user interface allows you to interact with Stockfish in a user-friendly way. Popular GUIs, which can use Stockfish as an engine, are:
 
-> This is a curated selection of interfaces, not an exhaustive directory or a place for advertising or self-promotion. Inclusion is at the discretion of the Stockfish maintainers and does not constitute an endorsement.
-The Stockfish team does not audit or verify the security, privacy practices, or reliability of third-party interfaces. Users should evaluate these services themselves, including their terms of service, privacy policies, and pricing, before using them or sharing personal data.
+> [!NOTE]
+> This is a curated selection of interfaces, not an exhaustive directory or a place for advertising or self-promotion. Inclusion is at the discretion of the Stockfish maintainers and does not constitute an endorsement.  
+> The Stockfish team does not audit or verify the security, privacy practices, or reliability of third-party interfaces. Users should evaluate these services themselves, including their terms of service, privacy policies, and pricing, before using them or sharing personal data.
 
 ### Free
 
@@ -77,8 +78,9 @@ The Stockfish team does not audit or verify the security, privacy practices, or 
 > [!NOTE]
 > If you don't want to download a GUI, you can also use some of the available online interfaces. Keep in mind that you might not get the latest version of Stockfish, settings might be limited and speed will be slower.
 
-> This is a curated selection of online interfaces, not an exhaustive directory or a place for advertising or self-promotion. Inclusion is at the discretion of the Stockfish maintainers and does not constitute an endorsement.
-The Stockfish team does not audit or verify the security, privacy practices, or reliability of third-party interfaces. Users should evaluate these services themselves, including their terms of service, privacy policies, and pricing, before using them or sharing personal data.
+> [!NOTE]
+> This is a curated selection of interfaces, not an exhaustive directory or a place for advertising or self-promotion. Inclusion is at the discretion of the Stockfish maintainers and does not constitute an endorsement.  
+> The Stockfish team does not audit or verify the security, privacy practices, or reliability of third-party interfaces. Users should evaluate these services themselves, including their terms of service, privacy policies, and pricing, before using them or sharing personal data.
 
 | **[Lichess](https://lichess.org/analysis)**<br>[Change settings](#lichess) | **[Chess.com](https://www.chess.com/analysis)**<br>[Change settings](#chesscom) |
 | :------------------------------------------------------------------------- | :------------------------------------------------------------------------------ |
